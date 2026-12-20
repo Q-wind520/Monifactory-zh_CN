@@ -1,0 +1,1398 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "into_the_microverse"
+	group: "18F0ED1F9A002C08"
+	icon: "kubejs:microminer_t1"
+	id: "68F29871402A6B1B"
+	order_index: 3
+	quest_links: [
+		{
+			id: "3494A1A9317B9F3B"
+			linked_quest: "5F688F22A3DB2ADD"
+			x: -11.0d
+			y: -4.0d
+		}
+		{
+			id: "04AA239F2D5B0B3A"
+			linked_quest: "5F109188BE4D9767"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "44C91F8846785E1E"
+			linked_quest: "01CC71429CFCAE0B"
+			x: 2.75d
+			y: -12.5d
+		}
+		{
+			id: "0A3DC598AC6F99B1"
+			linked_quest: "6A76B3DCA599B9B5"
+			shape: "hexagon"
+			x: 2.25d
+			y: 1.75d
+		}
+		{
+			id: "7E04938A5111C9A1"
+			linked_quest: "1EA5F30C5ACADBA9"
+			shape: "hexagon"
+			size: 1.5d
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			id: "794ACF30270A3920"
+			linked_quest: "38B1588655AA9BDF"
+			shape: "hexagon"
+			x: 4.75d
+			y: 1.75d
+		}
+		{
+			id: "6A385521566ECD0E"
+			linked_quest: "062B4DDD703338D1"
+			shape: "hexagon"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			id: "11707078B274A023"
+			linked_quest: "638130DC8A2BF1C1"
+			shape: "hexagon"
+			size: 2.0d
+			x: 3.5d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["5F688F22A3DB2ADD"]
+			description: ["&6黑钢&f将用于制作&b合成拓展&f中的各种物品。它也将是其他类型钢的基础。"]
+			id: "74FEF82CA2FB3D02"
+			rewards: [{
+				id: "10AA1D453B8D92EC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5367AA1BB831957B"
+				item: "gtceu:black_steel_dust"
+				type: "item"
+			}]
+			title: "黑钢"
+			x: -9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"004344AC70AE88F1"
+				"74FEF82CA2FB3D02"
+			]
+			description: [
+				"用于&b合成拓展&r的终极等级。"
+				""
+				"如果暂时无法制作这些别担心。你会在IV阶段左右接触到它们。"
+			]
+			id: "01F946C4A4BF4FFE"
+			rewards: [{
+				id: "559D9870D4954668"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "226E761CB9303F6E"
+				item: "extendedcrafting:ultimate_component"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["74FEF82CA2FB3D02"]
+			description: ["用于与&b合成拓展&f相关的更高级物品的组件。"]
+			id: "718AF2C9476BE1F4"
+			rewards: [{
+				id: "2321FAD936678D92"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3A436624C655C34F"
+				item: "extendedcrafting:elite_component"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["01F946C4A4BF4FFE"]
+			description: ["将多个组件合成催化剂。"]
+			id: "52B20235882063BF"
+			rewards: [{
+				id: "1757FF029B625C79"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "29A5815A5E4B818F"
+				item: "extendedcrafting:ultimate_catalyst"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5B0200011DF8E1B6"]
+			description: [
+				"&6磷&r可以通过将&6磷酸三钙矿石&r或&6磷灰石矿石&r加工成粉末并多次电解来获得。 "
+				""
+				"这两种矿石都可以在 &6 磷灰石矿脉&r 中发现。"
+			]
+			id: "1735403C8B0D3FAD"
+			rewards: [{
+				id: "1B7D375C31F4A0A7"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7F1C7E7DA9B351B1"
+				item: "gtceu:phosphorus_dust"
+				type: "item"
+			}]
+			title: "磷"
+			x: -5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"648B1E09AA648798"
+				"1735403C8B0D3FAD"
+			]
+			description: [
+				"&9磷酸&f是&6流明精华&r的关键成分，它将被广泛用于诸如&6下界之星&f、&6流明粉&f和&b合成拓展&f组件等物品。"
+				""
+				"它可以通过几种同样可行的配方制作："
+				""
+				"&6磷&r、&9氧&r和&9水&r可以进行化学反应生成&9磷酸&f(需要&3大型化学反应釜&f)。"
+				""
+				"或者，你可以将&e五氧化二磷&f和水混合以获得更快的反应。"
+				""
+				"另外，你可以将&e磷灰石粉&f、&9硫酸&f和水反应，得到&a磷酸&f、&9盐酸&f和大量的&e石膏粉&f。"
+			]
+			icon: "gtceu:phosphoric_acid_bucket"
+			id: "3BB7400C8BB392D9"
+			rewards: [{
+				id: "35DF5CEAEF8B9184"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "67E12CCD296D12FD"
+					item: "gtceu:phosphoric_acid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "71BDB3CC528075E6"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "磷酸"
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0E010F5348FC89BF"]
+			description: [
+				"&2硫酸的生产有3个主要的步骤：&r"
+				"- &6硫&o&r与&9氧&r反应生成&9二氧化硫&f。&9SO₂&r也可以通过在电力高炉中用&9氧&r处理某些&e含硫粉末&r，或通过处理&e下界空气&r获得。"
+				"- &9二氧化硫&r与更多的&9氧&r反应，生成&9三氧化硫&r。"
+				"- &9三氧化硫&f与&9水&r反应生成&e硫酸&f。"
+				"{@pagebreak}"
+				"硫+水的快捷反应被锁定在大型化学反应釜，在&6HV&r阶段解锁。"
+				""
+				"你也可以通过将&9氧&r与&9硫化氢&f反应获得&a硫酸&f，&9硫化氢&f可以通过石油获得，或者通过&9氢&r和&e硫&r的组合获得。"
+				""
+				"&r你将需要大量的硫酸用于各种化学反应，因为它是化学反应中非常常见的一种成分。"
+				""
+				"硫可以通过电解许多物质获得。"
+			]
+			icon: "gtceu:sulfuric_acid_bucket"
+			id: "648B1E09AA648798"
+			rewards: [{
+				id: "1FB9EE0FCA383E6C"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "67FBB38B63BC93BB"
+					item: "gtceu:sulfuric_acid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2D5EDB5484D8E82C"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2硫酸"
+			x: -5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3BB7400C8BB392D9"]
+			description: ["&6流明精华&r有很多种用途， 但是现在，它将会用于制作你的&a合成拓展工作台&r。"]
+			id: "004344AC70AE88F1"
+			rewards: [{
+				id: "6102122169F32D7A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3A0729A4ABF16AE5"
+				item: "extendedcrafting:luminessence"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"74FEF82CA2FB3D02"
+				"004344AC70AE88F1"
+			]
+			description: ["一个&b合成拓展&f使用的常见组件。"]
+			id: "56BAC68878E11DF4"
+			rewards: [{
+				id: "788E98E9C07492B3"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1CAB8B6538E485BC"
+				item: "extendedcrafting:advanced_component"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"27692C4A58F1A183"
+				"52B20235882063BF"
+			]
+			description: ["一种高级材料，用于&a终极工作台&r和&a史诗工作台&r 。"]
+			id: "04475771966A92C3"
+			rewards: [{
+				id: "5DB215925494ED25"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "38733A0F278A11E1"
+				item: "extendedcrafting:the_ultimate_catalyst"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"04475771966A92C3"
+				"77582C534A994D7C"
+			]
+			description: ["这是一个更大的&f合成拓展&f工作台，能够处理9x9的配方。"]
+			id: "555BEBF7FD6012B7"
+			rewards: [{
+				id: "636C9B089C324417"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "07E8313832CB4834"
+				item: "extendedcrafting:ultimate_table"
+				type: "item"
+			}]
+			title: "&9终极工作台"
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"27692C4A58F1A183"
+				"2181102841205407"
+			]
+			description: [
+				"这个工作台允许你制作7x7的&f合成拓展&f工作台配方。"
+				""
+				"&9不要忘记，在你获得 f封包合成&f之前，你可以通过将你的&f合成拓展&f 作台转换为自动工作台来实现自动化。"
+			]
+			id: "77582C534A994D7C"
+			rewards: [{
+				id: "283EED18AE8CAD38"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "5986464B608F3B46"
+				item: "extendedcrafting:elite_table"
+				type: "item"
+			}]
+			title: "&9精英工作台"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["56BAC68878E11DF4"]
+			description: [
+				"有了高级工作台，您现在可以制作 5x5 的配方。"
+				""
+				"&9 在解锁 封包合成 之前，您可以通过将 合成扩展 工作台转换为自动工作台来自动化扩展合成的配方。"
+			]
+			id: "2181102841205407"
+			rewards: [{
+				id: "2D0CA383333B6AC1"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "68AA09C07197DF3B"
+				item: "extendedcrafting:advanced_table"
+				type: "item"
+			}]
+			title: "&9高级工作台"
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["718AF2C9476BE1F4"]
+			description: ["再次强调，将几个组件组合在一起可以制成催化剂。"]
+			id: "27692C4A58F1A183"
+			rewards: [{
+				id: "10AC2BDC3EEDEE13"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4D8B17F14288E756"
+				item: "extendedcrafting:elite_catalyst"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["74FEF82CA2FB3D02"]
+			description: [
+				"你可能已经注意到，要塞中的&a末地传送门&f被禁用了。"
+				""
+				"访问&a末地&f的唯一方法是...&e烤一个蛋糕&r。你可以用&e末影之眼&r来补充它。"
+				""
+				"准备好装备，吃一口，准备战斗！"
+			]
+			icon: "minecraft:dragon_head"
+			id: "56FB624B384FFAF5"
+			rewards: [{
+				id: "671C0205B990A2F1"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "5EFEF3EB5567D109"
+				type: "dimension"
+			}]
+			title: "末地…？"
+			x: -9.0d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"56FB624B384FFAF5"
+				"3000798ACA51BFDC"
+			]
+			description: [
+				"从&3集气室&r中收集的&9末地空气&r可以被送入&3真空冷冻机&r，将其转化为&9液体末地空气&r。"
+				""
+				"&9液体末地空气&r 可被送入&2蒸馏塔&r 以将其分解成各个组分。"
+				""
+				"现在正好可以提一下，&3ME输入仓&r和&3ME输出仓&r拥有极其庞大的流体容量，足以让你导入每份配方所需的200桶&9液态末影空气&r。"
+				""
+				"&2液态空气和液态下界空气也能提供不同的有用组分。"
+			]
+			icon: "gtceu:liquid_ender_air_bucket"
+			id: "399AE4E449872B8A"
+			rewards: [{
+				id: "68E1D95E0AC47C7B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7DD19A7DC7557C5D"
+					item: "gtceu:liquid_ender_air_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "30601DA91D002984"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2蒸馏液体末地空气"
+			x: -11.0d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"2BD54071AD23C73C"
+				"4669C1DCEE4AA563"
+				"5EB185AD9BD0D069"
+				"4672EE66D51C32FF"
+				"24415A26E5A0FD72"
+			]
+			description: [
+				"随着火箭的建造和燃料的装载，是时候进行发射前检查了。"
+				""
+				"-&e确保你穿着宇航服&r（四件套），并且它还有一个装满氧气的罐子。"
+				""
+				"-两个 &aWaystones&r，一个先设置好来带你回家。"
+				""
+				"当你确定你已经准备好了，坐在你的火箭上，按下 &e空格&r。"
+				""
+				"起飞！"
+			]
+			icon: "ad_astra:moon_globe"
+			id: "281C7940CD437B69"
+			rewards: [{
+				id: "46FEAACBB5D75703"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "ad_astra:moon"
+				icon: "ad_astra:moon_globe"
+				id: "3458BC33000F9D0A"
+				title: "登上月球"
+				type: "dimension"
+			}]
+			title: "&9带我飞向月球"
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["56FB624B384FFAF5"]
+			description: [
+				"解决了末影龙之后，请寻找漂浮在主岛边缘半空中的末地折跃门。"
+				""
+				"小心地将&e&a末影珍珠&f&r扔进中央(有传送门纹理的地方)来传送到末地外岛。"
+				""
+				"到达那里后，收集一些 &6 紫颂花 &r。你必须破坏花本身才能得到它：简单地紫颂植物的茎不会掉落花。"
+				""
+				"要返回主岛，请将末影珍珠扔进在外岛的末地折跃门中。"
+			]
+			id: "131EAE1541E9C780"
+			rewards: [{
+				id: "60BBAE32BB4AD8C3"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 6L
+				id: "32406EDBF9A81C73"
+				item: "minecraft:chorus_flower"
+				type: "item"
+			}]
+			title: "紫颂花"
+			x: 7.5d
+			y: 2.75d
+		}
+		{
+			dependencies: ["193B7038EAB6EFA3"]
+			description: [
+				"&9一阶火箭&r足以到达月球，而且还需要一个发射台来发射火箭。"
+				""
+				"放下火箭后，可以潜行右键单击火箭以打开 GUI，您可以在其中添加燃料并打开火箭的内部存储空间。"
+			]
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_1_rocket"
+				tag: {
+					BotariumData: {
+						StoredFluids: [{
+							Amount: 0L
+							Fluid: "minecraft:empty"
+						}]
+					}
+				}
+			}
+			id: "4669C1DCEE4AA563"
+			rewards: [{
+				id: "558D57ABDD9D65EC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "424E9CDF84333ED6"
+					item: "ad_astra:tier_1_rocket"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					id: "54E7FCF98F491577"
+					item: "ad_astra:launch_pad"
+					type: "item"
+				}
+			]
+			title: "&9火箭"
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["193B7038EAB6EFA3"]
+			description: [
+				"太空探险最重要的一步——为自己制作一套宇航服。"
+				""
+				"这套宇航服可以让你在太空中呼吸，这一点很重要。"
+				""
+				"如果你想，你可以通过时装盔甲按钮隐藏宇航服。"
+				""
+				"当你来到&9IV&r阶段，你可以解锁&6夸克高科™盔甲套装&r，它不仅可作为&bAd Astra&r的下界合金航天服，还能带来其他好处。"
+			]
+			icon: {
+				Count: 1
+				id: "ad_astra:space_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2BD54071AD23C73C"
+			rewards: [{
+				id: "34CD9BF01139C350"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "38C1C6B13615C023"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ad_astra:space_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "ad_astra:netherite_space_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "任意太空头盔"
+					type: "item"
+				}
+				{
+					id: "3A62F5CB5B5A5502"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ad_astra:space_suit"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "ad_astra:netherite_space_suit"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "任意太空服"
+					type: "item"
+				}
+				{
+					id: "7C26518F22174230"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ad_astra:space_pants"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "ad_astra:netherite_space_pants"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "任意太空裤"
+					type: "item"
+				}
+				{
+					id: "65ADF4142C0B925F"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ad_astra:space_boots"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "ad_astra:netherite_space_boots"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "任意太空靴"
+					type: "item"
+				}
+			]
+			title: "&9宇航服"
+			x: 4.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"247F4985B9ACE568"
+				"2181102841205407"
+				"01CC71429CFCAE0B"
+			]
+			description: ["&9Nasa工作台&r可以使用各种部件制作火箭。"]
+			id: "193B7038EAB6EFA3"
+			rewards: [{
+				id: "241FC93655A20BDE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "是时候进行纵向思考了"
+			tasks: [{
+				id: "6A2347A15D82ED0A"
+				item: "ad_astra:nasa_workbench"
+				type: "item"
+			}]
+			title: "&9格雷科技的火箭"
+			x: 3.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["17312BF0197B87A8"]
+			description: ["即使是简单的火箭也需要&e双层板&r来建造。最简单的火箭由&e钢&r制成。"]
+			id: "247F4985B9ACE568"
+			rewards: [{
+				id: "66D891D3D0BD4E6D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "798A23BC2D1E704F"
+				item: "gtceu:double_steel_plate"
+				type: "item"
+			}]
+			x: 4.25d
+			y: -12.5d
+		}
+		{
+			dependencies: ["5E2489DE2E840738"]
+			description: ["将&9氧气&r和&9二甲基肼&r混合在一起制成&9火箭燃料&r。"]
+			icon: "gtceu:rocket_fuel_bucket"
+			id: "24415A26E5A0FD72"
+			rewards: [{
+				count: 2
+				id: "38B02071529926AE"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "645B1719FA830B75"
+					item: "gtceu:rocket_fuel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "544FF8F9BB179C30"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"5DA5231489336B1B"
+				"374EB1BB1E2F6B9C"
+				"5878D53EB85F3881"
+			]
+			description: ["这需要一个&eHV&r化学反应釜。&9二甲胺&r和&9一氯胺&r结合在一起成为&9二甲基肼&r。&2你也可以将甲醇、氨和&a次氯酸&f结合。"]
+			icon: "gtceu:dimethylhydrazine_bucket"
+			id: "5E2489DE2E840738"
+			rewards: [{
+				count: 3
+				id: "1C076188D1C62B2C"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3D4A44BB8FD800F9"
+					item: "gtceu:dimethylhydrazine_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5B5C8165A62A16AE"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "二甲基肼"
+			x: 7.5d
+			y: -8.75d
+		}
+		{
+			dependencies: ["7A09229ACC000B09"]
+			description: [
+				"&9氢&r和&9氮&r在&eHV&r化学反应釜中合成&9氨&r。"
+				""
+				"获取氮的一个简单方法是离心&9空气&r，这需要你建造一个&3集气室&r。你也可以电解&6硝石&r，在&3蒸馏塔&r中蒸馏&9发酵生物质&r，或者&2在蒸馏塔中大量蒸馏液态空气&f。"
+			]
+			icon: "gtceu:ammonia_bucket"
+			id: "374EB1BB1E2F6B9C"
+			rewards: [{
+				id: "64CE305C66916861"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "770D687340CEC979"
+					item: "gtceu:ammonia_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "47BC51C82CC64BCA"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2氨"
+			x: 7.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7A09229ACC000B09"]
+			description: [
+				"&9水&r和&9氯&r可以合成&9次氯酸&r。如果你加入&9汞&r作为催化剂，产量会大大提高。"
+				""
+				"&e请注意，&a次氯酸&f &a盐酸&f是不同的物质。&r"
+				""
+				"你已经从制作塑料的过程中熟悉了氯的生产，但获取汞的一个重要来源是&2离心&e红石&r。"
+			]
+			icon: "gtceu:hypochlorous_acid_bucket"
+			id: "5DA5231489336B1B"
+			rewards: [{
+				id: "74161C0370473D5A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5E85DD8FC98BBCC9"
+					item: "gtceu:hypochlorous_acid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "73BB5AEA7D105B60"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 6.25d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7A09229ACC000B09"]
+			description: ["&9氧&r、&9氢&r和&e碳&r在&3化学反应器&r中结合生成&9甲醇&r。"]
+			icon: "gtceu:methanol_bucket"
+			id: "5878D53EB85F3881"
+			rewards: [{
+				id: "5AD6DCD80667ABA1"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "346BA20113588F1F"
+					item: "gtceu:methanol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1B40EF1174810FF5"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "甲醇"
+			x: 8.75d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5C4E189A3E401566"]
+			description: [
+				"化学反应来了。"
+				""
+				"现在可能看起来很疯狂，但你会想要给所有需要处理的化学配方都分配一个专门的&3&a化学反应釜&f&r。你可能想等到你有一个稳定的自动合成基础后再做这件事……当你可以直接从AE2系统请求合成&a化学反应釜&f时，痛苦会少很多。"
+			]
+			disable_toast: true
+			id: "7A09229ACC000B09"
+			shape: "hexagon"
+			tasks: [{
+				id: "36DC2D981E7898DD"
+				item: "gtceu:mv_chemical_reactor"
+				type: "item"
+			}]
+			title: "MV化学反应釜"
+			x: 7.5d
+			y: -12.5d
+		}
+		{
+			dependencies: [
+				"281C7940CD437B69"
+				"5F109188BE4D9767"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"月亮是一块贫瘠、毫无生气的岩石......你为什么想来这里呢？"
+				""
+				"一个主要的吸引力是 &6月壤&r，它构成了月球表面，是获得 &9氘&r 的有效手段。它可用于生产 &9宇宙合金&r、&9氚&r、聚变等离子体以及结晶 &6双锂&r。"
+				""
+				"月球还包含 &e氘&r 和 &e氦-3&r 的流体沉积物，您可以使用 &3流体钻机&r 收获它们。但是，您需要使用二级流体钻机来提取它，因为氘和氦-3 的量太少，无法从一级流体钻机中得到任何东西。"
+				""
+				"太空探索在这个包中不是强制性的，所以如果你不想用 &bAd Astra！&r 探索太空，那么你可以离心 &9氢&r 获得 &e氘&r。"
+				"{@pagebreak}"
+				"请记住，跳过这个奖励要小得多，你需要大量的氢气来补偿，尽管你不需要太多的氢气来做第一台 &3微型宇宙投影仪。"
+				""
+				"在 &6HV&r 时代，更有效地在 &9IV&r 时代，您也可以从处理 &9末地空气&r 中获得这个，这可能比去月球更好，这取决于您的情况。&r"
+				""
+				"还有一些矿石在主世界很稀有，但在月球上储量丰富。具体来说，月球含有大量的&6钛&r（以&6铝矿石&r和&6钛铁矿&r的形式存在）、&6铬&r（以&6铬铁矿&r的形式存在）以及&6氟&r（以&6萤石矿&r的形式存在）。"
+			]
+			icon: "gtceu:deuterium_bucket"
+			id: "7DE2C9292A09FC76"
+			rewards: [{
+				id: "7D1DF49C64A72FE6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "585B4986E1D33DF9"
+					item: "gtceu:deuterium_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "38A5BF7FD03E9DE3"
+					item: "kubejs:moon_dust"
+					type: "item"
+				}
+			]
+			title: "&2氘"
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"6C1AAFF54A2ADB45"
+				"5BE3E37772FAF6CB"
+			]
+			description: ["&6地狱物质&r和&6末影珍珠&r可以合成界外物质（Extraterrestrial Matter）。"]
+			hide_until_deps_visible: true
+			id: "790E3275E88265E3"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "479BA190EDA1D5F0"
+				item: "hostilenetworks:end_prediction"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7DE2C9292A09FC76"]
+			description: [
+				"这是您的第一台&3围观宇宙投影仪&r。"
+				""
+				"这些结构用于投影&e微型宇宙&r，并将&6微型采掘机&r送入其中，以获取有价值的战利品，如&6矿石&r、&6宝石&r，以及无法以其他方式获得的物品&r，如&6氡盐&r和&6硅岩&r。&e大多数微型采掘机都是&6完全可重复使用的&r，包括你的第一个。&r"
+				""
+				"微型宇宙投影仪是&b格雷科技&r多方块，这意味着它们在输入、输出方块放置方面与其他机器一样灵活：&e总线和仓的位置可以与任何微型宇宙投影仪外壳交换&r。"
+				""
+				"1个&6HV能源仓&r支持高达1024 EU/t（即2A HV）的配方。要处理其余部分，您需要将多方块升级到至少&eEV功率&r（即1A EV或4A HV），即&62个HV能源仓&r或&61个EV能源仓&r。采掘任务配方也可以超频，每次投影仪的能量等级增加时，速度就会增加。"
+				""
+				"将鼠标悬停在微型宇宙投影仪上，然后按&8U&r查看所有可用的采掘任务。"
+				""
+				"&6潜行右键&r主方块以启用世界预览。"
+			]
+			icon: "monilabs:basic_microverse_projector"
+			id: "5B07A88C0BFF6586"
+			rewards: [{
+				id: "699824225F37A71A"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1E96DAB3E49D7362"
+					item: "monilabs:basic_microverse_projector"
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "17E44DB94862D5B7"
+					item: "monilabs:microverse_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2F0E8511C560E506"
+					item: "gtceu:tempered_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "61C9E687614DDE69"
+					item: "gtceu:assembly_line_grating"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "59B3DAF64E6E321D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0481E2A193C0B956"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "53D427A60B944BB3"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "252519281545DAD2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2基础微型宇宙投影仪"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"7DE2C9292A09FC76"
+				"790E3275E88265E3"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"非常易变。"
+				""
+				"[\"\",{\"text\":\"一种用于\"},{\"underlined\":true,\"text\":\"修复微观宇宙的试剂。\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1EA5F30C5ACADBA9\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"text\":\"点击了解更多\"}}}]"
+				""
+				"有多种方法可以生产&6量子通量&r。所有方法都可行，因此请找出最适合您的方法。"
+			]
+			id: "4F572CA3678CB287"
+			rewards: [{
+				id: "7C3644C76B5E1C49"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "326F637FA66766CF"
+				item: "monilabs:quantum_flux"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"131EAE1541E9C780"
+				"6A8764DDD3489EE8"
+			]
+			dependency_requirement: "one_completed"
+			description: ["放置一个&6传送石碑&r，设置一个容易记住的名称（如果你想其他玩家也能访问，请启用&6全局&r），以便能够轻松传送到该位置，无论是使用&6传送卷轴&r、&6传送石&r还是另一个传送石碑。"]
+			icon: "waystones:waystone"
+			id: "5EB185AD9BD0D069"
+			rewards: [{
+				id: "57F0241771210D36"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 2L
+				id: "60BBF5D0DFEB3B9A"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "&9考虑使用传送石碑"
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["66FCC26399376B55"]
+			description: ["传送石碑也会自然地在世界各地生成，因此没有什么能阻止您简单地四处漫游并偷取传送石碑以满足自己的需要。"]
+			icon: "minecraft:ender_eye"
+			id: "6A8764DDD3489EE8"
+			tasks: [{
+				id: "096445386AE9F109"
+				type: "checkmark"
+			}]
+			title: "探索是有回报的！"
+			x: 8.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"77582C534A994D7C"
+				"53EC3831D66769CA"
+			]
+			description: [
+				"使用&6钻石合成组件&r，&3自动工作台&r现在可以用于自动化任何大小的合成表-包括3X3。"
+				""
+				"每个&3自动工作台&r的右上角有三个配方储存槽。要配置一个配方，需要在合成格内放入你需要自动化的配方，之后通过&8Shift+左键点击&r其中一个配方槽将配方保存到工作台。"
+				""
+				"保存的配方必须通过&8左键点击&r来选择，以指示应该制作该配方。一次只能选择一个配方。"
+				"{@pagebreak}"
+				"最后，在工作台顶部放置一个存储方块—&3&a自动工作台&f&r不能输入物品，&e只能从该存储物方块拉取物品&r。此时你可以将原料放入存储方块，并向工作台输入&aRF&r能量以开始自动化合成。"
+				""
+				"作为对复杂物流的补偿，这些工作台的吞吐能力可与完全加速的&3分子装配室&r相媲美。"
+			]
+			icon: "extendedcrafting:basic_auto_table"
+			id: "0DB8063A7972E1C0"
+			tasks: [{
+				id: "583E42747EFEE1D3"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "extendedcrafting:basic_auto_table"
+							}
+							{
+								Count: 1b
+								id: "extendedcrafting:advanced_auto_table"
+							}
+							{
+								Count: 1b
+								id: "extendedcrafting:elite_auto_table"
+							}
+							{
+								Count: 1b
+								id: "extendedcrafting:ultimate_auto_table"
+							}
+							{
+								Count: 1b
+								id: "extendedcrafting:epic_auto_table"
+							}
+						]
+					}
+				}
+				title: "任意自动工作台"
+				type: "item"
+			}]
+			title: "自动合成台"
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["193B7038EAB6EFA3"]
+			description: [
+				"&9氧气装载机&r 用于将氧气装入你的太空服，使你可以用于探索外太空。"
+				""
+				"如果您希望在月球上建立基地，那么值得研究一下&9氧气分配器&r和&9氧传感器&r。之后，您甚至可以建造&9重力调节器&r，它可以让您控制重力本身！"
+			]
+			icon: "ad_astra:oxygen_loader"
+			id: "4672EE66D51C32FF"
+			rewards: [{
+				id: "1275BF28D76C3304"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3B048AD7B91B4F7C"
+					item: "ad_astra:oxygen_loader"
+					type: "item"
+				}
+				{
+					id: "0CD10AB892FC2DEF"
+					item: {
+						Count: 1
+						id: "ad_astra:gas_tank"
+						tag: {
+							BotariumData: {
+								StoredFluids: [{
+									Amount: 1000L
+									Fluid: "gtceu:oxygen"
+								}]
+							}
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9在太空呼吸"
+			x: 3.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["281C7940CD437B69"]
+			description: [
+				"既然你已经去过月球了，考虑一下去&6其他行星&r吧。"
+				""
+				"每个星球都像&e月球&r一样拥有丰富的资源，以及新颖独特的矿石。要想到达那里，你需要一艘&6更好的火箭&r。"
+				"{@pagebreak}"
+				"有了&3二级火箭&r，你就能前往&e火星&r了。火星上拥有&6白钨矿&r、&6毒砂&r、&6钒钾铀矿&r、&6硼砂&r，以及液体&9氟&r矿脉。"
+				""
+				"有了&3三级火箭&r，你就能到达&e水星&r和&e金星&r。出发前，先做一套&e下界合金航天服&r，否则大气层会把你&c烧死&r。\n\n水星含有&6辉银矿&r，用于提取&e铟&r、&6钚&r和&6硫钌矿&r，以及含有&9烈焰之炽焱&r、&9过硫酸钠&r和…&9汞&r的流体矿脉。\n金星拥有&6磷钇矿&r、&6硫镓铜矿&r、&9硫酸&r流体矿脉，以及大量的&6铂族矿石&r。"
+				""
+				"借助&3四级火箭&r，你可以抵达&e霜原星&r。霜原星拥有&6硅岩&r、&6凯特明&r、&6钨铅矿&r、&6铱锇矿&r和&6锇铱矿&r，以及&6冰晶石&r流体矿脉。"
+			]
+			icon: "ad_astra:glacio_globe"
+			id: "62C85A1F451C4855"
+			invisible: true
+			rewards: [{
+				id: "148F206D2B3F2EAF"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "我们必须想象法兰克·辛纳屈是幸福的。"
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "199AA113DCFEBFDD"
+				type: "dimension"
+			}]
+			title: "&9……让我在繁星间嬉戏"
+			x: 1.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0C4E18B05F9E68DE"]
+			description: [
+				"&6钻探工具包&r是发送&9微型矿工&r去做各种任务所必需的。这些工具包便宜，所以确保你始终保持一定的库存。"
+				""
+				"更高级的微矿工将使用更高级的&6钻探工具&r，所以要习惯制作它们。"
+			]
+			id: "798284BA30D818DA"
+			rewards: [{
+				id: "559707AB8A8FF58B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "12E132ED1EBB8224"
+				item: "kubejs:basic_drilling_kit"
+				type: "item"
+			}]
+			title: "钻孔套件"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6169C04DF463502F"]
+			description: ["一些微型采掘机使用&6宝石探测器&r来寻找宝石而不是矿石，还有其他的&6稀有材料&r也是。"]
+			id: "2D0DF78F71760F00"
+			rewards: [{
+				id: "6F3E0BE43F386D11"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1923177CCC7CB6F7"
+				item: "kubejs:gem_sensor"
+				type: "item"
+			}]
+			title: "&9宝石探测器"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5B07A88C0BFF6586"
+				"4F572CA3678CB287"
+			]
+			description: [
+				"既然你已经拥有了&3微型宇宙投影仪&r，接下来你需要为&6微型采掘机&r投影一个微型宇宙供其使用。这需要使用&6宇宙创造数据&r和相当多的&6量子通量&r。"
+				""
+				"在&bEMI&r中查看创造数据的用途时，你会发现它将微型宇宙类型更改为“普通”。在相当长的一段时间内，所有微型采掘机都将需要“普通”类型的微宇宙来运行。"
+				""
+				"投影出你的微型宇宙后，投影仪的内部将会发生变化，你应该准备好启动你的首个微型宇宙采掘任务了。"
+			]
+			id: "7ACF867DECE1C37F"
+			tasks: [{
+				id: "42587449855B384F"
+				item: "kubejs:universe_creation_data"
+				type: "item"
+			}]
+			title: "投影微型宇宙"
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["281C7940CD437B69"]
+			description: [
+				"如果你想建立地外基地，或进行比一次采矿之旅更长时间的作业，&3Ad Astra&r提供了一些机器，它们会对你的目标有所帮助，甚至必不可少。"
+				""
+				"1. &3氧气分配器&r。在通入电力和&9氧气&r后，这台机器会在周围制造一片可供呼吸的空气区域，该区域会扩展以适应其所在环境，最大体积可达六千（6000）格方块。它还能防止该区域内的&9水&r结冰，因此是&3碎岩机&r运行所必需的。"
+				""
+				"2. &3氧气传感器&r。当处于有氧环境中时，该方块会发出红石信号并亮起绿灯。摘下头盔前先检查一下，确保自己不会窒息！"
+				""
+				"3. &3重力正常化器&r。这台机器在&5EV&r解锁，通电后可以像氧气分配器一样控制附近的重力。如果&b月球&r或&b轨道&r上的低重力让你感到困扰，不妨试试它！"
+			]
+			icon: "ad_astra:space_painting"
+			id: "4288A253129B1E75"
+			tasks: [
+				{
+					id: "590467B0584D0075"
+					item: "ad_astra:oxygen_distributor"
+					type: "item"
+				}
+				{
+					id: "01DCC71F3DEA223F"
+					item: "ad_astra:oxygen_sensor"
+					type: "item"
+				}
+				{
+					id: "5AFCEFEA48FF7835"
+					item: "ad_astra:gravity_normalizer"
+					type: "item"
+				}
+			]
+			title: "地外居所"
+			x: 3.5d
+			y: -3.0d
+		}
+	]
+	title: "深入微型宇宙"
+}

@@ -1,0 +1,4051 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "progression"
+	group: "0D5BFFD0A5E49312"
+	icon: "minecraft:writable_book"
+	id: "395B849AC6294153"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1A30472430354F1E"]
+			dependency_requirement: "one_completed"
+			description: [
+				"沿着这条线的电路是 LV 电路，在合成中没有区别。"
+				""
+				"&2电子电路&r 在成本和生产方面是最差的，但你必须从这些东西开始。"
+				""
+				"&2集成电路&r 是介于 &2电子电路和微型处理器&r之间的中间层。&r"
+				""
+				"最后是 &2微型处理器&r，它花费最少的努力。"
+			]
+			id: "5B6811964444497F"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "5CC360480ECB69E3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				icon: "kubejs:lv_universal_circuit"
+				id: "6DFE042FD9FCC8D1"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/lv"
+					}
+				}
+				title: "任意LV电路"
+				type: "item"
+			}]
+			title: "LV 电路"
+			x: -9.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3B639F4061B00F1A"]
+			dependency_requirement: "one_completed"
+			description: [
+				"这一横行的电路都是MV级别的，可以在配方中互相替代。"
+				""
+				"模式保持不变：最右边的电路产出数量更大，总体上更容易生产。"
+			]
+			id: "1510DC51CDC3F609"
+			rewards: [{
+				id: "19D2362986C4A604"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				icon: "kubejs:mv_universal_circuit"
+				id: "51CD461474675310"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/mv"
+					}
+				}
+				title: "任意MV电路"
+				type: "item"
+			}]
+			title: "MV 电路"
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6169C04DF463502F"]
+			dependency_requirement: "one_completed"
+			description: [
+				"这条产线下的电路都是HV的，都可以用于替换原先的配方。"
+				""
+				"模式保持不变：最右侧的电路数量较多，且整体上更容易生产。"
+			]
+			id: "01CC71429CFCAE0B"
+			rewards: [{
+				id: "5B1E3663222FD07B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				icon: "kubejs:hv_universal_circuit"
+				id: "75DC170D1A2B3236"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/hv"
+					}
+				}
+				title: "任意HV电路"
+				type: "item"
+			}]
+			title: "HV 电路"
+			x: -6.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7E09D4E00BFA4970"]
+			dependency_requirement: "one_completed"
+			description: [
+				"这条线路上的电路是 EV 级别，都可以在配方中替换。"
+				""
+				"模式保持不变：最右边的电路产出数量更大，总体上更容易生产。"
+			]
+			id: "22B3F2351CB4B7D8"
+			rewards: [{
+				id: "08C1BE8B4DB28C99"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				icon: "kubejs:ev_universal_circuit"
+				id: "53B9C726DD479B51"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/ev"
+					}
+				}
+				title: "任意EV电路"
+				type: "item"
+			}]
+			title: "EV 电路"
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["39FD6F1076559156"]
+			dependency_requirement: "one_completed"
+			description: [
+				"沿着这条线的电路是 IV 级别的，都可以在配方中替代。"
+				""
+				"模式保持不变：最右边的电路产出数量更大，总体上更容易生产。"
+			]
+			id: "2179B83440CEF343"
+			tasks: [{
+				icon: "kubejs:iv_universal_circuit"
+				id: "4FBA73EEA5437DC6"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/iv"
+					}
+				}
+				title: "任意IV电路"
+				type: "item"
+			}]
+			title: "IV 电路"
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4DB622A78605A2EB"]
+			dependency_requirement: "one_completed"
+			description: [
+				"这条线路上的电路均为LuV级别，并且可以在配方中互相替代。"
+				""
+				"模式保持不变：越右侧的电路需求量越大，整体上也更容易生产。"
+				""
+				"是LuV，不是LUV。"
+			]
+			hide_dependency_lines: false
+			id: "536CEDA3142BCE63"
+			tasks: [{
+				icon: "kubejs:luv_universal_circuit"
+				id: "42DE11F1A04B0B97"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/luv"
+					}
+				}
+				title: "任意LuV电路"
+				type: "item"
+			}]
+			title: "LuV 电路"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["521977C7165229F1"]
+			dependency_requirement: "one_completed"
+			description: ["沿着这条线的电路是 ZPM级别的，都可以在配方中替换。"]
+			disable_toast: true
+			id: "0472A05CFBF4A2F0"
+			tasks: [{
+				icon: "kubejs:zpm_universal_circuit"
+				id: "29F9B9784EDCAC70"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/zpm"
+					}
+				}
+				title: "任意ZPM电路"
+				type: "item"
+			}]
+			title: "ZPM 电路"
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["115B96B2092D671E"]
+			dependency_requirement: "one_completed"
+			description: ["沿着这条线的电路是UV的，并且可以在配方中全部替换。"]
+			id: "519A11FDC6A7EF21"
+			tasks: [{
+				icon: "kubejs:uv_universal_circuit"
+				id: "5D3D61A04CC17374"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/uv"
+					}
+				}
+				title: "任意UV电路"
+				type: "item"
+			}]
+			title: "UV 电路"
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["01E542E1C9DAF5B4"]
+			dependency_requirement: "one_completed"
+			description: ["沿着这条线的电路是 UHV 级别的，都可以在配方中使用 UHV 通用电路替换。"]
+			id: "0C50D78D8F63CAFE"
+			tasks: [{
+				icon: "kubejs:uhv_universal_circuit"
+				id: "23886E0727C34288"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/uhv"
+					}
+				}
+				title: "任意UHV电路"
+				type: "item"
+			}]
+			title: "&9UHV 电路"
+			x: 2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["077AA27F26B7831F"]
+			description: [
+				"&o注意：此任务接受任何电压的能量单元(LV，MV，HV，EV，IV)。&r"
+				""
+				"解锁了 &b&d格雷科技&f &e&a能量存储&f&r 后，你可以制作 &a&a能量单元&f&r 用于 GT 电动工具。"
+				""
+				"&2新增的电钻在 LV 等级可以挖掘 3x3x1 的区域，在 MV 等级可以挖掘 3x3x3 的区域。"
+				""
+				"&a更高等级的&f 电钻可以挖掘 5x5x5、7x7x7 和 9x9x9 的区域！按住 Shift 右键点击以改变挖掘区域。&r"
+				""
+				"使用相应等级的 &e电池&r 或适当等级的 &3机器&r、&3电池箱&r 或 &3充电器&r 为其充电。 "
+				""
+				"你可能还想看看 &e电锯&r 用于大规模伐木，或者 &e扳手&r 用于快速拆卸机器。&a其他&f 电动工具可能不值得制作。"
+			]
+			id: "2280472741683581"
+			tasks: [{
+				id: "028CED757315461B"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_power_unit"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_power_unit"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_power_unit"
+							}
+							{
+								Count: 1b
+								id: "gtceu:ev_power_unit"
+							}
+							{
+								Count: 1b
+								id: "gtceu:iv_power_unit"
+							}
+						]
+					}
+				}
+				title: "任意动力装置"
+				type: "item"
+			}]
+			title: "&d格雷科技&f 电动工具"
+			x: 17.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["2E8BFA2E719B1C47"]
+			dependency_requirement: "all_started"
+			description: ["携带东西。"]
+			disable_toast: true
+			id: "3270496124969A51"
+			tasks: [{
+				id: "204DF036220B3222"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "&9背包"
+			x: 12.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"0A9BC922CF76F48A"
+				"7DB174443D7FAFA0"
+			]
+			description: ["携带&3&l&o&n更多&r的东西。"]
+			disable_toast: true
+			id: "6DEA5CE28A667453"
+			tasks: [{
+				id: "12C73A9D54273F41"
+				item: "sophisticatedbackpacks:netherite_backpack"
+				type: "item"
+			}]
+			title: "&9谐振背包"
+			x: 12.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3F6EDC2481D5877F"
+				"2C89DAD26E08E382"
+			]
+			dependency_requirement: "all_started"
+			description: ["携带&o更多&r的东西。"]
+			icon: {
+				Count: 1
+				id: "sophisticatedbackpacks:iron_backpack"
+				tag: {
+					contentsUuid: [I;
+						890972236
+						1590249428
+						-1212807776
+						575640463
+					]
+					inventorySlots: 54
+					upgradeSlots: 2
+				}
+			}
+			id: "1F976B197DEFF654"
+			rewards: [{
+				id: "704ED841DA5BC038"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F9D573211B5B2FB"
+				item: {
+					Count: 1
+					id: "sophisticatedbackpacks:iron_backpack"
+					tag: {
+						contentsUuid: [I;
+							890972236
+							1590249428
+							-1212807776
+							575640463
+						]
+						inventorySlots: 54
+						upgradeSlots: 2
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "&9硬化背包"
+			x: 12.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"3AB0402B19DD5BA8"
+				"1F976B197DEFF654"
+			]
+			description: ["携带&o&l更多&r东西。"]
+			disable_toast: true
+			id: "503CA19637471E6E"
+			rewards: [{
+				id: "68A04B6D946072DA"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7AE450006E9274BE"
+				item: {
+					Count: 1
+					id: "sophisticatedbackpacks:gold_backpack"
+					tag: {
+						contentsUuid: [I;
+							-2079088966
+							795101541
+							-1099241216
+							-1042767112
+						]
+						inventorySlots: 81
+						upgradeSlots: 3
+					}
+				}
+				type: "item"
+			}]
+			title: "&9强化背包"
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"27A80F018F59EF1E"
+				"503CA19637471E6E"
+			]
+			description: ["携带&l&o&n更多&r的东西。"]
+			disable_toast: true
+			id: "0A9BC922CF76F48A"
+			shape: "square"
+			tasks: [{
+				id: "76D574F61E10C5A2"
+				item: {
+					Count: 1
+					id: "sophisticatedbackpacks:diamond_backpack"
+					tag: {
+						contentsUuid: [I;
+							1998719540
+							-2126561006
+							-1970026112
+							791982398
+						]
+						inventorySlots: 108
+						upgradeSlots: 5
+					}
+				}
+				type: "item"
+			}]
+			title: "&9信素背包"
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"3B3F46345D39CAE2"
+				"544E87F5E356FE10"
+				"044553423097C3C7"
+			]
+			description: [
+				"&6钌钨钼合金&r是&6钌&r、&6钨&r和&6钼&r的合金，从名字就能看出来。"
+				""
+				"这种合金在 &3 电力高炉中冶炼，然后在 &3 真空冷冻机&r 中冷却。"
+				""
+				"目前，&6钌&r必须从&6铂系矿泥&r中提取。"
+			]
+			disable_toast: true
+			id: "5D0A642048AF909B"
+			rewards: [{
+				id: "3B897E2EDE9863CC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1B62381FBD08C4A9"
+				item: "gtceu:rtm_alloy_ingot"
+				type: "item"
+			}]
+			title: "&9钌钨钼合金锭"
+			x: 20.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5D0A642048AF909B"]
+			description: [
+				"&6钌钨钼合金&r是第四种可用的线圈材料，将你的电力高炉的工作温度提高到4500K，使其能够处理更高级的材料。"
+				""
+				"有了这些线圈，你现在可以冶炼&6碳化钽&r，这是&3合金冶炼炉&r所需的材料。"
+			]
+			disable_toast: true
+			id: "6DC635766CD40FFF"
+			rewards: [{
+				id: "1E12312DDA4B31D0"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 16L
+				id: "7C94792375FF4CAB"
+				item: "gtceu:rtm_alloy_coil_block"
+				type: "item"
+			}]
+			title: "&9钌钨钼合金线圈方块"
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["06E9B9DDDB245F38"]
+			description: [
+				"现在考虑使用&e喷气背包&r可能有点早，但如果你真的想制作这个酷炫的装备，我不会阻止你。"
+				""
+				"还有一个关于&b&d末影接口&f&r的喷气背包任务链(从&e&a导电铁喷气背包&f&r开始)。虽然最终你都需要制作，但那是很久以后的事了，所以除非你 &o真的&r 喜欢飞行，否则可以忽略至少一个任务链。"
+			]
+			disable_toast: true
+			id: "712023557B5B1812"
+			subtitle: "飞行很爽。但也很贵。"
+			tasks: [{
+				id: "0AEBB08D9E593A5B"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:leadstone"
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 15.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["7842EC1C389C4B7E"]
+			description: [
+				"能够飞行很棒。这是第一个使用 &b&d末影接口&f&r 材料的喷气背包。"
+				""
+				"还有一个关于 &b&a热力膨胀&f&r 喷气背包的任务链(从 &e&a铅石喷气背包&f&r 开始)。最终你需要制作两者，但那是很久以后的事了，所以除非你&o真的&r喜欢飞行，否则可以忽略至少一个任务链。"
+			]
+			disable_toast: true
+			id: "6ABF927014F8B79D"
+			rewards: [{
+				id: "62368D332C0269E6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "31C521D0A2BB2C03"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:conductive_iron"
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 14.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"64F45D98FA48D834"
+				"6ABF927014F8B79D"
+				"1AA0A089DCA17FC8"
+				"273F3F8DD6A3DCC5"
+			]
+			description: ["飞得更快很好。"]
+			disable_toast: true
+			id: "7B1D349ADD9D1140"
+			rewards: [{
+				id: "49D423562296D2C1"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "201BBD5AAF78AE0C"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:electrical_steel"
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "钢铁侠2"
+			x: 14.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"0607A59215F0F8B3"
+				"7B1D349ADD9D1140"
+			]
+			description: ["飞得更快，更漂亮。"]
+			disable_toast: true
+			id: "15A43AB700CADF2D"
+			rewards: [{
+				id: "3D990FB80B9FA05C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7F66940735049C04"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:energetic"
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "钢铁侠3"
+			x: 14.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"1CA6D620309F2B9E"
+				"3BD20358F137E7C6"
+				"712023557B5B1812"
+				"3F6EDC2481D5877F"
+			]
+			description: ["更好的飞行。"]
+			disable_toast: true
+			id: "4542BF5E00FCBEA1"
+			tasks: [{
+				id: "60D1C9D97E874348"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:hardened"
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 15.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"28854E7AC91786E9"
+				"15A43AB700CADF2D"
+			]
+			description: [
+				"&a天使指环&r 实际上比喷气背包慢，但它可以创造飞行，不需要燃料。"
+				""
+				"用天使指环还是喷气背包来处理日常事务？这取决于您。但天使指环是每个喷气背包中的一种成分，所以如果你想要任何一个喷气背包，你最终都需要制作一个。"
+			]
+			disable_toast: true
+			id: "2923E98849358E16"
+			rewards: [{
+				count: 2
+				id: "44AA63D5750C74A0"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			subtitle: "我的漫威宇宙双关语快用完了。"
+			tasks: [{
+				id: "1E1C020C525B7F47"
+				item: "better_angel_ring:angel_ring"
+				type: "item"
+			}]
+			title: "&9惊奇……队长？我不知道"
+			x: 14.75d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6F5BB99060FF03AC"]
+			description: ["这个阶段没什么特别之处。"]
+			id: "4EB9D1ADC4814330"
+			shape: "hexagon"
+			tasks: [{
+				id: "2AAFA7BC6C6517A8"
+				item: "kubejs:optical_processor_computer"
+				type: "item"
+			}]
+			title: "第二种九阶电路"
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"4EB9D1ADC4814330"
+				"7AF06CB391779388"
+			]
+			description: ["你的第一个&aUEV&r电路。有了这个级别的电路，您就打开了通往扭曲现实法则的技术奇迹的大门。"]
+			id: "07057CDE4E021BA7"
+			shape: "hexagon"
+			tasks: [{
+				id: "6F4F2E13D73644F0"
+				item: "kubejs:optical_processor_mainframe"
+				type: "item"
+			}]
+			title: "&9第一种十阶电路"
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0C9A9F33EEA3AB5E"]
+			description: [
+				"在微型宇宙碎片中组装&6光学电路&r相当棘手且不稳定，但成功组装是构建完美电路——&6超维度处理器主机&r的关键。\n&6光学超维度CPU内核&2非常脆弱，有可能完全失效，因此您必须创造性地实现这些内核的自动化。&r"
+				""
+				"&6光学跨维度 CPU 核心&r非常脆弱，有几率完全失败，所以你得发挥创意来实现自动化。"
+				""
+				"&6超维度处理器主机&r的独特之处在于，它没有后续的电路系列，因此也没有其他类型的十一级电路。"
+			]
+			icon: "kubejs:extradimensional_processor_mainframe"
+			id: "5601A05D8361551D"
+			shape: "hexagon"
+			subtitle: "最终电路！"
+			tasks: [
+				{
+					id: "7C6BFAE0BEAADEA4"
+					item: "kubejs:extradimensional_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "048CCB901FDAB594"
+					item: "kubejs:extradimensional_optical_cpu_core"
+					type: "item"
+				}
+			]
+			title: "&9第一种（也是唯一一种）十一阶电路"
+			x: 7.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["248ABB7F26EB72EE"]
+			description: ["到了这个阶段，如果你还没有用多个&3装配线&r来执行你的电路配方，你真的应该开始了。"]
+			id: "6F5BB99060FF03AC"
+			shape: "hexagon"
+			tasks: [{
+				id: "621B8C0DD18BFA3A"
+				item: "kubejs:optical_processor_assembly"
+				type: "item"
+			}]
+			title: "&9第三种八阶电路"
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"0F56F4E642BC2B85"
+				"44E2C12FC4C26CA9"
+				"3E1A349F989835F7"
+			]
+			description: [
+				"&6光学电路&r及其后续产品比以前的电路要贵得多，需要充满 &6宇宙之心&r 的蓝宝石晶圆或者芯片。"
+				""
+				"不过，不要因此而气馁。它们解锁了许多有用的工具，可以添加到您的工厂中。"
+			]
+			id: "248ABB7F26EB72EE"
+			shape: "hexagon"
+			tasks: [{
+				id: "58B3E75584D6D2D6"
+				item: "kubejs:optical_processor"
+				type: "item"
+			}]
+			title: "&9第四个也是最后一个七阶电路"
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5601A05D8361551D"]
+			description: ["MAX电压没有自己的机器，这个电路的主要用途是制作&6MAX能源仓&r和&9创造量子箱&r。"]
+			disable_toast: true
+			id: "11FDFB08CD48D66E"
+			subtitle: "只能有一个！"
+			tasks: [{
+				id: "703CDB7D8BF05A55"
+				item: "kubejs:extradimensional_processor_mainframe"
+				type: "item"
+			}]
+			title: "&9MAX 电路"
+			x: 5.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["07057CDE4E021BA7"]
+			dependency_requirement: "one_completed"
+			description: ["沿着这条线的电路是 UEV 级别的，都可以在配方中用 UEV 通用电路替换。"]
+			id: "0B923E8ED6161CA8"
+			tasks: [{
+				icon: "kubejs:uev_universal_circuit"
+				id: "19787E3988B87A4B"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:circuits/uev"
+					}
+				}
+				type: "item"
+			}]
+			title: "&9UEV 电路"
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3D7924B550A1BBA0"
+				"2D5677EA9F47AA83"
+			]
+			description: ["将&6湿件&r生物工程技术与非欧几里得空间结合在一起，可以组装&6超维度处理器超级计算机&r。"]
+			icon: "kubejs:extradimensional_processor_computer"
+			id: "0C9A9F33EEA3AB5E"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "12DD7DF8ACAA29E5"
+					item: "kubejs:extradimensional_processor_computer"
+					type: "item"
+				}
+				{
+					id: "31999739A550EC84"
+					item: "kubejs:extradimensional_wetware_cpu_core"
+					type: "item"
+				}
+			]
+			title: "&9第二种十阶电路"
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A8D2BFAF02E6325"]
+			description: ["将&6晶体电路&r组件封装在微型口袋维度内，可以进一步推动超维度计算，从而解锁&6超维度处理器集群&r。"]
+			icon: "kubejs:extradimensional_processor_assembly"
+			id: "3D7924B550A1BBA0"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "36FE3694B99326BE"
+					item: "kubejs:extradimensional_processor_assembly"
+					type: "item"
+				}
+				{
+					id: "314C441E018FECFD"
+					item: "kubejs:extradimensional_crystal_cpu_core"
+					type: "item"
+				}
+			]
+			title: "&9第三种九阶电路"
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"7979D07FBDC6D170"
+				"1E36AFB19932C805"
+			]
+			description: [
+				"将成批的&6量子电路&r部件放入微型化的微宇宙中，再将它们安装到处理单元上，就能制作出最好的 &3UV&r 电路——&6跨维度处理器&r。提醒一下，这套电路主题将同时考验你的微宇宙管理能力和之前的电路基础设施。"
+				""
+				"&6复杂贴片元件&r现在是必需品。"
+			]
+			icon: "kubejs:extradimensional_processor"
+			id: "5A8D2BFAF02E6325"
+			shape: "hexagon"
+			subtitle: "终局之始"
+			tasks: [
+				{
+					id: "3EFB11DA4735807C"
+					item: "kubejs:extradimensional_processor"
+					type: "item"
+				}
+				{
+					id: "458917A66AD96AD5"
+					item: "kubejs:extradimensional_quantum_cpu_core"
+					type: "item"
+				}
+			]
+			title: "&9第四个也是最后一个八阶电路"
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A07988F5AD20A06"]
+			description: ["这些处理单元由上述电路板制成，将用于制作&6光学电路&r。"]
+			id: "0F56F4E642BC2B85"
+			shape: "hexagon"
+			tasks: [{
+				id: "0AB88809F545701F"
+				item: "kubejs:optical_processing_unit"
+				type: "item"
+			}]
+			title: "&9光学处理单元"
+			x: 5.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"434142F777A2CCBE"
+				"7EE334D3AA1E68ED"
+				"07057CDE4E021BA7"
+			]
+			description: ["最终的处理单元。能够存储袖珍微型宇宙并与之互动。 "]
+			id: "7979D07FBDC6D170"
+			shape: "hexagon"
+			tasks: [{
+				id: "3B038F650DFA2526"
+				item: "kubejs:extradimensional_processing_unit"
+				type: "item"
+			}]
+			title: "&9超维度处理单元"
+			x: 7.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["7FA0E6F3B466576C"]
+			dependency_requirement: "one_completed"
+			description: [
+				"“&e基板&f”是电路板的“板”部分——是放置电路元件和电线的基础。出于显而易见的原因，好的基板不能导电。涂有&6黏性树脂&r的&6木板&r是一种原始但有效的材料，可用作您的第一个基板。"
+				""
+				"你还需要制作&6真空管&f和一些原始的&6电阻&r。目前，&6纸&r可以作为制作这些物品的材料。"
+			]
+			disable_toast: true
+			icon: "gtceu:resistor"
+			id: "77670BF761084AA2"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "13A372F129FDA834"
+					item: { Count: 2, id: "gtceu:resistor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5C0032543C33E7C4"
+					item: { Count: 2, id: "gtceu:vacuum_tube" }
+					type: "item"
+				}
+				{
+					id: "5B77C0720124E339"
+					item: "gtceu:resin_printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "&2电子零部件"
+			x: -6.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"77670BF761084AA2"
+				"12B95158E4C792DB"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&9这是&bEMI&9真正闪耀的地方！把它与&3工作站&9结合使用，你就可以轻松计算出所需的原材料和中间元件的数量，以便快速&e批量制作&9电路。"
+				""
+				"你将制作大量的电路，所以利用好改进的制作效率。"
+			]
+			icon: "gtceu:basic_electronic_circuit"
+			id: "1A30472430354F1E"
+			rewards: [{
+				id: "612CF68E652F97BB"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "所有元件都准备完毕，是时候制作一个&2电路板&r了。"
+			tasks: [{
+				count: 16L
+				id: "5DED56006806D2E0"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			title: "你的第一块电路"
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["71C7B47DC85AA016"]
+			description: [
+				"&2酚醛树脂基板&r需要用银处理成 &a印刷电路板&f 才能在电路生产中使用。"
+				""
+				"&2&a过硫酸钠&f 和 &a三氯化铁&f 目前难以获得，但在制作 &a电路板&f 时使用它们可以使需要的银减少4倍&f。"
+			]
+			id: "3650EF39B5AB4A7D"
+			rewards: [{
+				id: "65C2484EFBE6EABF"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "72B2FF13E22BB59D"
+				item: "gtceu:phenolic_printed_circuit_board"
+				type: "item"
+			}]
+			title: "&2优质电路基板"
+			x: -5.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"591A1B8B279DFCC9"
+				"3650EF39B5AB4A7D"
+				"1A30472430354F1E"
+			]
+			description: [
+				"你的第一个 &e二阶电路&r 需要三个 &e一阶电路&r 加上两个 &e二极管&r。"
+				""
+				"这些相当昂贵。记得要留意更便宜的制作电路的方法——每次你制作一个新的&2电路组装机&r 等级时，都会有一套新的配方可用。这不巧了，这个等级的电路现在就解锁了一个！"
+			]
+			id: "3B639F4061B00F1A"
+			rewards: [{
+				id: "3FD01D71900EF1B8"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "77CB9A4736F25B3E"
+				item: "gtceu:good_electronic_circuit"
+				type: "item"
+			}]
+			title: "&2第一种二阶电路"
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"3E42B4AAA6D2A05B"
+				"3B639F4061B00F1A"
+			]
+			description: [
+				"&3&a电路组装机&f&r 是你发展工厂的关键，这个包通过&e电路&r控制你的进展。 "
+				""
+				"每次你升级到新的 &a电路组装机&f 电压时，你将能够制作更高级的 &e主题&r 电路。这些使用更复杂的材料，并需要新的基础设施，但在整体上比相同等级的先前主题电路更高效。"
+				""
+				"&2LV &a电路组装机&f 让你更容易制作 &a电子电路&f。"
+				""
+				"电路进程主要基于原生GTm进程，并做了一些细微调整，以更好地反映本整合包的进程。请查看&9“进程任务书”选项卡&r，了解电路进程的流程。"
+			]
+			id: "73F8EA8E7DCC94E9"
+			rewards: [{
+				id: "75E125C7B1824D45"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "就近取餐【Pick-n-Place】"
+			tasks: [{
+				id: "7E8AC4BB3E3E0461"
+				item: "gtceu:lv_circuit_assembler"
+				type: "item"
+			}]
+			title: "&2LV电路组装机"
+			x: -5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7AA5FD63FA3BA43C"
+				"73F8EA8E7DCC94E9"
+			]
+			description: [
+				"虽然大规模生产LV集成电路可能并不比生产&6电子电路&r更容易，但它们使得制造MV电路的成本大幅降低，并且是生产你的首个&6HV&r电路——&6高级集成电路&r所必需的。"
+				""
+				"除此以外，它们（相同电压的电路）可以相互替代。"
+			]
+			id: "27FAD6A8FCFAB543"
+			rewards: [{
+				id: "376E9B173964B751"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "10446BB3B28E6852"
+				item: "gtceu:basic_integrated_circuit"
+				type: "item"
+			}]
+			title: "&2第二种一阶电路"
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["27FAD6A8FCFAB543"]
+			description: ["&2两个 &a基础集成电路&f&r 和各种其他组件可以制做一个 &2&a优质集成电路&f。"]
+			id: "2AC61192BCD459F2"
+			rewards: [{
+				id: "447C6A40A5BA0F42"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "79F0CB314856AC60"
+				item: "gtceu:good_integrated_circuit"
+				type: "item"
+			}]
+			title: "&2第二种二阶电路"
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"13035465E07E34CF"
+				"6C8DE5DC18CDADF0"
+				"2AC61192BCD459F2"
+			]
+			description: [
+				"你的第一个三级电路，由 &2两个 &a优质集成电路&f&r、&eRAM&r 和 &e晶体管&r 以及其他材料组成。"
+				""
+				"你可能已经注意到了，制作每个等级的第一个电路形式是昂贵且笨拙的。幸运的是，你不需要制作很多。"
+				""
+				"优先使用这些电路来制作解锁下一个电路主题所需的东西，这需要更多的基础设施，但生产成本要低得多。最终，每个等级直到九阶都会有电路配方，而不是需要处理器、阵列或主机。"
+			]
+			id: "6169C04DF463502F"
+			rewards: [{
+				id: "1FCF84D3A795B4E8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "402CCF0A967F4FA7"
+				item: "gtceu:advanced_integrated_circuit"
+				type: "item"
+			}]
+			title: "&2第一种三阶电路"
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6169C04DF463502F"]
+			description: ["有了&3进阶电路组装机&r，就可以制作一个新的电路系列。"]
+			id: "1F101D4F758ACECB"
+			rewards: [{
+				id: "1C6128ACCE36223A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "7CF2D36C5CE2E140"
+				item: "gtceu:mv_circuit_assembler"
+				type: "item"
+			}]
+			title: "&2MV电路组装机"
+			x: -3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7D0351942F4DB8E0"
+				"1F101D4F758ACECB"
+				"7D3FAEA5E0071BDC"
+			]
+			description: [
+				"&2你可以开始生产微芯片处理器了&r。这些是你能制作的最好的一级电路，直到 &5EV&r 你才能解锁更好的配方。"
+				""
+				"你绝对应该自动化这些电路的生产，并 &e保持储备一定数量&r。你就可以不用等着它们生产或通过AE制作时使你的制作订单膨胀。"
+			]
+			id: "2FD1AE24CD8BEBEB"
+			rewards: [{
+				id: "2693DE2A6B670CC8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "76685D99D8D5BCE7"
+				item: "gtceu:microchip_processor"
+				type: "item"
+			}]
+			title: "&2第三个也是最后一个一阶电路"
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["417D97D9E3562F45"]
+			description: [
+				"更好的基板。使用 &e&a聚氯乙烯&f&r（PVC) 而不是 &e聚乙烯&r（PE) 可以使你的产量翻倍。"
+				""
+				"其他三种材料选项&r 制作起来要困难得多，可能不值得考虑 &a现在&f。"
+			]
+			id: "7D3FAEA5E0071BDC"
+			rewards: [{
+				id: "21255157229D6569"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "729D9000AF81E59C"
+				item: "gtceu:plastic_printed_circuit_board"
+				type: "item"
+			}]
+			title: "塑料印刷电路板"
+			x: -3.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"7D0351942F4DB8E0"
+				"1F101D4F758ACECB"
+				"7D3FAEA5E0071BDC"
+			]
+			description: [
+				"&2不同于这个电路系列，这种MV电路不需要前一级的电路来制作。&r这是你能制作的最好的第二阶电路，直到&9IV&r之前，你都无法解锁更好的配方。"
+				""
+				"你绝对应该自动化这些电路的生产，并 &e保持储备一定数量&r。你就可以不用等着它们生产或通过AE制作时使你的制作订单膨胀。"
+			]
+			id: "7308924C9A481443"
+			rewards: [{
+				id: "1529351BB3EC6144"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "07DF4F788F7B2316"
+				item: "gtceu:micro_processor"
+				type: "item"
+			}]
+			title: "&2第三个也是最后一个二阶电路"
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"7308924C9A481443"
+				"66E1F1B28E4577B2"
+			]
+			description: ["比&2进阶集成电路&r的制作成本略低，并且是制作&2微型处理器超级计算机&r的唯一方法，这是第一个第四阶电路。"]
+			id: "5759E8587624BEF1"
+			rewards: [{
+				id: "07F79912C88F145F"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "720945623A736B2F"
+				item: "gtceu:micro_processor_assembly"
+				type: "item"
+			}]
+			title: "&2第二种三阶电路"
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"15E34DEC491FAB81"
+				"6169C04DF463502F"
+			]
+			description: [
+				"&2超净间&r是一个没有污染的中空多方块结构。今后，大多数新的电路相关的配方，以及一些独特的东西，如&3&a聚变机械方块&f&r，都需要在超净间内的机器中运行。这是另一个从&5GT5u&r移植的功能，但就像&a维护仓&r一样，它不会那么严格。"
+				""
+				"一旦建造完成，必须保持良好的维护和供电一段时间，用来清洁内部。超净间的功耗会在完全清洁后降低。需要超净间的配方&c只有在&r &c完全清洁的&r洁净室内才能运行；否则，配方不会开始，或者配方进度可能会丢失。(配方输入&e永远不会被消耗&r。)"
+				"{@pagebreak}"
+				"超净间可以以在5x5x5到15x15x15之间的任何尺寸建造。&a控制器&f放置在顶面的中心，顶面的其余部分由&3过滤器机械方块&r建造，除了边缘和角落。其余的墙壁和地板空间用&3塑料混凝土&r填充。"
+				""
+				"为了在洁净环境与外部世界之间传输："
+				""
+				"- 物品和流体通过&3通行仓&r传输。它们自动从一侧输入，从另一侧输出。"
+				""
+				"- 能量通过&b机器外壳&r或&3二极管&r(任何等级)传输。请注意，二极管可以传输高达&e16A&r，而外壳只能传输&e1A&r。"
+				""
+				"- 你的AE网络通过&b机器外壳&r(任何等级)传输。"
+				""
+				"- 玩家可以通过任何种类的&3门&r进入。打开门时，房间仍然保持清洁。"
+				"{@pagebreak}"
+				"除了\"官方\"解决方案外，非物理传输方法，如&3&a末影箱&f&r可能有效。&b&a应用能源&f&r &3&aP2P通道&f&r也可能符合你的喜好。"
+				""
+				"你还需要一个&3能源仓&r和&3&a维护仓&f &r进行清洁。&3超净间玻璃&r可以替换任何除了边缘的&3塑料混凝土&r。"
+				""
+				"如果你在形成超净间时遇到问题："
+				""
+				"- &a墙壁&f空间必须至少有75%的&3塑料混凝土&r或&3超净间玻璃&r。直接位于控制器下方&a地板方块&f也必须是&3塑料混凝土&r或&3超净间玻璃&r。"
+				""
+				"（此处原文内容缺失）"
+				""
+				"- 尝试用扳手旋转控制器，或者对于相同边长的，换到中心位置。"
+			]
+			icon: "gtceu:cleanroom"
+			id: "244F2CC5484A7B21"
+			rewards: [{
+				count: 2
+				id: "6D7BEDEC84288FCA"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A259B7C7B52E58E"
+					item: "gtceu:cleanroom"
+					type: "item"
+				}
+				{
+					count: 86L
+					id: "2BD9B381C408FF8B"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:plascrete"
+								}
+								{
+									Count: 1b
+									id: "gtceu:cleanroom_glass"
+								}
+							]
+						}
+					}
+					optional_task: true
+					title: "洁净室方块"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4D41A87F6EC97F19"
+					item: "gtceu:filter_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "734A8736E913F3B9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "44D6926CD41BC346"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "46EB73137CAAD497"
+					item: "minecraft:iron_door"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2超净间"
+			x: -2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"73C1AB31431B5C11"
+				"244F2CC5484A7B21"
+				"5759E8587624BEF1"
+			]
+			description: [
+				"这是第一种四级电路，用于EV等级的机器。需要一些&a脉冲合金&f。"
+				""
+				"&2HV&a电路组装机&f只解锁了一种电路类型，即微型处理器主机。HV&a电路组装机&f没有与之相关的电路系列；相反，HV(非电路)组装机解锁了更简单的电路组件。下一个电路系列直到EV才出现。"
+			]
+			id: "7E09D4E00BFA4970"
+			rewards: [{
+				count: 2
+				id: "7A54827BF7485140"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "2C15017FC6B412B1"
+				item: "gtceu:micro_processor_computer"
+				type: "item"
+			}]
+			title: "&2第一种四阶电路"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E09D4E00BFA4970"]
+			description: [
+				"&3HV电路组装机&r可以解锁&2微型处理器主机。就是这样。&r"
+				""
+				"它还可以选择性地将配方超频至128 EU/t，以相对更多的电力消耗换取额外的速度。"
+			]
+			id: "6B908DECFA46C8E0"
+			require_sequential_tasks: false
+			rewards: [{
+				id: "5473B5078EB4F75B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "23E52AA13E99E2F3"
+				item: "gtceu:hv_circuit_assembler"
+				type: "item"
+			}]
+			title: "&2HV电路组装机"
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7E09D4E00BFA4970"
+				"6B908DECFA46C8E0"
+				"56924FC6B029BA0F"
+			]
+			description: [
+				"这是你将不得不面对的第一个电脑主机。"
+				""
+				"这是第一个可用的五级电路，因此也是制作成本最高的。一如既往，投资下一个电路主题以尽快获得更便宜的配方。"
+			]
+			id: "39FD6F1076559156"
+			rewards: [{
+				id: "300F32840929755D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3CAAC909C68620A9"
+				item: "gtceu:micro_processor_mainframe"
+				type: "item"
+			}]
+			title: "&2第一种五阶电路"
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["26ECEC06CCAB3E56"]
+			description: ["&6环氧树脂电路板&r是一种更先进的基板，可让您访问&2纳米电路，从阶段3直升阶段6。"]
+			id: "0B8CE3FBF62B099D"
+			rewards: [{
+				id: "0161DA06BA4790AF"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "428E48B54DC7FC17"
+				item: "gtceu:epoxy_printed_circuit_board"
+				type: "item"
+			}]
+			title: "环氧树脂印刷电路板"
+			x: -0.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"1207189AD233A746"
+				"0B8CE3FBF62B099D"
+				"5B9F1EE13E397DEE"
+			]
+			description: [
+				"&2你可以开始大量生产纳米处理器&r。这些是你能制造的最好的三级电路，在&dLuV&r之前，你无法为它们解锁更好的配方。"
+				""
+				"你绝对应该自动化这些电路的生产，并 &e保持储备一定数量&r。你就可以不用等着它们生产或通过AE制作时使你的制作订单膨胀。"
+			]
+			id: "5672773780EE8267"
+			rewards: [{
+				id: "0C9C46F7B6AC2358"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0304D11BDCE366E4"
+				item: "gtceu:nano_processor"
+				type: "item"
+			}]
+			title: "&2第三个也是最后一个三阶电路"
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"785C6332FC7A07A5"
+				"11154356854B64DA"
+				"39FD6F1076559156"
+			]
+			description: [
+				"有了&6钛&r基机器外壳（EV机器外壳）和&6微型处理器主机&r，你终于可以走上制造EV电压&3电路组装机的道路了。"
+				""
+				"这一级的组装机可以解锁&6纳米处理器&r，以及处理EV等级（2048 EU/t）的制作配方。它还可以选择对消耗HV功率（512 EU/t）的配方进行超频，以相对更多的能耗为代价来提高速度。"
+			]
+			id: "5B9F1EE13E397DEE"
+			rewards: [{
+				id: "46A1CD0957147842"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "5471EB78534298F4"
+				item: "gtceu:ev_circuit_assembler"
+				type: "item"
+			}]
+			title: "&2EV 电路组装机"
+			x: -0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5672773780EE8267"]
+			description: ["这里没有你没见过的东西：只需将一些标准电路组件和 &6纳米处理器&r 组合起来，就可以制作&6纳米处理器集群&r。"]
+			id: "1DFF7C35B5B26B80"
+			rewards: [{
+				count: 2
+				id: "6BA29161AA7296F0"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1BBF3B07A0CC1599"
+				item: "gtceu:nano_processor_assembly"
+				type: "item"
+			}]
+			title: "第二种四阶电路"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1DFF7C35B5B26B80"
+				"54C3B1B782FDF57F"
+			]
+			description: ["升级到&6纳米处理器超级计算机&r需要一些标准电路组件和&6流明导线&r。（译者注：以EMI显示配方为准）。"]
+			id: "2DD1E2391DA3170C"
+			rewards: [{
+				count: 2
+				id: "20587660A9275F49"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "19E188AFFB70A28F"
+				item: "gtceu:nano_processor_computer"
+				type: "item"
+			}]
+			title: "第二种五阶电路"
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2DD1E2391DA3170C"]
+			description: [
+				"这是首个也是最昂贵的六级电路，用于制作&9IV&3电路组装机&r。"
+				""
+				"需要一堆基础电路组件。"
+			]
+			id: "4DB622A78605A2EB"
+			rewards: [{
+				id: "5C31F9F7024BB595"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "497BF12B08B51A42"
+				item: "gtceu:nano_processor_mainframe"
+				type: "item"
+			}]
+			title: "第一种六阶电路"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B8CE3FBF62B099D"]
+			description: [
+				"A&6增强环氧树脂板&r是在&3化学浸洗机&r中制成的，而不是在&3化学反应釜&r中制造的。不过，该板本身是在化学品反应釜中制成的。"
+				""
+				"除此之外，它与你迄今为止制作的其他基板非常相似。这种板类型解锁了&2量子电路，它跨越了第四层到第七层。"
+			]
+			icon: "gtceu:fiber_reinforced_printed_circuit_board"
+			id: "57A6FE885489C3ED"
+			rewards: [{
+				id: "6F1904A616A32929"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "62F0E805169FDEB7"
+					item: "gtceu:reinforced_epoxy_resin_plate"
+					type: "item"
+				}
+				{
+					id: "0BDAAD68B642025F"
+					item: "gtceu:fiber_reinforced_circuit_board"
+					type: "item"
+				}
+				{
+					id: "4B3867356C9A7411"
+					item: "gtceu:fiber_reinforced_printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "纤维增强印刷电路板"
+			x: 1.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"605062720747B482"
+				"4DB622A78605A2EB"
+			]
+			description: [
+				"有了基于&6钨钢&r的机器外壳和&6纳米处理器主机&r的准备，你终于可以开始制作强导压的&3电路组装机&r了。"
+				""
+				"这一级别的电路组装机解锁了&6量子电路&r，并能处理IV级别的合成配方。它还可以选择性地超频EV功率的配方，以提高速度，但代价是相对更多的能量消耗。"
+				""
+				"&2建议将你的电路组装机升级为&3大型电路组装设施&2，并为其配备 &9IV &6能源仓&2 来满足电路制造需求。"
+			]
+			icon: "gtceu:iv_circuit_assembler"
+			id: "4E63CE9607E3B792"
+			rewards: [{
+				id: "27B7D626B6433CAA"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "781C7E03F26807E5"
+				item: "gtceu:iv_circuit_assembler"
+				type: "item"
+			}]
+			title: "&2IV电路组装机"
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"1903B26C95DD325A"
+				"57A6FE885489C3ED"
+				"4E63CE9607E3B792"
+				"70FD95AEA44548B0"
+			]
+			description: [
+				"使用新的&6纤维强化印刷电路基板&r、&6高级钎焊合金&r、&6量子位CPU芯片&r 和一些标准组件，您可以制作最后一种四级电路：&6量子处理器&r。"
+				""
+				"作为四级电路的最佳形式，这些应该是自动化合成和库存常备的。在&cZPM&r之前，需要&6高级贴片电路组件&r的变体配方将不可用。"
+			]
+			id: "47D092CBA484C0DE"
+			rewards: [{
+				count: 2
+				id: "4FD2A4D0263ACD99"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7696BA40BD975133"
+				item: "gtceu:quantum_processor"
+				type: "item"
+			}]
+			title: "第三个也是最后一个四阶电路"
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["47D092CBA484C0DE"]
+			description: ["没什么新东西，只需使用更多的标准电路，您就可以将两个&6量子处理器&r升级为&6量子处理器集群&r。"]
+			id: "1FF5C2A3CAB76088"
+			rewards: [{
+				count: 2
+				id: "5B97D509F30945CF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "26ECE73CC75E3326"
+				item: "gtceu:quantum_processor_assembly"
+				type: "item"
+			}]
+			title: "第三种五阶电路"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1FF5C2A3CAB76088"]
+			description: ["这一级也没什么特别的。"]
+			id: "6CE6674C20500023"
+			rewards: [{
+				count: 2
+				id: "58A6658AA03C3DCB"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "282FCECABFABFEAC"
+				item: "gtceu:quantum_processor_computer"
+				type: "item"
+			}]
+			title: "第二种六阶电路"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6CE6674C20500023"]
+			description: [
+				"现在您可以制作 &6量子处理器主机&r，这是第一种七级电路。"
+				""
+				"这些是制作LuV&3电路组装机&r 所必需的。"
+			]
+			id: "521977C7165229F1"
+			rewards: [{
+				count: 2
+				id: "099061659ED79C97"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "05D456F2108A8D0F"
+				item: "gtceu:quantum_processor_mainframe"
+				type: "item"
+			}]
+			title: "第一种七阶电路"
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"6DAB13A7BDECE94E"
+				"76BAC72CC89F390E"
+				"521977C7165229F1"
+				"458FF3F9BC8E025B"
+			]
+			description: [
+				"有了&2镀铑流明-钯&r制作的机器外壳、组装机和&6量子处理器主机&r，你终于可以制作LuV级别的&3电路组装机&r了。"
+				""
+				"这一级别的组装机可以解锁 &6晶体电路&r，以及处理高达LuV级别的制作配方。它还可以选择对消耗高达IV级别功率的配方进行超频，以相对更高的功率为代价来提高速度。"
+				""
+				"或者，您可以制作一个 &6LuV 能源仓&r 并使用 &3大型电路组装设施&r 来替代旧的机器。"
+			]
+			icon: "gtceu:luv_circuit_assembler"
+			id: "0BB798ACFE684AA9"
+			rewards: [{
+				id: "567C3A5591D491DB"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "2DD4546958B22D50"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:luv_circuit_assembler"
+							}
+							{
+								Count: 1b
+								id: "gtceu:luv_energy_input_hatch"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&2LuV 电路组装"
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"67833AE5421E10D4"
+				"0BB798ACFE684AA9"
+				"7E51D15F38C3B356"
+				"38791476E970C57D"
+			]
+			description: [
+				"利用你制作的&6晶体CPU&r 和&dLuV&3组装机&r，可以制造出最后一种五级电路：&6晶体处理器&r。"
+				""
+				"这是第一个严格要求&6高级贴片组件&r的电路。从现在起，所有电路都将严格要求高级贴片组件。"
+				""
+				"作为五级电路的最佳形式，这些电路应实现自动化并储存起来。需要&6晶体SoC&r的另一配方只有在你能制造&3UV电路组装机&r后才可用。"
+			]
+			id: "3C3B5875FCD6B5B7"
+			rewards: [{
+				id: "23BD013C0D1CAA39"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5873A94AABDE41FF"
+				item: "gtceu:crystal_processor"
+				type: "item"
+			}]
+			title: "第四个也是最后一个五阶电路"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3C3B5875FCD6B5B7"]
+			description: ["使用一些现在的标准组件，您可以将一对&6晶体处理器&r升级成&6晶体处理器集群&r。"]
+			id: "64C33333ECCAABC7"
+			rewards: [{
+				id: "190E006926FD0AAE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6317838B837994A0"
+				item: "gtceu:crystal_processor_assembly"
+				type: "item"
+			}]
+			title: "第三种六阶电路"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["57A6FE885489C3ED"]
+			description: [
+				"这真是许多的箔。"
+				""
+				"这些基板是&6晶体处理器&r所必需的，也是未来&6湿件电路基板&r基础。这些伴随您从五级到八级。"
+			]
+			icon: "gtceu:multilayer_fiber_reinforced_printed_circuit_board"
+			id: "7E51D15F38C3B356"
+			rewards: [{
+				id: "21EBBB8F0A48CA90"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "354F852393A58811"
+					item: "gtceu:palladium_foil"
+					type: "item"
+				}
+				{
+					id: "26B7E0A29F49A4CB"
+					item: "gtceu:multilayer_fiber_reinforced_circuit_board"
+					type: "item"
+				}
+				{
+					id: "5340070B31BDF48C"
+					item: "gtceu:multilayer_fiber_reinforced_printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "多层纤维强化印刷电路基板"
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"7DB174443D7FAFA0"
+				"64C33333ECCAABC7"
+			]
+			description: ["使用 &6末影&r，您可以组装一台 &6晶体处理器超级计算机&r。"]
+			id: "26CA20E74A62FA6E"
+			rewards: [{
+				id: "094C791F0E6EF144"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "24CC69AAE2D715C1"
+				item: "gtceu:crystal_processor_computer"
+				type: "item"
+			}]
+			title: "&2第二种七阶电路"
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"1109CFC5D47FC011"
+				"26CA20E74A62FA6E"
+			]
+			description: [
+				"&6晶体处理器主机&r是第一种八级电路。"
+				""
+				"为了获取组装这些所需的数据，你需要一个&3HPCA&r和一个&3研究站&r。"
+				""
+				"制作&cZPM&r电压的&c精英电路组装机Ⅲ&r和&3Mk2核聚变反应堆&r时需要它。和之前一样，这些主机非常昂贵，最好制作下一等级的电路组装机，不要试图大规模生产这些主机。"
+			]
+			id: "115B96B2092D671E"
+			rewards: [{
+				id: "0954C7059718CF5D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5A8262DBC60DB708"
+				item: "gtceu:crystal_processor_mainframe"
+				type: "item"
+			}]
+			title: "&2第一种八阶电路"
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"217F85D6FE2A467D"
+				"115B96B2092D671E"
+			]
+			description: [
+				"将您的&2硅岩合金&r机器外壳（ZPM机器外壳）和晶体处理器主机准备好后，您最终可以开始制造ZPM&3电路组装机&r了。"
+				""
+				"此等级的组装机可制造&6湿件电路&r，并可处理ZPM等级的制作配方。它还可以选择性地对消耗LuV功率的配方进行超频，以提高速度，但代价是耗电量相对较大。"
+				""
+				"或者，您可以制作一个&6ZPM 能源仓&r，然后使用&3大型电路组装设施&r。"
+			]
+			icon: "gtceu:zpm_circuit_assembler"
+			id: "49E9A178F6A52A62"
+			rewards: [{
+				id: "134FCF48C07467D9"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "5B00974DF9D25C96"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:zpm_circuit_assembler"
+							}
+							{
+								Count: 1b
+								id: "gtceu:zpm_energy_input_hatch"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&2ZPM 电路组装机"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4AC51394FB5152E5"]
+			description: ["使用更多的&6干细胞&r和更先进的材料来构建&6神经处理单元&r。该单元用于&6湿件处理器&r。"]
+			id: "4FABACAB7C4A74AC"
+			rewards: [{
+				id: "5A005B4C81258B80"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "51D53E513C436A0E"
+				item: "gtceu:neuro_processing_unit"
+				type: "item"
+			}]
+			title: "&2神经处理单元"
+			x: 4.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"49E9A178F6A52A62"
+				"4FABACAB7C4A74AC"
+			]
+			description: [
+				"第六阶电路的最终形态。"
+				""
+				"使用你的&2神经处理单元&r，你可以在&cZPM&r或更高级的&3电路组装机&r中制作（或培育？）这些电路。"
+				""
+				"这些电路制作起来相当耗时，而且你需要足够的数量，所以一定要确保有完善的基础设施来保证这些物品的库存。"
+			]
+			id: "5ECF0A787D861C89"
+			rewards: [{
+				id: "3A9A6C7F2B63FAE7"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "37377D1EC0811097"
+				item: "gtceu:wetware_processor"
+				type: "item"
+			}]
+			title: "&2第四个也是最后一个六阶电路"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5ECF0A787D861C89"]
+			description: ["&6湿件处理器集群&r仍然在&cZPM+&r &3电路组装机&r中制作。到了这个阶段，如果你尚未使用&3大型电路组装厂&r来执行电路组装配方，那么你真的应该考虑使用了。"]
+			id: "1289F9FE461BFE01"
+			rewards: [{
+				id: "7027E316193CFB45"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1A05E1DA7516E07E"
+				item: "gtceu:wetware_processor_assembly"
+				type: "item"
+			}]
+			title: "&2第三种七阶电路"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1289F9FE461BFE01"]
+			description: ["&6湿件处理器超级计算机&r是在&3装配线&r中制造的，功率为&cZPM&r或更高。"]
+			id: "67663B49B80849C1"
+			rewards: [{
+				id: "1E545E4FCEB06428"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6164C8AA43D6DD6D"
+				item: "gtceu:wetware_processor_computer"
+				type: "item"
+			}]
+			title: "第二种八阶电路"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"67663B49B80849C1"
+				"75DD12FBC8AA39FC"
+				"5911900438648430"
+			]
+			description: ["要研究这个配方，你需要将多个&3高性能计算阵列&r通过&3网络交换机&r连接在一起。"]
+			id: "01E542E1C9DAF5B4"
+			rewards: [{
+				count: 10
+				id: "0B3D8CB899D78E41"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "53F558D65B0FF102"
+				item: "gtceu:wetware_processor_mainframe"
+				type: "item"
+			}]
+			title: "第一种九阶电路"
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"4542BF5E00FCBEA1"
+				"6A914B240E1A7BCB"
+			]
+			description: [
+				"更更好的飞行。"
+				""
+				"顺便说一下，你很长时间内都无法达到谐振等级。"
+			]
+			disable_toast: true
+			id: "28854E7AC91786E9"
+			tasks: [{
+				id: "16B665773AD92D10"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:reinforced"
+					}
+				}
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 15.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5BADF536443E712D"
+				"01E542E1C9DAF5B4"
+			]
+			description: [
+				"将&2𫟼&r制机器外壳（UV机器外壳）和&6湿件处理器主机&r做好后，终于可以开始制造UV&3电路组装机&r了。"
+				""
+				"此等级的组装机可解锁&6光学处理器&r，并可处理UV等级的制作配方。它还可以选择性地对消耗ZPM功率的配方进行超频，以提高速度，但代价是耗能相对较大。"
+				""
+				"或者，您可以制作一个&6UV 能源仓&r，然后使用&3大型电路组装设施&r。"
+			]
+			icon: "gtceu:uv_circuit_assembler"
+			id: "44E2C12FC4C26CA9"
+			rewards: [{
+				id: "23649A4A31004979"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "235B36401FAF51B0"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:uv_circuit_assembler"
+							}
+							{
+								Count: 1b
+								id: "gtceu:uv_energy_input_hatch"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&2UV（终极）电路组装机"
+			x: 5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1DB3CCC10C0EB1A8"]
+			description: [
+				"&6镍铬合金&r是可用的第三种线圈材料，可以将你的电力高炉的工作温度提升至3600K，从而处理更高级的材料。"
+				""
+				"请注意，制造它们需要&6HV&r&3组装机&r。每电压等级的线圈都需要相应等级的组装机——我们不会再提醒你了。"
+				""
+				"&93600K&r现在也足够热，可以为1800K及以下的配方提供一次&9100%效率的超频&r。这意味着一次超频将提供&94倍速度&r，而不是通常的&92倍&r。实际上，通过一次超频，你将获得额外的2倍速度提升。 "
+				""
+				"这意味着&e铝&r的氮气加速配方在HV下将从大约&e7秒&r缩短到&e3秒&r。一旦你将电力高炉升级到EV电源，&6不锈钢锭&r将从大约&e37秒&r缩短到&e9秒&r！一旦你能负担得起，将生产这些材料的电力高炉升级到&6镍铬合金&r是非常值得的。 "
+				""
+				"后续的线圈也会提供类似的加成。此外，随着电压等级每高于MV一级，电力高炉的温度将增加&9100K&r，这可能会对未来的材料产生影响。"
+			]
+			disable_toast: true
+			id: "544E87F5E356FE10"
+			shape: "hexagon"
+			tasks: [{
+				count: 16L
+				id: "529CF9C923636BEB"
+				item: "gtceu:nichrome_coil_block"
+				type: "item"
+			}]
+			title: "&2镍铬合金线圈方块"
+			x: 18.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7A65459E4DFAAC2D"
+				"069773756716E192"
+			]
+			description: [
+				"要制造&9三钛&r，首先需要制造&9铿铀&r。这是通过在&3核聚变反应堆 MK I&r或更高级的反应堆中融合&9液态镓&r和&9氡&r来完成的。"
+				""
+				"一旦你有了铿铀，你可以在&3核聚变反应堆 MK II&r中使用铿铀和&9液态钛&r来融合成三钛。"
+				""
+				"如果你在确定这些工艺的合适物品和流体比例时遇到困难，请考虑将相关配方输入&aEMI&r。"
+			]
+			disable_toast: true
+			id: "6C199A6CBC13A481"
+			shape: "hexagon"
+			tasks: [{
+				id: "4EAAF4A339544BF9"
+				item: "gtceu:tritanium_ingot"
+				type: "item"
+			}]
+			title: "&2三钛锭"
+			x: 20.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6C199A6CBC13A481"]
+			description: ["&2三钛&r是第八种线圈材料。在 10800K 温度下，它能够熔炼几乎所有材料。"]
+			disable_toast: true
+			id: "2E87146C82EF941C"
+			shape: "hexagon"
+			tasks: [{
+				id: "5D7E0AEFAE26BBD0"
+				item: "gtceu:tritanium_coil_block"
+				type: "item"
+			}]
+			title: "&2三钛线圈方块"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"61301FBD825F8280"
+				"6A6983C64374366C"
+			]
+			description: ["&6万象矩阵线圈&r是你需要的最终线圈。在&a12600K&r的温度下，它们能够熔炼所有材料，并使你的电力高炉看起来&4五&6光&e十&a色&2绚&3丽&9多&d彩&5。"]
+			disable_toast: true
+			id: "6EA130B04FDE6868"
+			shape: "hexagon"
+			tasks: [{
+				id: "2AC06707009DF2FC"
+				item: "kubejs:omnic_matrix_coil_block"
+				type: "item"
+			}]
+			title: "&9万象矩阵线圈方块"
+			x: 18.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"1510DC51CDC3F609"
+				"5C4E189A3E401566"
+			]
+			description: [
+				"欢迎来到&bMV&r阶段！"
+				""
+				"在这个阶段，你可以解锁&bAE2&r，制作你的第一个&6硅晶圆&r，并扩充日益增多的机器种类。"
+			]
+			icon: "gtceu:mv_machine_hull"
+			id: "6C028CD89745098E"
+			rewards: [{
+				id: "3D0C6CDEED481E30"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:alumnium"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2A5B75587F16782E"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:mv_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 MV 机器"
+				type: "item"
+			}]
+			title: "&bMV&r阶段"
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2179B83440CEF343"
+				"605062720747B482"
+			]
+			description: [
+				"欢迎来到&9IV&r阶段！"
+				""
+				"在此阶段，你可着手将多数机器升级为多方块机器版本，深入探索&a核裂变技术&r，并做完&a铂处理&r。"
+			]
+			icon: "gtceu:iv_machine_hull"
+			id: "6E27637A9C94A0AA"
+			rewards: [{
+				id: "2C123B7485932F5B"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:tungstensteel"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4E566F8EF19BE210"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:iv_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 IV 机器"
+				type: "item"
+			}]
+			title: "&9IV&r阶段"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5B6811964444497F"
+				"604CCBE824D03A74"
+			]
+			description: [
+				"欢迎来到&7LV&r阶段！"
+				""
+				"在这个时代，你将打造你的第一批机器，包括多方块机器&3电力高炉&r，并学习如何发展你的工厂。"
+			]
+			icon: "gtceu:lv_machine_hull"
+			id: "61CC4AD6FAE15248"
+			rewards: [{
+				id: "424A2A6FAB412F69"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:steel"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "04444449DCA34F30"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:lv_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 LV 机器"
+				type: "item"
+			}]
+			title: "&7LV&r阶段"
+			x: -10.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"01CC71429CFCAE0B"
+				"15E34DEC491FAB81"
+			]
+			description: [
+				"欢迎来到&6HV&r阶段！"
+				""
+				"在此阶段，你将开始运用&b应用能源2&r进行自动化合成，解锁&3分馏塔&r的使用权限，并着手建造关键的&3洁净室&r设施。"
+			]
+			icon: "gtceu:hv_machine_hull"
+			id: "48CAEBEE83D7C791"
+			rewards: [{
+				id: "547F553BA6D87D63"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:stainless"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1FEF896D9E8055D5"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:hv_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 HV 机器"
+				type: "item"
+			}]
+			title: "&6HV&r阶段"
+			x: -7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"22B3F2351CB4B7D8"
+				"785C6332FC7A07A5"
+			]
+			description: [
+				"欢迎来到&5EV&r阶段！"
+				""
+				"在此阶段，你可以着手加工&6深板岩&r以提取&9氟元素&r与&6钍矿&r，解锁使用&3合金高炉&r的生产权限，开始制造关键的&6纳米处理器&r组件，并开始搭建&3铂处理&r。"
+			]
+			icon: "gtceu:ev_machine_hull"
+			id: "30AAFB97813DEB6C"
+			rewards: [{
+				id: "21935100523DBD85"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:titanium"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "01AFBFF0D9532F27"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:ev_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 EV 机器"
+				type: "item"
+			}]
+			title: "&5EV&r阶段"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"536CEDA3142BCE63"
+				"76BAC72CC89F390E"
+			]
+			description: [
+				"欢迎来到&dLuV&r阶段！"
+				""
+				"在这个阶段，你开始派遣微型采崛机执行任务，采集&6硅岩&r，然后将其加工成建造&3核聚变反应堆&r所需的材料。"
+			]
+			icon: "gtceu:luv_machine_hull"
+			id: "646B8CD10787D899"
+			rewards: [{
+				id: "12C3AFEE397AB67E"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:rhodiumplated"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "553B2A8341469AE8"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:luv_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 LuV 机器"
+				type: "item"
+			}]
+			title: "&dLuV&r阶段"
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0472A05CFBF4A2F0"
+				"217F85D6FE2A467D"
+			]
+			description: [
+				"欢迎来到&cZPM&r阶段！"
+				""
+				"在此阶段，你应继续扩展并升级&3聚变设施&r，以支撑首批终局材料的收集工作，包括&6深渊碎片&r、&6克莱欧球菌&r、&6玄钢&r与&6中子素&r等关键资源。"
+			]
+			icon: "gtceu:zpm_machine_hull"
+			id: "11B25506F679ACBD"
+			rewards: [{
+				id: "5DDE0D9210D6C69A"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:naquadahalloy"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "52571DFFC6CB4D85"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:zpm_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 ZPM 机器"
+				type: "item"
+			}]
+			title: "&cZPM&r 阶段"
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"519A11FDC6A7EF21"
+				"5BADF536443E712D"
+			]
+			description: [
+				"欢迎来到&3UV&r阶段！"
+				""
+				"在这个时代，你将升级&d研究&r设施，组装最终&6能量核心&r，并完整收割一个微宇宙，把它的&6心脏&r挖出来。"
+			]
+			icon: "gtceu:uv_machine_hull"
+			id: "4B497D256FB3983F"
+			rewards: [{
+				id: "3FF03AD6F80784C3"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:darmstadtium"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "088FB8F945D0645E"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:uv_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 UV 机器"
+				type: "item"
+			}]
+			title: "&3UV&r阶段"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0C50D78D8F63CAFE"]
+			description: [
+				"欢迎来到&4UHV&r阶段！"
+				""
+				"这个阶段会使你与&9新的微型宇宙类型&r交互、入门&9色彩合成&r并给予你&2无限知识&r的钥匙。\n合成&6光学电路&r和&6无尽锭&r，并从&3破碎微型宇宙&r中获取&6寂灭陨铁&r以进入UEV。"
+				"制作&6光学电路&r和&6无限锭&r，并获取&6Necrosiderite&r（来自&3破碎微宇宙&r）以迈入 UEV。"
+			]
+			icon: "gtceu:uhv_machine_hull"
+			id: "0A34290F579BB4E2"
+			rewards: [{
+				id: "6F66A7A256F1CDF0"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:manyullyn"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "游戏已经改变了"
+			tasks: [{
+				id: "2A4AFA6140DAFF4D"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:uhv_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 UHV 机器"
+				type: "item"
+			}]
+			title: "&4UHV&r 阶段"
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0B923E8ED6161CA8"]
+			description: [
+				"欢迎来到&aUEV&r阶段！"
+				""
+				"这个时代将考验你对棱彩与微宇宙的掌控，并让你揭开&3无限能量&r的奥秘。"
+				""
+				"这个阶段你将完全掌握&9棱镜和微型宇宙&r，并让你解开&9无限力量&r的秘密。\n投影、破碎并损坏数十个微型宇宙，将电路部件封装在微型宇宙碎片中，以制作强大的&6超维度电路&r，并制作高度不稳定的&6超临界棱彩核心&r，从而生产出&6首一&r，一种&3无尽后材料&r。"
+			]
+			icon: "gtceu:uev_machine_hull"
+			id: "63812416270292A4"
+			rewards: [{
+				id: "2169FFE4F0E13079"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:omnium"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "22F57F4F6D41251B"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:uev_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 UEV 机器"
+				type: "item"
+			}]
+			title: "&aUEV&r阶段"
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["11FDFB08CD48D66E"]
+			description: [
+				"欢迎来到&cMAX&r阶段！"
+				""
+				"这一最终阶段将使你的工厂面临终极考验！借助&3无限能量&r和&cMAX&6能源仓&r，解决你最后的基础设施瓶颈问题。\n你能生产出数以百计的&6MAX电路&r和数以千计的&6首一锭&r吗？"
+				""
+				"你能生产出数百个&cMAX &6电路&r和数千个&6Monium&r吗？"
+			]
+			icon: "gtceu:max_machine_hull"
+			id: "1A6F087E10DC036E"
+			rewards: [{
+				id: "7B4AFAFC88D8805C"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:monium"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4BB940DD5512BB62"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:block"
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											id: "itemfilters:id_regex"
+											tag: {
+												value: "energy_input_hatch"
+											}
+										}
+										{
+											Count: 1b
+											id: "itemfilters:not"
+											tag: {
+												items: [{
+													Count: 1b
+													id: "itemfilters:id_regex"
+													tag: {
+														value: "hull|casing|transformer|diode|bus|hatch|chest|tank|large_miner|drilling_rig|ore_miner|buffer|muffler|battery|converter|charger|rotor_holder|polarizer"
+													}
+												}]
+											}
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "^gtceu:max_"
+								}
+							}
+						]
+					}
+				}
+				title: "任意符合条件的 MAX 机器"
+				type: "item"
+			}]
+			title: "&cMAX&r阶段"
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"63CC578C3558E0AF"
+				"4E9530E62A4B673B"
+				"38B1588655AA9BDF"
+				"7C9C91EC9F3930C2"
+			]
+			description: [
+				"为了充分发挥&3破碎微宇宙&r的力量，你需要一台全新等级的微型采矿机。"
+				""
+				"这台微型采矿机可用于获取&6Necrosiderite&r、&6准稳定中子星&r，之后还会用于制作&6跨维度电路&r。"
+				""
+				"这台微型采矿机需要&6史诗级扩展合成台&r，才能容纳闯入破碎微宇宙所需的全部物品。"
+			]
+			hide_dependency_lines: true
+			id: "0121E9498A8802BA"
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "349ECB1492F652EF"
+				item: "kubejs:microminer_t11"
+				type: "item"
+			}]
+			title: "十一阶微型采矿机"
+			x: 22.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["040B3FCD82533BD9"]
+			description: ["&6IPMEPS&r能够在微宇宙尺度上改变物理定律，从而生产出此前&9不可能存在的材料&r。"]
+			hide_dependency_lines: true
+			id: "55919EFAB081C7C4"
+			shape: "square"
+			size: 2.0d
+			subtitle: "最后一台微型采矿机！"
+			tasks: [{
+				id: "41BBCA2B62901FE8"
+				item: "kubejs:microminer_t12"
+				type: "item"
+			}]
+			title: "十二阶微型采矿机"
+			x: 22.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"3270496124969A51"
+				"1229234A71CE0A99"
+			]
+			dependency_requirement: "all_started"
+			description: ["携带更多物品。"]
+			hide_dependency_lines: false
+			id: "2C89DAD26E08E382"
+			tasks: [{
+				id: "177E323157097C11"
+				item: "sophisticatedbackpacks:copper_backpack"
+				type: "item"
+			}]
+			title: "&9铅石背包"
+			x: 12.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"5601A05D8361551D"
+				"59219D37B5CE80E6"
+				"4F08AF2C1E6B1736"
+			]
+			description: [
+				"你胜利了。"
+				""
+				"恭喜。"
+				""
+				"希望你喜欢&9Monifactory&r。"
+			]
+			id: "2EBB9A154522348F"
+			rewards: [{
+				id: "7424EC770906922F"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:chest"
+						}
+					}
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			subtitle: "您是赢家"
+			tasks: [{
+				id: "392DAFD3A4019E34"
+				item: "gtceu:creative_chest"
+				type: "item"
+			}]
+			title: "&9&l创造模式箱子&r"
+			x: 7.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3E42B4AAA6D2A05B"]
+			description: [
+				"这些设备可以帮助你建造、交换方块、摧毁大片区域，甚至可以复制粘贴区域。&a你需要&f将计划粘贴的方块放在你的物品栏中；它不会凭空生成方块。"
+				""
+				"还需要注意的是，它在处理实体方块时可能会出现问题，因此它主要适用于简单的方块（例如，它无法粘贴机器或仓配置）。"
+				"{@pagebreak}"
+				"这个模组的一个非常酷的功能是，你可以&9shift-&a右击&f&r一个&a容器&r，使用任何小工具(如果你使用的是&e&a复制粘贴小帮手&f&r，它必须处于&e粘贴&r模式)，小工具会&9从容器中提取物品&r，'连接'小工具到容器。"
+				""
+				"例如，如果你shift-&a右击&f一个装满圆石的箱子，小工具会使用该箱子中的圆石来放置方块。"
+				""
+				"默认情况下，配置GUI绑定到&eG&r。"
+			]
+			icon: "buildinggadgets2:gadget_building"
+			id: "5F9C7FB40AD2640B"
+			subtitle: "这个包有&b建筑小帮手&r。"
+			tasks: [{
+				id: "512BC0AAD462E586"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_building"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_exchanging"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_copy_paste"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_cut_paste"
+							}
+							{
+								Count: 1b
+								id: "buildinggadgets2:gadget_destruction"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "看看小帮手"
+			x: 17.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3781AD70E71CA0D7"]
+			description: [
+				"这些设备可以帮助你建造、替换方块、摧毁大片区域，甚至复制粘贴区域。不过你需要把准备粘贴的方块放在物品栏里；它不能凭空生成方块。"
+				""
+				"同样重要的是，它兼容&e部分&r方块实体，而&b建筑小工具&r主要只对简单方块有用。"
+				"{@pagebreak}"
+				"这个模组一个很酷的功能是：&7Shift+右键&r一个容器时，若副手拿着&6便携空间克隆器&r，工具就会从该容器中抽取物品，将其“连接”到容器上。"
+				""
+				"例如，如果你副手拿着便携空间克隆器&7Shift+右键&r一个装满&6圆石&r的箱子，工具就会使用那个箱子里的圆石来放置方块。"
+				""
+				"默认情况下，上下文菜单 GUI 绑定为&7左 Alt&r。"
+			]
+			id: "31EE6E41F509A8CF"
+			subtitle: "本整合包兼容&bSpatial Tools&r。"
+			tasks: [{
+				id: "24B4E26B05F638D6"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "spatialtoolscmp:portable_spatial_storage"
+							}
+							{
+								Count: 1b
+								id: "spatialtoolscmp:portable_spatial_cloner"
+							}
+							{
+								Count: 1b
+								id: "spatialtoolscmp:portable_spatial_replacer"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "随身携带的袖珍维度"
+			x: 17.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"3BD20358F137E7C6"
+				"273F3F8DD6A3DCC5"
+			]
+			description: [
+				"手持其中一个即可显示范围内的&a旅行锚&r。"
+				""
+				"瞄准后单击鼠标右键，即可传送到一个点，或将其指向任意位置，按shift和鼠标右键向前传送一小段距离（可穿过墙壁）。"
+				""
+				"它们由 RF 供电，并且可以通过 &bEnder IO&r 的附魔机制进一步附魔。"
+				""
+				"&6脉冲水晶&r需要&3高压釜&r。"
+			]
+			id: "3D6BC54DBE665638"
+			rewards: [{
+				id: "096D97D7F08241D4"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7187745E3D3C66B6"
+				item: {
+					Count: 1
+					id: "enderio:staff_of_travelling"
+					tag: {
+						Energy: {
+							EnergyStored: 100000
+							MaxEnergyStored: 100000
+							MaxEnergyUse: 100000
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 17.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["424413BBCE3FD3BF"]
+			description: [
+				"&9万能破坏工具&r是&bGTM Utils&r添加的一个工具，可以瞬间打破任何方块。"
+				""
+				"使用&9万能破坏工具&r时，你可以右键点击一次打破一个方块，或者按住左键连续打破方块。"
+				""
+				"&9万能破坏工具&r不会&r自动将方块移至玩家处，因此建议使用某种类型的&6磁铁&r以避免丢失方块。"
+			]
+			id: "6B80737C5E1359F7"
+			rewards: [{
+				id: "66946C64C245553F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "啊呜啊呜啊呜"
+			tasks: [{
+				id: "725DD71DFCCADBE8"
+				item: "gtmutils:omnibreaker"
+				type: "item"
+			}]
+			title: "万能破坏工具"
+			x: 17.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4CD6C60CBEFFA317"
+				"0523F4AB9A794390"
+			]
+			description: [
+				"&3电力高炉&r是你&b&d格雷科技&f&r生涯中的一个重要里程碑。它可以熔炼更高级的材料。其中第一个，&e铝&r，在不久的将来将会非常重要。"
+				""
+				"由于熔炼 &e铝&r 需要MV电力，你将需要用2个LV能源仓来为它供电。"
+				""
+				"在 &bEMI&r 中有一个如何建造电力高炉的演示。第二和第三层必须是一个3x3的中空线圈方块(&e白铜&r 是你目前唯一可以使用的线圈块类型)。你也可以 &e潜行-右击&f&r 控制器来启用世界内的预览。"
+				""
+				"然而，底部和顶部层非常灵活。&e电力高炉制器&r 必须位于结构的 &e底层&r，并且在 &e边缘的中间&r；&e消声仓&r 必须位于 &e顶部层的正中间&r。此外，你可以把其他的仓和总线放在任何你想放的地方，最后用 &e&a殷钢隔热机械方块&f&r 填充每一层的所有空隙。值得注意的是，你必须 &e至少使用9个 &a殷钢隔热机械方块&f，否则结构将无法成形。"
+				""
+				"{@pagebreak}"
+				"这个任务需要一个 &2维护仓&r，消声仓，两个能源仓，一个流体输入和输出，以及一个物品输入和输出，总共占8个位置。它们的具体顺序和放置位置无关紧要，只要你能够访问它们。第9个位置是你的电力高炉控制器，剩下9个空位由 &a殷钢隔热机械方块&f 填充。如果你一切操作正确，结构将会形成：它的所有仓，总线就会变成和机械方块一样的材质，控制器将会显示 \"空闲。\""
+				""
+				"仓和总线可以用任何等级的仓和总线替换，但是输入总线至少必须是LV，因为有2个输入。"
+				""
+				"你应该用&6导电铁&r来为电弧高炉布线。它非常耗电，在当前进度阶段线缆损耗是个严重问题。如果电弧高炉供电不足，物品冶炼进度会中途倒退，或者根本无法开始。"
+				""
+				"&2在格雷科技中，除了维护仓和并行控制仓之外，所有仓都可以在多方块结构之间共享！"
+			]
+			icon: "gtceu:electric_blast_furnace"
+			id: "1BC6DDC2D50F9C46"
+			rewards: [{
+				id: "3B20DB4147336C51"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0E093ED43F2B2E14"
+					item: "gtceu:electric_blast_furnace"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "7998F0B9E0714746"
+					item: "gtceu:heatproof_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "0D6F9EF349C45ADA"
+					item: "gtceu:cupronickel_coil_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "215E1D7028D4007A"
+					item: "gtceu:maintenance_hatch"
+					type: "item"
+				}
+				{
+					id: "41EA282C8B1B05AB"
+					item: "gtceu:lv_muffler_hatch"
+					type: "item"
+				}
+				{
+					id: "3917BF19F1C3A0C1"
+					item: "gtceu:lv_input_bus"
+					type: "item"
+				}
+				{
+					id: "3B7D450F27322A57"
+					item: "gtceu:lv_output_bus"
+					type: "item"
+				}
+				{
+					id: "24CB1B1755F635CB"
+					item: "gtceu:lv_input_hatch"
+					type: "item"
+				}
+				{
+					id: "04B80990027093E6"
+					item: "gtceu:lv_output_hatch"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "67A9C3501BB6F0FD"
+					item: "gtceu:lv_energy_input_hatch"
+					type: "item"
+				}
+			]
+			title: "&2有趣的电力高炉"
+			x: 18.5d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"776199B37A19A592"
+				"061904A6FEED5B66"
+				"1BC6DDC2D50F9C46"
+				"785300684B1846B2"
+			]
+			description: [
+				"&e坎塔尔&r是一种由&e铁&r、&e铝&r和&e铬&r组成的合金。"
+				""
+				"这种合金在&3&a电力高炉&f&r中被熔炼成&e&a坎塔尔合金锭&f&r。"
+			]
+			id: "3115EAF1F70A613E"
+			rewards: [{
+				id: "4C82AAA84303A281"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "22E54D54259A247A"
+				item: "gtceu:kanthal_ingot"
+				type: "item"
+			}]
+			title: "坎塔尔合金锭"
+			x: 20.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"3115EAF1F70A613E"
+				"2C6BEB5BBE5A91DC"
+			]
+			description: [
+				"是时候升级你的&3电力高炉&r了！&6坎塔尔合金&r是第二种可用的线圈材料，将你的电力高炉的工作温度提高到2700K，以便处理更高级的材料。"
+				""
+				"&6坎塔尔合金线圈&r主要用于生产&6硅&r，这是电路零件所需的，以及&6钛&r，用于 &5EV&r 机器。需要一个 &bMV &3组装机&r来生产它们，并且需要&62x坎塔尔合金导线&r、&6铝箔&r和&9液态铜&r。"
+				""
+				"&2在GTm中，使用更高等级的线圈会为多方块结构提供一些加成。&r对于&3电力高炉&r，运行温度比所需温度更高可以减少能耗和时间。电力高炉的&9温度&r取决于所使用的线圈和运行的电压。对于坎塔尔合金线圈，运行使用&6白铜线圈&r的配方将节省&95%%&r的能量。"
+				""
+				"请参考线圈提示和电力高炉控制器提示以了解其他提供的加成。"
+			]
+			id: "5C78349343BA40D7"
+			rewards: [{
+				id: "6AAC5C8B746659ED"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 16L
+				id: "00D5958543D7BBE6"
+				item: "gtceu:kanthal_coil_block"
+				type: "item"
+			}]
+			title: "坎塔尔线圈方块"
+			x: 18.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"3000798ACA51BFDC"
+				"5C78349343BA40D7"
+			]
+			description: [
+				"&6镍铬合金是&6镍&r和&6铬&r的合金。"
+				""
+				"这种合金在 &3电力高炉&r中制作成&6热镍铬合金锭&r，如果手持热锭会伤害你。为了防止这种伤害并获得所需的锭，热锭必须在 &3真空冷冻机&r 中冷却。"
+				""
+				"最好通过导管或设置为“forge：hot_ingots”且高优先级的 &6标签过滤器&r 来直接将热锭从电力高炉的 &6输出总线&r 传输到 &3真空冷冻机&r 的 &6输入总线&r。"
+			]
+			id: "1DB3CCC10C0EB1A8"
+			rewards: [{
+				id: "2C2C08984F62573F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4DC44D14F05D27B4"
+				item: "gtceu:nichrome_ingot"
+				type: "item"
+			}]
+			title: "镍铬合金锭"
+			x: 20.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6DC635766CD40FFF"]
+			description: [
+				"&6高速钢-G&r 是 &6 钨钢&r、&6铬&r、&6钼&r 和 &6钒&r 的合金。"
+				""
+				"这种合金在&3电力高炉&r或&3合金冶炼炉&r中熔炼，然后在&3真空冷冻机&r中冷却。"
+			]
+			id: "53EC3831D66769CA"
+			rewards: [{
+				id: "794FA2C0EE3BCC27"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "42A0FDC419CC929F"
+				item: "gtceu:hssg_ingot"
+				type: "item"
+			}]
+			title: "高速钢-G"
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"14F1FF4656693711"
+				"53EC3831D66769CA"
+				"5732018AA35D69B6"
+			]
+			description: ["&6HSS-G&r是第五种可用的线圈材料，可将EBF的工作温度提高到5400K，因此可以加工更先进的材料，如&6硅岩&r。"]
+			id: "3DD8D9EEA7189186"
+			rewards: [{
+				id: "0A5B1F97951B104A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 16L
+				id: "585B8ED807736A7A"
+				item: "gtceu:hssg_coil_block"
+				type: "item"
+			}]
+			title: "高速钢-G线圈方块"
+			x: 18.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"3DD8D9EEA7189186"
+				"023197AB7CDBDD6E"
+				"1BADB230EB1BEA4D"
+			]
+			description: [
+				"&6硅岩&r 是微型宇宙独有的超自然材料，是游戏后期的重要材料。"
+				""
+				"它可以合金化并富集成各种形式，是&3MK III核聚变反应堆&r中&6中子&r的最终来源。"
+			]
+			id: "424413BBCE3FD3BF"
+			rewards: [{
+				id: "05581326BA7839F9"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "75892E7951C532B7"
+				item: "gtceu:naquadah_ingot"
+				type: "item"
+			}]
+			title: "硅岩锭"
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"424413BBCE3FD3BF"
+				"254D6D1470BC197E"
+			]
+			description: ["&6硅岩&r 是第六种可用的线圈材料，可将工业高炉的工作温度提高到7200K，从而可以加工更先进的材料。"]
+			id: "28CA4E5308EC0BB9"
+			rewards: [{
+				id: "76AA0FD4E8D706E5"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 16L
+				id: "2C1FDC7B8E7B2C03"
+				item: "gtceu:naquadah_coil_block"
+				type: "item"
+			}]
+			title: "硅岩线圈方块"
+			x: 18.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"28CA4E5308EC0BB9"
+				"0508D3CCB6C876A3"
+			]
+			description: [
+				"&2从硅岩产线中获得的重元素。"
+				""
+				"&6凯金&r可以产自&6凯特明矿石&r，但你可能希望通过 &6硅岩粉&r 加工来提高其产量。它在第二阶段出现，所以如果你不介意储存中间的物品和流体并控制一定数量的氟，稍后你可以做完整的产线。&9每处理12个硅岩&r可以得到&91个凯金&r。"
+				""
+				"&6凯金线圈&r，&6超导线圈方块&r和&6硅岩合金&r等需要大量的材料。你大概需要 5.5 组的材料来制作 &3核聚变 MK I&r，所以大量的储备它吧！"
+			]
+			id: "15FAEE3F625265F4"
+			rewards: [{
+				id: "7C362667765C8A4D"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0EDAFBD50F866785"
+				item: "gtceu:trinium_ingot"
+				type: "item"
+			}]
+			title: "&2凯金"
+			x: 20.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"41FA85A3920EB334"
+				"5A31EEF439212D6E"
+				"15FAEE3F625265F4"
+			]
+			description: ["&6凯金&r是第七种可用的线圈材料，可将电力高炉的工作温度提高到9001K，从而可以加工更先进的材料。"]
+			id: "7A65459E4DFAAC2D"
+			rewards: [{
+				id: "0F124B2E02F2BD4E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 16L
+				id: "52F9691851DE4023"
+				item: "gtceu:trinium_coil_block"
+				type: "item"
+			}]
+			title: "&2凯金线圈方块"
+			x: 18.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4261BDA34D716EC8"]
+			description: [
+				"将数十种元素组合在一起，或者效率较低地，只是将一堆&6铁&r和&6铜&r扔进&3万象合成仪&r中，你就能得到&6万象粒&r。这些粒可以进一步压缩成锭形态，像组成它的许多金属一样可以加工。"
+				""
+				"在终局阶段，万象的使用频率将会越来越高。"
+			]
+			icon: "gtceu:omnium_ingot"
+			id: "61301FBD825F8280"
+			rewards: [{
+				id: "01C5A5720A287196"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4205D04F8EFE2D7D"
+					item: "gtceu:omnium_nugget"
+					type: "item"
+				}
+				{
+					id: "56970BBAFAB8BEB7"
+					item: "gtceu:omnium_ingot"
+					type: "item"
+				}
+			]
+			title: "万象"
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F572CA3678CB287"
+				"5B07A88C0BFF6586"
+				"798284BA30D818DA"
+				"2D0DF78F71760F00"
+				"7ACF867DECE1C37F"
+			]
+			description: [
+				"这是你的第一台微型采掘机。它的&6LV力场发生器&r中需要&6磷&r。"
+				""
+				"这台微型采崛机是&6完全可重复使用的&r，因此您可以根据需要多次派遣它执行任务。"
+				""
+				"想要了解这台微型采掘机能够带回什么，请在&bEMI&r中查看它的配方。"
+			]
+			id: "638130DC8A2BF1C1"
+			rewards: [{
+				id: "5FF12439A660943F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "4362115B3E464772"
+				item: "kubejs:microminer_t1"
+				type: "item"
+			}]
+			title: "&2首次涉足微型宇宙"
+			x: 22.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"0874A0191325CFDB"
+				"5B07A88C0BFF6586"
+			]
+			description: [
+				"[\"\",{\"text\":\"第二台微型采矿机！如果这是你第一台微型采矿机，请阅读 \"},{\"underlined\":true,\"text\":\"进入微宇宙章节。\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"68F29871402A6B1B\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"text\":\"点击前往该章节\"}}}]"
+				""
+				"&2你需要磷来制作它的LV力场发生器&r。"
+				""
+				"该采掘机是获取&6钨与稀有气体&r等资源的优质来源。"
+				""
+				"&9别忘了，在获得封包合成之前，你可以通过将扩展合成台转换为自动合成台，来实现扩展合成配方的自动化。"
+				""
+				"要查看这台微型采矿机能带回来什么，请在&bEMI&r中查看它的配方。"
+			]
+			id: "53C00EA9D9BEE776"
+			rewards: [{
+				id: "66C6B5C146FB14CF"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "0589E6FCB6684938"
+				item: "kubejs:microminer_t2"
+				type: "item"
+			}]
+			title: "&9二阶微型采掘机"
+			x: 22.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["14F1FF4656693711"]
+			description: [
+				"第三台微型采掘机。&2它的MV力场发生器中需要硼。&r"
+				""
+				"在游戏中的这个阶段，微型采掘机可以为你提供最基础的资源，继续查看&bEMI&r，看看它们能为你提供什么。"
+			]
+			id: "664107ED03A944CD"
+			rewards: [{
+				id: "5F3323232ACD2ED2"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "6652A8526BF40563"
+				item: "kubejs:microminer_t3"
+				type: "item"
+			}]
+			title: "&2三阶微型采掘机"
+			x: 22.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"52F1953ED72A8AA6"
+				"77582C534A994D7C"
+				"27A80F018F59EF1E"
+			]
+			description: [
+				"所有四阶采掘任务都需要&6地岩粉&r。"
+				""
+				"这一级的微型采掘机擅长采集大量基础材料，如&6铁&r、&6金&r或&6红石&r。此外，这个微型采掘机将是你获取&6镎&r的首要来源。"
+				""
+				"它也是&6谢尔顿矿石&r（生产&6铂系矿泥&r的最佳选择）的第一个便捷来源，通过使用&6凋零领域数据&r的采掘任务获得。"
+			]
+			id: "15DBB22E3DC0AFB7"
+			rewards: [{
+				id: "48E752C131EA99AC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "41398E76BAF0F92E"
+				item: "kubejs:microminer_t4"
+				type: "item"
+			}]
+			title: "&9四阶微型采掘机"
+			x: 22.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"52F1953ED72A8AA6"
+				"1349044BF8C04A12"
+				"05F7C3F397B329F5"
+			]
+			description: ["通过完成一项与&6稳定钚&r相关的任务，你可以首次获得&6硅岩&r（困难模式以上还可获得&6雪藏晶&r）和&2凯特明矿石&r（用于获取&6凯金&r）。之后，你可以在&6霜原星&r开采这些矿石。"]
+			id: "023197AB7CDBDD6E"
+			rewards: [{
+				id: "5C975732784B15CA"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "51421243D98A03F2"
+				item: "kubejs:microminer_t5"
+				type: "item"
+			}]
+			title: "&2五阶微型采掘机"
+			x: 22.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7DB174443D7FAFA0"]
+			description: [
+				"&6龙蛋&r的第一个体面来源。"
+				""
+				"这台微型采掘机还能提供：&6晶质铀矿&r、&6钚&r、&6远古残骸&r等。"
+				""
+				"一旦你得到&3精英微型宇宙投影仪&r，这台微型采掘机还可以带回与幽匿相关的物品，如&6幽匿块&r和&6幽匿脉络&r。"
+			]
+			id: "49B872B193268554"
+			rewards: [{
+				id: "1A07DD326F7F9A55"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "2BE2D12C219225CD"
+				item: "kubejs:microminer_t6"
+				type: "item"
+			}]
+			title: "&2六阶微型采掘机"
+			x: 22.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7E3A179376673590"
+				"7C89BC235C988689"
+				"44B0AB41C076E779"
+			]
+			description: [
+				"第一个也是唯一一个的&9监守者之心&r 和 &9监守者数据&r 的宝贵来源。"
+				""
+				"作为额外奖励，它也可以带回来&9幽匿催发体、监守者触须和&2钌块&r，以及大量不同的贵金属和宝石。"
+			]
+			id: "5FE96C30454A0374"
+			rewards: [{
+				id: "054FA1CE3A3D79F3"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "0D171B9697B4903C"
+				item: "kubejs:microminer_t7"
+				type: "item"
+			}]
+			title: "&9七阶微型采掘机"
+			x: 22.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["41F1837D7C131898"]
+			description: [
+				"&9冥渊碎片&r的唯一来源。"
+				""
+				"&9这台微型采掘机还会带回龙蛋、龙鳞、龙息、量子之星和重力之星&r。"
+			]
+			id: "2D47BFA44BDB5E6A"
+			rewards: [{
+				id: "5D074328E8D1E7A2"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "66C53D4610F26EED"
+				item: "kubejs:microminer_t8"
+				type: "item"
+			}]
+			title: "&9八阶微型采掘机"
+			x: 22.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"57D9FA04817CB92F"
+				"41F1837D7C131898"
+			]
+			description: [
+				"&6九阶微型采掘机&r不会解锁任何新物品，而是为一些已有的材料提供替代来源。"
+				""
+				"这台采掘机是&6𫟼&r和&6铿铀&r的重要来源。与&3核聚变反应堆MKIII&r相比，它虽然产出&6中子素&r的速度稍慢，但成本更低。"
+			]
+			id: "6BF4A76C5B84EEE9"
+			rewards: [{
+				id: "5FA553DCC8666ADA"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "4E68CF49A166A50A"
+				item: "kubejs:microminer_t9"
+				type: "item"
+			}]
+			title: "九阶微型采掘机"
+			x: 22.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"483652BAEF59E125"
+				"0B51A633811472A2"
+			]
+			description: [
+				"你已经成为死亡本身，宇宙的毁灭者。"
+				""
+				"这台采掘机是你获取&6宇宙之心&r和&3破碎微型宇宙&r的唯一来源。"
+			]
+			id: "27EBB5AAF8A40F3D"
+			size: 2.0d
+			tasks: [{
+				id: "624B7498A1144A6F"
+				item: "kubejs:microminer_t10"
+				type: "item"
+			}]
+			title: "&9十阶微型采掘机"
+			x: 22.0d
+			y: 6.5d
+		}
+	]
+	title: "进展之路"
+}

@@ -1,0 +1,1266 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "home_stretch"
+	group: "18F0ED1F9A002C08"
+	icon: "gtceu:infinity_ingot"
+	id: "457D17593A814D73"
+	order_index: 7
+	quest_links: [
+		{
+			id: "54018A95BECC356C"
+			linked_quest: "5A8D2BFAF02E6325"
+			shape: "hexagon"
+			x: 2.0d
+			y: 0.25d
+		}
+		{
+			id: "2A5A7CD2C9EDD767"
+			linked_quest: "7979D07FBDC6D170"
+			shape: "hexagon"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "6FD00239A5CD9D2F"
+			linked_quest: "3D7924B550A1BBA0"
+			shape: "hexagon"
+			x: 2.0d
+			y: 2.25d
+		}
+		{
+			id: "3F1F20A84F3FDE97"
+			linked_quest: "0C9A9F33EEA3AB5E"
+			shape: "hexagon"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			id: "2C514C36E06DC5FA"
+			linked_quest: "5601A05D8361551D"
+			shape: "gear"
+			size: 1.5d
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			id: "2DE45181A83AEBEB"
+			linked_quest: "248ABB7F26EB72EE"
+			shape: "hexagon"
+			x: -4.5d
+			y: -5.75d
+		}
+		{
+			id: "64A590345841C96D"
+			linked_quest: "6F5BB99060FF03AC"
+			shape: "hexagon"
+			x: -4.5d
+			y: -3.75d
+		}
+		{
+			id: "7D48D4665ACE37FD"
+			linked_quest: "4EB9D1ADC4814330"
+			shape: "hexagon"
+			x: -4.5d
+			y: -1.75d
+		}
+		{
+			id: "253B127314F09EF5"
+			linked_quest: "0F56F4E642BC2B85"
+			shape: "hexagon"
+			x: -6.0d
+			y: -5.75d
+		}
+		{
+			id: "3B6669BBD0448982"
+			linked_quest: "07057CDE4E021BA7"
+			shape: "gear"
+			size: 1.5d
+			x: -4.5d
+			y: 0.25d
+		}
+		{
+			id: "09227387EDA8221C"
+			linked_quest: "19084E91F357C8C2"
+			size: 1.25d
+			x: -0.25d
+			y: 3.25d
+		}
+		{
+			id: "7CCC9B0F9E2E68D8"
+			linked_quest: "21E10888F52A3C73"
+			shape: "hexagon"
+			x: 5.5d
+			y: -0.75d
+		}
+		{
+			id: "36369823A2AB515D"
+			linked_quest: "6EA130B04FDE6868"
+			shape: "hexagon"
+			x: 5.5d
+			y: -5.75d
+		}
+		{
+			id: "5C4B27CCAEA87072"
+			linked_quest: "5EE2338113F22952"
+			x: 4.25d
+			y: -10.0d
+		}
+		{
+			id: "26D5189EFCF20F18"
+			linked_quest: "425D1C34A82B054D"
+			shape: "hexagon"
+			x: 6.25d
+			y: -2.25d
+		}
+		{
+			id: "54C8BE42C876FD03"
+			linked_quest: "61301FBD825F8280"
+			shape: "hexagon"
+			x: 5.5d
+			y: -3.75d
+		}
+		{
+			id: "371D81F7157CD75A"
+			linked_quest: "5911900438648430"
+			shape: "hexagon"
+			x: -6.0d
+			y: -8.75d
+		}
+		{
+			id: "1CE5B013A0E898F9"
+			linked_quest: "2EBB9A154522348F"
+			size: 4.0d
+			x: 0.0d
+			y: 9.75d
+		}
+		{
+			id: "2299A97C8D4BF1B8"
+			linked_quest: "27EBB5AAF8A40F3D"
+			shape: "hexagon"
+			size: 1.5d
+			x: -1.75d
+			y: -10.25d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["6F9041F256F517A3"]
+			description: [
+				"&6稳定的微型采掘机&r是一个重要的里程碑！这样你就不需要修理微型采掘机了。"
+				""
+				"它们仍然像普通微型采掘机一样消耗输入资源，但在完成任务后，它们不会再损坏。"
+			]
+			hide_until_deps_visible: true
+			id: "2D9A95AC50BCB988"
+			optional: true
+			size: 1.5d
+			tasks: [{
+				id: "6BF64270CBD381A7"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:stabilized_microminer_t2half"
+							}
+							{
+								Count: 1b
+								id: "kubejs:stabilized_microminer_t4half"
+							}
+							{
+								Count: 1b
+								id: "kubejs:stabilized_microminer_t6"
+							}
+							{
+								Count: 1b
+								id: "kubejs:stabilized_microminer_t7"
+							}
+							{
+								Count: 1b
+								id: "kubejs:stabilized_microminer_t8"
+							}
+						]
+					}
+				}
+				title: "任意稳定微型采矿机"
+				type: "item"
+			}]
+			title: "&9稳定微型采掘机"
+			x: 2.0d
+			y: -10.25d
+		}
+		{
+			dependencies: ["45752C40878A1689"]
+			description: [
+				"将一个&6活化棱彩核心&r与一些&6超越矩阵&r和&6活化下界合金&r结合，你将获得&6无尽锭&r。无尽是&aUEV&6机器外壳&r的主要组成部分，但在整个游戏后期还有许多其他用途。"
+				""
+				"与其将你的棱彩核心转化为无尽，你也可以选择将它们转化为&6液态虚无&r。作为纯粹空无的化身，它是一种极佳的线缆包层材料！因此，所有&aUEV&r+线缆都将需要它。请注意，你加工的核心越多，获得的虚无数量也就越多。"
+			]
+			id: "4EA1E0D437528747"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "我敢打赌我们可以用它制造机器外壳。"
+			tasks: [
+				{
+					id: "67517FC01121D069"
+					item: "gtceu:infinity_ingot"
+					type: "item"
+				}
+				{
+					id: "3F214F7FE05FB500"
+					item: "gtceu:meta_null_ingot"
+					type: "item"
+				}
+			]
+			title: "&9无尽与虚无"
+			x: -3.25d
+			y: -4.5d
+		}
+		{
+			dependencies: ["27EBB5AAF8A40F3D"]
+			description: ["大概吧。"]
+			id: "6F9041F256F517A3"
+			rewards: [{
+				id: "132689EA756403C3"
+				item: {
+					Count: 1
+					id: "trofers:large_pillar"
+					tag: {
+						BlockEntityTag: {
+							Trophy: "monifactory:heart"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.5d
+			subtitle: "在收集这个物品的过程中，没有外星人受到伤害。"
+			tasks: [{
+				id: "34944C8F2D44E07E"
+				item: "kubejs:heart_of_a_universe"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.75d
+		}
+		{
+			dependencies: [
+				"6F9041F256F517A3"
+				"5BE3E37772FAF6CB"
+				"51FD757E07E397A1"
+			]
+			description: [
+				"&3量子模拟计算机&r是&3超级模拟计算机&r的直接升级版，允许使用并行仓来进一步提高速度和效率。"
+				""
+				"作为一种终局结构，它的制作成本相当高昂。然而，随着你在终局中的进展，这项投资将轻松实现回报。你应该强烈考虑用最初的几个&6宇宙之心&r之一制作一个。"
+			]
+			hide_until_deps_visible: true
+			icon: "gtceu:simulation_quantumcomputer"
+			id: "5A70898C99B828E3"
+			optional: true
+			size: 1.5d
+			tasks: [
+				{
+					id: "5C159D99CDA8EEE0"
+					item: "gtceu:simulation_quantumcomputer"
+					type: "item"
+				}
+				{
+					count: 44L
+					id: "5DEC122EDABB5D6F"
+					item: "kubejs:dark_steel_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 26L
+					id: "53593263F0B2BD34"
+					item: "gtceu:omnium_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "287AEC44CC7A8A38"
+					item: "gtceu:vibration_safe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "11FAD5991B3199F5"
+					item: "gtceu:enderium_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "081CB54FA393231E"
+					item: "ae2:quartz_vibrant_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "597971EBEA5EEED3"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:parallel_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "57970C5F2A8D3AA0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3959605B34EE33AF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7CA49671A871458E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2量子模拟计算机"
+			x: -2.5d
+			y: -8.75d
+		}
+		{
+			dependencies: [
+				"0ED041E2114F7C84"
+				"36DF9A3674E1212C"
+				"415F2703877FBE21"
+				"0E9B96B17D140B99"
+			]
+			description: [
+				"通过运行&3全知研究信号塔&r，让你的工厂充满宇宙的智慧：当这个多方块结构处于激活状态时，你所有的数据访问仓都将像拥有所有可用研究数据一样运作！&9这项技术甚至可能打破因果关系……&r"
+				""
+				"如果你还没有制作过，你需要&9聚醚醚酮&r。"
+				""
+				"（此独特的多机制代码由Cosmic Frontiers团队提供，并经Caitlynn慷慨授权。）"
+			]
+			hide_dependent_lines: true
+			hide_until_deps_visible: true
+			id: "1C861E0C62D5B97D"
+			size: 1.5d
+			subtitle: "最终，任何答案都不如问题本身那么优雅。"
+			tasks: [{
+				id: "16B4F36211A3BBB5"
+				item: "monilabs:creative_data_multi"
+				type: "item"
+			}]
+			title: "&9全知研究信号塔"
+			x: 0.75d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5A70898C99B828E3"]
+			description: [
+				"&3量子战利品制造机&r是&3超级战利品制造机&r的升级版，可通过使用并行仓来进一步提高速度和效率。"
+				""
+				"你或许应该在已经制作了&3模拟量子计算机&r之后，再来制作这台多方块机器。"
+				""
+				"作为终局结构，它的造价相当昂贵。不过这是一项在终局进程中很容易回本的投资。强烈建议用你最初获得的几个&6宇宙之心&r之一制作一个。"
+			]
+			icon: "gtceu:loot_quantumfabricator"
+			id: "161F61C28DBC5941"
+			optional: true
+			size: 1.5d
+			tasks: [
+				{
+					id: "47C6FEC171CDB1BC"
+					item: "gtceu:loot_quantumfabricator"
+					type: "item"
+				}
+				{
+					count: 44L
+					id: "6DCABB6D6F8FC3E5"
+					item: "kubejs:dark_steel_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 26L
+					id: "426F764AA56C5A81"
+					item: "gtceu:omnium_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "3BE7B0A7D3A77CD5"
+					item: "gtceu:shock_proof_cutting_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "7C30A02C61FE6077"
+					item: "gtceu:energetic_alloy_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "77269C9328705964"
+					item: "ae2:quartz_vibrant_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0437D37AB4B199BC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:parallel_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3368B4295FE2E6EB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "61809B879181AE14"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "45A9D9A28CDD88A4"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9量子战利品制造机"
+			x: -4.25d
+			y: -8.75d
+		}
+		{
+			dependencies: ["0ED041E2114F7C84"]
+			description: [
+				"&3双曲微型宇宙投影仪&r 是最强大的投影仪。它可以执行所有以前的微型采掘机任务，并解锁许多新任务。"
+				""
+				"它可以接受一个&6并行控制仓&r，从而能够并行运行大多数配方。某些配方无法并行处理，并在&bEMI&r中进行了相应标记。"
+			]
+			id: "63CC578C3558E0AF"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1E6F38616AA5D63C"
+				item: "monilabs:hyperbolic_microverse_projector"
+				type: "item"
+			}]
+			title: "&9双曲微宇宙投影仪"
+			x: 3.75d
+			y: -3.25d
+		}
+		{
+			dependencies: [
+				"4C0BCA64D5B409F2"
+				"786AECA42F53B45A"
+				"0E9B96B17D140B99"
+			]
+			description: [
+				"&3维度超级装配机&r使用维度扭曲一次处理数百个装配线配方。 "
+				""
+				"值得注意的是，维度超级装配机绕过了使用&6ULV输入总线&r的需要，因此您可以自由地将整个配方所需物品填充到单个输入总线中。"
+				""
+				"它也是唯一一个&e接受激光靶仓&r作为能源的并行版本多方块结构。组装线再也不会成为你的瓶颈！"
+			]
+			id: "73A44214C2B44D53"
+			size: 1.25d
+			tasks: [{
+				id: "025BAF9655B5AB49"
+				item: "gtceu:dimensional_superassembler"
+				type: "item"
+			}]
+			title: "&9维度超级装配机"
+			x: -6.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["040B3FCD82533BD9"]
+			description: ["&6IPMEPS&r 能够在微观尺度上改变物理定律，从而允许生产以前&9不可能的材料&r。"]
+			hide_dependency_lines: false
+			id: "13578427FD9CC2CE"
+			shape: "hexagon"
+			subtitle: "最后一阶的微型采掘机！"
+			tasks: [{
+				id: "23064FA88C378D9C"
+				item: "kubejs:microminer_t12"
+				type: "item"
+			}]
+			title: "&9十二阶微型采掘机"
+			x: -2.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["13578427FD9CC2CE"]
+			description: ["改变物理规律，将无尽和虚无结合来制作&6首一&r，最强的材料。"]
+			id: "060A5766B021FC77"
+			shape: "hexagon"
+			subtitle: "一切皆有可能"
+			tasks: [{
+				id: "7BF367338B6E7F99"
+				item: "gtceu:monium_ingot"
+				type: "item"
+			}]
+			title: "&9首一"
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["113E9543ADB1666B"]
+			description: ["这是最大的扩展工作台，能够处理 11x11 的配方。"]
+			id: "7C9C91EC9F3930C2"
+			shape: "hexagon"
+			subtitle: "因为 9x9 显然是不够的。"
+			tasks: [{
+				id: "4FFE066433ADCDE4"
+				item: "extendedcrafting:epic_table"
+				type: "item"
+			}]
+			title: "&9史诗工作台（Epic Crafting Table）"
+			x: 1.25d
+			y: -3.25d
+		}
+		{
+			dependencies: [
+				"63CC578C3558E0AF"
+				"38B1588655AA9BDF"
+				"7C9C91EC9F3930C2"
+				"4E9530E62A4B673B"
+			]
+			description: [
+				"为了能够充分利用破碎微型宇宙的力量，你需要一台全新的微型采掘机。"
+				""
+				"这台微型采掘机可用于获取&6寂灭陨铁&r、&6类稳定中子星&r，之后可用于制作&6超维度电路&r。"
+				""
+				"这台微型采矿机需要&6史诗级扩展合成台&r，才能容纳探索破碎微宇宙所需的全部物品。"
+			]
+			id: "33F610CF136278AE"
+			shape: "hexagon"
+			tasks: [{
+				id: "796990438692ECEB"
+				item: "kubejs:microminer_t11"
+				type: "item"
+			}]
+			title: "&9十一阶微型采掘机"
+			x: 2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["33F610CF136278AE"]
+			description: [
+				"使用破碎微型宇宙和&6十一阶微型采掘机&r，可以获取&6外星废料&r。废料可以通过筛选成各种破损的科技碎片，每个碎片都有自己的小型处理线，最终回收成&e寂灭陨铁&r。"
+				""
+				"废料处理还可以产生其他各种重要元素。"
+				""
+				"&6破损的外壳&r的数量比&6破损的机械部件&r更多，但总体上产出的&6寂灭陨铁&r更少。它们还会产出高端材料，如&6中子素&r、&6三钛&r和&6水晶矩阵&r"
+				""
+				"&6破损的机械部件&r比起&6破损的外壳&r可以提供更多的&6寂灭陨铁&r。"
+			]
+			id: "0FD9B533BB402B17"
+			shape: "hexagon"
+			tasks: [{
+				id: "05C1101C77DE5B22"
+				item: "kubejs:alien_scrap"
+				type: "item"
+			}]
+			title: "&9拆解"
+			x: 2.25d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0FD9B533BB402B17"]
+			dependency_requirement: "one_completed"
+			description: [
+				"幸运的是，&6寂灭陨铁&r 本身不需要任何特殊处理，可以直接冶炼。"
+				""
+				"寂灭陨铁将在下一级SMD以及各种需要强磁场的应用中发挥作用，同时它也是唯一的&2UIV&r导线。"
+			]
+			id: "0DE1BF1648CAF6D6"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "尝上去像电池。"
+			tasks: [{
+				id: "1BBD650C59C35C52"
+				item: "gtceu:necrosiderite_ingot"
+				type: "item"
+			}]
+			title: "&9寂灭陨铁"
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0DE1BF1648CAF6D6"]
+			description: [
+				"&6复杂的SMD组件&r用于制作&6超维度电路&r。它们也可以被4个等效的高级SMD组件所替代。"
+				""
+				"它们使用&6聚氰基丙烯酸乙酯&r和&6Necrosiderite&r来制造一种可在宏观尺度上处于叠加态的电路元件。"
+			]
+			id: "1E36AFB19932C805"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0A893375306C18AD"
+					item: "kubejs:complex_smd_transistor"
+					type: "item"
+				}
+				{
+					id: "751C08F6C9B75F3E"
+					item: "kubejs:complex_smd_resistor"
+					type: "item"
+				}
+				{
+					id: "3C86A2BFB0FFFD3A"
+					item: "kubejs:complex_smd_capacitor"
+					type: "item"
+				}
+				{
+					id: "1B0708CAB7087D70"
+					item: "kubejs:complex_smd_diode"
+					type: "item"
+				}
+				{
+					id: "4121FD8773A441E4"
+					item: "kubejs:complex_smd_inductor"
+					type: "item"
+				}
+			]
+			title: "&9复杂的 SMD 组件"
+			x: 1.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["5911900438648430"]
+			description: ["&9光学处理单元&r的前置。"]
+			id: "5A07988F5AD20A06"
+			shape: "hexagon"
+			tasks: [{
+				id: "53E419D291C6E2B2"
+				item: "kubejs:carbon_mesh_reinforced_printed_circuit_board"
+				type: "item"
+			}]
+			title: "&9光学电路基板"
+			x: -6.0d
+			y: -7.25d
+		}
+		{
+			dependencies: [
+				"39A09DA3903C5564"
+				"601A47A727AC3BD2"
+			]
+			description: [
+				"一个&6未激活的多维CPU晶圆&r需要经过激活和切割才能用于电路配方。"
+				""
+				"在制造&6超维度处理器超级计算机&r和&6主机&r时，你会需要一些。"
+			]
+			hide_dependency_lines: true
+			id: "2D5677EA9F47AA83"
+			shape: "hexagon"
+			subtitle: "从技术上讲，所有的CPU芯片都是多维的。"
+			tasks: [{
+				id: "38EA1251719C7C8E"
+				item: "kubejs:multidimensional_cpu_chip"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4EA1E0D437528747"]
+			description: ["这些单晶硅的前期成本很高，但一个单晶硅就可以使用很长一段时间，而且还可以用于制作新的芯片。"]
+			icon: "kubejs:null_boule"
+			id: "39A09DA3903C5564"
+			shape: "hexagon"
+			subtitle: "最后一种单晶硅"
+			tasks: [
+				{
+					id: "6C2FE18AC14A6945"
+					item: "kubejs:null_boule"
+					type: "item"
+				}
+				{
+					id: "41ED50DB243D2575"
+					item: "kubejs:null_wafer"
+					type: "item"
+				}
+			]
+			title: "&9虚无掺杂单晶硅"
+			x: -3.25d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4EA1E0D437528747"]
+			description: ["最后一块电路板。通过用&6虚无&r和一些其他材料包裹&6碳网强化电路基板&r制成。"]
+			hide_dependency_lines: true
+			id: "434142F777A2CCBE"
+			shape: "hexagon"
+			tasks: [{
+				id: "5475E609759AF888"
+				item: "kubejs:null_infused_circuit_board"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["33F610CF136278AE"]
+			description: ["终极的下界之星。用于&6多维CPU晶圆&r以及&aUEV&r和&l&cMAX&r&r&6发射器&r、&6传感器&r和&6力场发生器&r。"]
+			id: "601A47A727AC3BD2"
+			shape: "hexagon"
+			subtitle: "上天派来的诅咒"
+			tasks: [{
+				id: "47B63F1FDEB9A456"
+				item: "kubejs:quasi_stable_neutron_star"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"4C0BCA64D5B409F2"
+				"7EE334D3AA1E68ED"
+				"601A47A727AC3BD2"
+			]
+			description: [
+				"改变物理定律并非易事。值得庆幸的是，您已经想出了一个足够紧凑的解决方案，可以安装在微型采掘机上。"
+				""
+				"正如您可能猜到的那样，这些都很昂贵。"
+			]
+			id: "040B3FCD82533BD9"
+			shape: "hexagon"
+			subtitle: "小心处理：这个东西可能会毁灭宇宙。"
+			tasks: [{
+				id: "6D3DB0D6E5C60BCF"
+				item: "kubejs:field_stabilized_prismatic_pulsar_compound"
+				type: "item"
+			}]
+			title: "&9场稳定棱彩脉冲复合物"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"39A09DA3903C5564"
+				"0DE1BF1648CAF6D6"
+			]
+			description: ["这些RAM芯片将在许多其余的电路配方中使用。"]
+			id: "7AF06CB391779388"
+			shape: "hexagon"
+			tasks: [{
+				id: "07C7B57760C2EC1C"
+				item: "kubejs:hyperdynamic_ram_chip"
+				type: "item"
+			}]
+			x: -3.25d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"07057CDE4E021BA7"
+				"0E9B96B17D140B99"
+			]
+			description: [
+				"&3螺旋聚变反应堆&r是一个能够并行聚变元素的大型多方块机器。&9与以往的反应堆不同，这个反应堆并不依赖于连续运行相同的配方。r"
+				""
+				"每多一个能源仓，其能量缓存增加80MEU，最大可达1280M。"
+				""
+				"有了螺旋聚变反应堆，你现在可以制造&6超退化物质&r，它可用于&6超退化𫟼钴合金&r和&6硅岩超级燃料&r。"
+			]
+			id: "4E4F03C44623A85D"
+			size: 1.25d
+			tasks: [{
+				id: "4304A44E787027B6"
+				item: "gtceu:helical_fusion_reactor"
+				type: "item"
+			}]
+			title: "&9螺旋聚变反应堆"
+			x: -0.25d
+			y: 0.25d
+		}
+		{
+			dependencies: ["61301FBD825F8280"]
+			description: ["将材料精炼成强效的&6液体硅岩燃料&r。\n\n&2虽然执行&6十一阶微型采掘机&2采掘任务时需要少量&6粗硅岩燃料&2，但除此之外，硅岩燃料完全是可选的。&r"]
+			id: "4E9530E62A4B673B"
+			shape: "hexagon"
+			tasks: [{
+				id: "1A12706752D1F8FC"
+				item: "gtceu:naquadah_refinery"
+				type: "item"
+			}]
+			title: "&9硅岩燃料精炼"
+			x: 4.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["15607184B546F5EE"]
+			description: [
+				"&9艾尔茨&r是通过在电力高炉中处理&6含杂艾尔茨&r宝石或粉制成的，而这些宝石或粉则是由&6艾尔茨矿泥粉&r通过世界内的结晶过程生成的。"
+				""
+				"遗憾的是，&6艾尔茨矿泥粉&r的制造过程漫长，需要消耗大量铝硅酸盐粉和&6氢氟酸&r，以制得足够的&6污浊的六氟硅酸溶液&r。"
+				""
+				"希望你已经储备了大量的这些粉，因为它们在其他方面用处不大。&e如果没有，你可以通过离心某些类型的岩石粉或开采相应的矿石来获得更多。&r"
+			]
+			id: "786AECA42F53B45A"
+			shape: "hexagon"
+			subtitle: "EZ，对吧？"
+			tasks: [{
+				id: "3197EF56CDB20130"
+				item: "monilabs:eltz_ingot"
+				type: "item"
+			}]
+			title: "&9艾尔茨"
+			x: -3.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6EA130B04FDE6868"]
+			description: [
+				"这种材料可用于 UEV 等级的组件。"
+				""
+				"这种材料是在幽匿培养缸中由&6聚合幽匿&r和&6生物合金基底&r制成的。\n如果你有意愿，现在可能是尝试优化你的幽匿培养缸自动化设置的好时机。"
+			]
+			id: "0ED041E2114F7C84"
+			shape: "hexagon"
+			subtitle: "有点... 黏糊糊的？"
+			tasks: [{
+				id: "21D7458960FAB5AE"
+				item: "monilabs:sculk_bioalloy_ingot"
+				type: "item"
+			}]
+			title: "&9幽匿生物合金"
+			x: 3.75d
+			y: -4.5d
+		}
+		{
+			dependencies: ["00011E5DD7EEE8DB"]
+			description: [
+				"&6锕&r是一种放射性物质，可以通过&6中子发射器&r的中子轰击&6铀溶液&r或者&6氡盐&r概率获得。"
+				""
+				"但请记住，随着时间的推移，中子发射器会 &e退化&r，因此保留备用容量很重要。"
+				""
+				"锕是&4UHV&r组件的基础材料，因此做好大量生产的准备。"
+			]
+			icon: "gtceu:actinium_ingot"
+			id: "07E757AAA1C7435D"
+			shape: "hexagon"
+			subtitle: "放射性！"
+			tasks: [{
+				id: "450DAA4FF933F49A"
+				item: "gtceu:actinium_ingot"
+				type: "item"
+			}]
+			title: "&9锕"
+			x: 6.25d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"6A6983C64374366C"
+				"6F9041F256F517A3"
+			]
+			description: [
+				"&3棱彩熔炉&r是一台极具特色的多方块机器。熔炉每次只能处于一种颜色状态：红色、橙色、黄色、淡绿色、绿色、蓝绿色、青色、天蓝色、蓝色、靛蓝色、洋红色或粉色。熔炉第一次成型时，默认为红色状态。"
+				""
+				"大多数熔炉配方都有规定的初始颜色，熔炉必须处于该颜色才能运行配方，以及配方完成后熔炉会变成的“结果颜色”。这些信息可以在&bEMI&r中找到。有些配方会“增加”熔炉的颜色，这意味着颜色会在色轮上顺时针移动那么多格（见&6棱彩核心&r）。"
+				""
+				"此外，熔炉有两种配方模式：色相处理和色相超脱。就像工业熔炉可以处于电炉模式或合金炉模式一样，熔炉一次只能处于一种模式。熔炉在这两种模式下的工作方式完全相同；唯一的区别在于可用的配方不同。"
+				""
+				"坩埚使用加法混色，因此颜色为：\n原色：&4红&r、&2绿&r、&1蓝&r\n间色：&e黄&r、&3青&r、&d品红&r\n复色：&6橙&r、&a黄绿&r、&b蓝绿&r、&9天蓝&r、&5靛蓝&r、&c粉红&r"
+			]
+			icon: "monilabs:prismatic_crucible"
+			id: "3E45F67F09B6156B"
+			rewards: [{
+				id: "213E816D61B055A2"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			subtitle: "尝尝彩虹的味道！"
+			tasks: [{
+				id: "279C89B6CCA0C22E"
+				item: "monilabs:prismatic_crucible"
+				type: "item"
+			}]
+			title: "棱彩熔炉"
+			x: 3.25d
+			y: -7.0d
+		}
+		{
+			dependencies: ["738A141D31AD7CE3"]
+			description: ["&6冥渊曲率引擎&r是&6十到十二阶微型采掘机&r所需的组件"]
+			id: "483652BAEF59E125"
+			rewards: [{
+				id: "6D6D92F23F1DCEA5"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6D27E0C7357E8F5A"
+				item: "kubejs:hadal_warp_engine"
+				type: "item"
+			}]
+			title: "&9冥渊曲率引擎"
+			x: -3.25d
+			y: -10.25d
+		}
+		{
+			dependencies: ["6F9041F256F517A3"]
+			description: [
+				"当从微观宇宙中提取出&6宇宙之心&r时，它会变得极度不稳定，并转化为&e具有相同完整度&r的&3破碎微型宇宙&r。"
+				""
+				"破碎微型宇宙无法以任何方式修复。若要执行更多任务，你必须重新破碎一个普通微型宇宙。当破碎微型宇宙的完整度降至0%时，它将变为&3损坏微型宇宙&r。"
+			]
+			icon: "kubejs:shattered_universe_data"
+			id: "38B1588655AA9BDF"
+			shape: "hexagon"
+			tasks: [{
+				id: "5BF1790B9C6DF7BF"
+				type: "checkmark"
+			}]
+			title: "破碎微型宇宙"
+			x: 2.25d
+			y: -8.75d
+		}
+		{
+			dependencies: ["38B1588655AA9BDF"]
+			description: [
+				"当一个&3破碎微型宇宙&r完整度耗尽时，它就会变成一个&3损坏微型宇宙&r。"
+				""
+				"即使配方正在运行，损坏微型宇宙也会继续衰变。"
+				""
+				"损坏微型宇宙可以用&6量子通量&r进行修复，但需小心，不要过量注入。现在，即使完整性低于1%，也可以消耗通量，但这样做会导致配方进度倒退。"
+			]
+			icon: "kubejs:corrupted_universe_data"
+			id: "062B4DDD703338D1"
+			shape: "hexagon"
+			tasks: [{
+				id: "0AA5D1762F2398B4"
+				type: "checkmark"
+			}]
+			title: "损坏微型宇宙"
+			x: 4.25d
+			y: -8.75d
+		}
+		{
+			dependencies: [
+				"22E50A6923EBF5CB"
+				"01E542E1C9DAF5B4"
+				"07E757AAA1C7435D"
+				"113E9543ADB1666B"
+			]
+			description: [
+				"你需要&6湿件主机&r、&6玛玉灵&r、&6中子素&r、&6聚醚醚酮&r、&6锕&r、&6𫟼钴合金&r和&6铽&r来制造这个组装机。"
+				""
+				"有了这个，你就可以制造&4UHV&6能源仓&r，从而能够制造&6万象矩阵线圈&r，并解锁&6湿件处理器&r的最高效配方。"
+			]
+			id: "6A6983C64374366C"
+			shape: "hexagon"
+			tasks: [{
+				id: "7E48E7DFBAF31126"
+				item: "gtceu:uhv_assembler"
+				type: "item"
+			}]
+			title: "UHV组装机"
+			x: 4.75d
+			y: -7.0d
+		}
+		{
+			dependencies: ["07057CDE4E021BA7"]
+			description: [
+				"最后的组装机。你需要使用&6光学主机&r、&6幽匿生物合金&r、&6寂灭陨铁&r、&6超退化𫟼钴合金&r、&6无尽&r和&6虚无&r来制作它。"
+				""
+				"有了这个，你就可以制造&aUEV&6能源仓&r，解锁&3维度超级装配机&r、&3跨维度能量奇点&r，以及&6光学电路&r的最有效配方。"
+			]
+			id: "4C0BCA64D5B409F2"
+			shape: "hexagon"
+			tasks: [{
+				id: "32261AA8FFE38E43"
+				item: "gtceu:uev_assembler"
+				type: "item"
+			}]
+			title: "UEV组装机"
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["79EFCD8E01384C0C"]
+			description: ["这种材料超越了普通材料的概念，由意识的不同方面构成。它主要用于加工&6棱彩核心&r以及制造&aUEV&6发射器&r和&6传感器&r。"]
+			id: "36DF9A3674E1212C"
+			shape: "hexagon"
+			tasks: [{
+				id: "515007354513DD68"
+				item: "monilabs:transcendental_matrix_ingot"
+				type: "item"
+			}]
+			title: "超越矩阵"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5A31EEF439212D6E"]
+			description: [
+				"这种塑料也被称为PEEK，将用于涂覆&4UHV&r+电压的电缆，并作为速度极快的物品管道。"
+				""
+				"&6活化氟甲苯混合物电池&r是通过将&6氟甲苯混合物电池&r用带有&6黑色透镜&r的&3激光蚀刻机&r蚀刻获得的。使用&3装罐机&r给电池填充液体。"
+			]
+			icon: "gtceu:polyether_ether_ketone_bucket"
+			id: "0E9B96B17D140B99"
+			shape: "hexagon"
+			subtitle: "塑料的巅峰。"
+			tasks: [
+				{
+					id: "6B5B6CBB315FBB39"
+					item: "gtceu:polyether_ether_ketone_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "256B03204F1D295D"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "聚醚醚酮"
+			x: -0.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4E4F03C44623A85D"]
+			description: ["&6超退化𫟼钴合金&r是唯一一种&aUEV&r超导体。它是由在&6𫟼钴合金&r导线、细线或箔片上涂覆&6超退化物质&r制成的。"]
+			icon: "gtceu:hyperdegenerate_darconite_foil"
+			id: "7EE334D3AA1E68ED"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "687BD6ED8794E08A"
+					item: "gtceu:fine_hyperdegenerate_darconite_wire"
+					type: "item"
+				}
+				{
+					id: "57C52E26FC97B98A"
+					item: "gtceu:hyperdegenerate_darconite_foil"
+					type: "item"
+				}
+			]
+			title: "超退化𫟼钴合金"
+			x: -0.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3E45F67F09B6156B"]
+			description: [
+				"纯辐射抑制光谱介质玻璃（Pure Radiation Inhibiting Spectral Medium Glass），也称为&6P.R.I.S.M玻璃&r，是玻璃系列的最高级别产品。它能捕捉穿过的高能辐射并将其减缓至可见光，呈现出彩色条纹。它将被用于少数多方块机器和各种&aUEV&r单方块机器中。"
+				""
+				"这将是你在使用&3棱彩熔炉&r时面临的第一个自动化挑战。虽然你可以通过使用一个熔炉和无数个&6色相稳定器&r来制造所有的P.R.I.S.M，但可以考虑探索其他更便宜的序列，比如不按顺序处理玻璃中间产品，或者同时使用多个熔炉。"
+				""
+				"另外，彩色粒子拖尾也非常漂亮。不妨用这种方块搭一个立方体来欣赏一下！"
+			]
+			id: "415F2703877FBE21"
+			shape: "hexagon"
+			subtitle: "耀眼夺目！"
+			tasks: [{
+				id: "2DCCBC8B49276284"
+				item: "monilabs:prism_glass"
+				type: "item"
+			}]
+			title: "P.R.I.S.M玻璃"
+			x: 0.75d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"060A5766B021FC77"
+				"1C861E0C62D5B97D"
+			]
+			description: ["想象一下，如果我们能将所有最坚固的采掘机护甲板与一些&6首一&r和&6艾尔茨&r夹在一起，创造出真正不可思议且令人惊叹的东西。 \n\n&9要是我们拥有组装出这样的东西的知识就好了……&r"]
+			id: "59219D37B5CE80E6"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "329393605CBE5160"
+				item: "kubejs:causality_exempt_monic_heavy_plating"
+				type: "item"
+			}]
+			title: "因果豁免首一重型护甲板"
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"060A5766B021FC77"
+				"5601A05D8361551D"
+				"19084E91F357C8C2"
+			]
+			description: [
+				"使用&6首一&r和&6超维度主机&r，你可以制造&cMAX&r&6能源仓&r。如果你负担得起，一个16A&cMAX&r能源仓提供的能量是&aUEV&r能源仓的256倍。"
+				""
+				"这个能源仓，以及&3跨维度能量奇点&r和&6MAX并行仓&r，将助您将基础设施扩展到通关整合包所需的疯狂水平。\n&2创造量子箱&2需要超过&l两百个&r&6超维度处理器主机&2和&l五千个&r&6首一锭&2。你&l将&r&2需要使用&6MAX能源仓&2。&r"
+			]
+			id: "4F08AF2C1E6B1736"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2C8C638FEC727E22"
+				item: "gtceu:max_energy_input_hatch"
+				type: "item"
+			}]
+			title: "MAX能源仓"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"415F2703877FBE21"
+				"36DF9A3674E1212C"
+			]
+			description: [
+				"有了&3棱彩熔炉&r，你现在能够处理&6棱彩核心&r了。从初始的惰性状态开始，让核心依次通过每种连续的主色/次色，以使核心升级。一旦达到“洋红色”，核心将变为活化状态，并可用于制作&6无尽&r。"
+				""
+				"小心对待你的核心！将任何核心放入错误颜色的熔炉中都会猛烈地摧毁核心，只留下空无的液体化身，即&6虚无&r。"
+				"{@pagebreak}"
+				"为了节省您在浏览&bEMI&r中众多熔炉配方时的时间，我们制作了以下图表。"
+				""
+				"[\"\",{\"text\":\"所有这些图片的高分辨率版本均可在 \"},{\"underlined\":true,\"text\":\"Monifactory 的 Discord 服务器中查看。\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"70026930847E8EC0\"}}]"
+				""
+				"&l12种棱彩核心配方 - 普通模式&r（色相超脱）"
+				"{image:monifactory:textures/quests/prismac_priscore.png width:200 height:200 align:center}"
+				""
+				"请注意，洋红色的棱彩核心指的是活化棱彩核心，而白色则指的是超临界状态的。"
+				"{@pagebreak}"
+				"&l色相稳定器和容器&r（色相超脱)"
+				"{image:monifactory:textures/quests/prismac_stabs_caps.png width:200 height:200 align:center}"
+				"{@pagebreak}"
+				"&l12种棱彩核心配方 - 困难/专家模式&r（色相超脱）"
+				"{image:monifactory:textures/quests/prismac_priscore_hm.png width:200 height:200 align:center}"
+				""
+				"注意，从同一点出发的两个箭头表示有随机概率朝任一方向前进。祝你好运！"
+			]
+			id: "45752C40878A1689"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5738F40FF8F8294C"
+					item: "kubejs:inert_prismatic_core"
+					type: "item"
+				}
+				{
+					id: "560526630BD9E108"
+					item: "kubejs:active_prismatic_core"
+					type: "item"
+				}
+			]
+			title: "棱彩核心"
+			x: -3.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["415F2703877FBE21"]
+			description: [
+				"&6光子 SoC（PSoC）&r是制造&6光学处理器&r所必需的。"
+				""
+				"用文字解释&6光子SoC（PSoC）&r的工作原理，比用视觉方式更容易理解。\n\n想象一下，每个PSoC都有三个开关杆，分别对应红色、绿色和蓝色。"
+				""
+				"{image:monifactory:textures/quests/psoc_switches.png width:200 height:21 align:center}"
+				""
+				"将PSoC放入熔炉后，与熔炉颜色对应的拉杆会被翻转。 二次色会翻转其对应的主色的两个拉杆。此后，熔炉会变为PSoC原本的颜色。"
+				"{@pagebreak}"
+				"例如，将一个红色PSoC放入绿色熔炉会输出一个黄色PSoC，因为绿色会将绿色“拉杆”翻转至开启状态。"
+				"{image:monifactory:textures/quests/psoc_ex1.png width:110 height:70 align:center}"
+				""
+				"将一个洋红色PSoC放入青色熔炉会输出一个黄色PSoC，因为青色会将蓝色拉杆翻转至关闭状态，绿色拉杆翻转至开启状态。"
+				"{image:monifactory:textures/quests/psoc_ex2.png width:110 height:70 align:center}"
+				""
+				"两种情况下，坩埚都会变为PSoC&3在配方开始时&r的颜色，或者在PSoC为惰性的情况下变为顺时针的下一个主色。"
+			]
+			id: "3E1A349F989835F7"
+			shape: "hexagon"
+			subtitle: "世界上有10种人。"
+			tasks: [
+				{
+					id: "2D0E3E2345C7AD71"
+					item: "kubejs:photonic_soc_inert"
+					type: "item"
+				}
+				{
+					id: "73E45F07370BE218"
+					item: "kubejs:photonic_soc_active"
+					type: "item"
+				}
+			]
+			title: "光子SoC"
+			x: -4.5d
+			y: -7.0d
+		}
+	]
+	title: "终局（UHV， UEV， MAX）"
+}

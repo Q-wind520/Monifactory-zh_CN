@@ -1,0 +1,1470 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "power_generation"
+	group: "0D5BFFD0A5E49312"
+	icon: "monilabs:creative_energy_multi"
+	id: "0102198269F850CD"
+	images: [
+		{
+			height: 2.0d
+			image: "kubejs:textures/gui/gtv_timeline.png"
+			rotation: 0.0d
+			width: 27.78d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			hover: ["Energy Units are used to power GregTech machines."]
+			image: "kubejs:textures/gui/eu_letters.png"
+			rotation: 0.0d
+			width: 1.95d
+			x: 0.0d
+			y: -5.75d
+		}
+	]
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1B04AA7D9AEB2CFA"
+				"15E34DEC491FAB81"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"虽然它需要&6蓝钢&r来制造并且占用更多的空间，但&6大型蒸汽涡轮&r比它的前身更具可扩展性。"
+				""
+				"每升级&6转子支架&r一次，发电量将提升&e2&r倍。"
+				""
+				"在不久的将来，您还应该研究一下&3大型钛锅炉&r，以生产足够的&9蒸汽&r来供给它。"
+				""
+				"然而，您的管道可能会成为&9蒸汽&r吞吐量的瓶颈，所以一定要升级它们！"
+			]
+			icon: "gtceu:steam_large_turbine"
+			id: "15A5B4C632836306"
+			progression_mode: "flexible"
+			tasks: [
+				{
+					id: "227F0649FD458B2E"
+					item: "gtceu:steam_large_turbine"
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "49363E4CC67FE532"
+					item: "gtceu:steel_turbine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "42BBECB34497F4A4"
+					item: "gtceu:steel_gearbox"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "301CF2A3BA001822"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:rotor_holder"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63F4FAC8E029A009"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "775AD2C090731966"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "004DD7D2B9EC4FC8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1F08B37942BEA3E9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1A30472430354F1E"]
+			description: [
+				"&6蒸汽涡轮机&r是使用&b格雷&r机器开始产生&eEU&r的最简单方法，且无需使用&6转换器&r。"
+				""
+				"&9蒸汽&r可以在除电线周围有红色方块的一侧以外的任何一侧输入，这是为&eEU&r输出保留的。"
+			]
+			id: "34876F54406B6A04"
+			progression_mode: "flexible"
+			tasks: [{
+				id: "1433B9815BA2C6F1"
+				item: "gtceu:lv_steam_turbine"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6974AA409CC355E6"
+				"785C6332FC7A07A5"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"大型内燃机很像&6HV&r内燃机的&5EV&r 升级版，但有一些不同之处。"
+				""
+				"首先，它是一个多方块。这意味着它占用更多空间，需要一个 &6维护仓&r，并且需要大量的钛。"
+				""
+				"其次，除了常规的燃烧燃料外，它还消耗 &9润滑油&r。"
+				""
+				"第三，它可以用 &9液氧&r 进行增压，以从更多的燃料中产生 &e3x&r更多的能量&e2x&r 。"
+				"{@pagebreak}"
+				"[\"\",{\"text\":\"趁此机会，如果你的旧燃料已经不够用了，也应该考虑改用 \"},{\"color\":\"blue\",\"underlined\":\"true\",\"text\":\"高辛烷汽油\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2CC50101A39EA2C0\"}},{\"text\":\"。\"}]"
+				""
+				"除了效率更高之外，这两种燃料在以后的冶炼 &6寒触合金&r 中还有额外的用途。"
+			]
+			icon: "gtceu:large_combustion_engine"
+			id: "677D081CD7612FB0"
+			progression_mode: "flexible"
+			tasks: [
+				{
+					id: "6D31EAA378457E31"
+					item: "gtceu:large_combustion_engine"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "1A63BEB000BBBEC7"
+					item: "gtceu:stable_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "55E057B94D78E0B4"
+					item: "gtceu:engine_intake_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4DD5A8C1BCC9D848"
+					item: "gtceu:titanium_gearbox"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6DCB7529F995D084"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1BB40E614CD157CD"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:muffler_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "0B273647ED198545"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7CC906C9ACF550A0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"677D081CD7612FB0"
+				"605062720747B482"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"极端内燃引擎是大型内燃引擎的直接升级。"
+				""
+				"它像其它发电机升级那样，消耗&e4x&r倍燃料来产生&e4x&r倍能量，但消耗等量的润滑油 &9Lubricant&r。"
+				""
+				"此外，使用&9氧气&r进行助燃效率更高。"
+				"{@pagebreak}"
+				"[\"\",{\"text\":\"至于燃料，你应该看看 \"},{\"color\":\"blue\",\"underlined\":\"true\",\"text\":\"吉恩汽油\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"053DDDCD2505E20B\"}},{\"text\":\"。这是一种充满异国情调和危险成分的强效混合物，但即使在这些发电机中，也能持续燃烧相当长的时间。\"}]"
+			]
+			icon: "gtceu:extreme_combustion_engine"
+			id: "0BFAE16A8B131E84"
+			progression_mode: "flexible"
+			tasks: [
+				{
+					id: "29401A9EB6B55637"
+					item: "gtceu:extreme_combustion_engine"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "50CADE7BF4DB9D98"
+					item: "gtceu:robust_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "34F1CEFB649E5CE3"
+					item: "gtceu:extreme_engine_intake_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "02419C5F82366B67"
+					item: "gtceu:tungstensteel_gearbox"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "68518BE60919B608"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7DAC029E717D9714"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:muffler_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "245ACBD325101089"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "020C7B58AB5D77C5"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7E276DF48E9085A4"
+				"785C6332FC7A07A5"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6大型燃气涡轮&r是对&6进阶燃气轮机II&r的重大升级，提供了&e8x&r的电力，而燃料消耗也是&e8x&r。"
+				""
+				"这可以通过升级 &6转子支架&r 来进一步增加，它每升一级乘 &e2x&r。"
+				""
+				"不过，它需要一个 &6维护仓&r。"
+				""
+				"此时你也能够制作&9凋灵掺杂燃气&r，这是目前可用的最强力燃气轮机燃料。"
+			]
+			icon: "gtceu:gas_large_turbine"
+			id: "7D72B3FF808CE13C"
+			progression_mode: "flexible"
+			tasks: [
+				{
+					id: "5CF9C8B149D39265"
+					item: "gtceu:gas_large_turbine"
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "4967F0BFCEDB782F"
+					item: "gtceu:stainless_steel_turbine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "018B4A4FCCF4C006"
+					item: "gtceu:stainless_steel_gearbox"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4AA4FFC8D6999D40"
+					item: {
+						Count: 1
+						id: "itemfilters:and"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "moni:rotor_holder"
+									}
+								}
+								{
+									Count: 1b
+									id: "itemfilters:not"
+									tag: {
+										items: [{
+											Count: 1b
+											id: "gtceu:hv_rotor_holder"
+										}]
+									}
+								}
+							]
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "254E48F08E28E45B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2664982E2F0E4FE1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:muffler_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4B102A02B05A2310"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4B92FCE6B3CBCAE7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5E3CBC929557418F"]
+			description: [
+				"在蒸汽时代，&9蒸汽&r 用于提供能源，而不是 &eEU&r。"
+				""
+				"只要你有相应的锅炉，你就可以通过燃烧固体燃料、燃烧液体燃料或利用太阳能来产生它。"
+				""
+				"在获得 &6钢&r 后，所有三个锅炉都可以升级为高压锅炉，这将使它们的 &9蒸汽&r 产量增加一倍多。"
+			]
+			hide_until_deps_visible: true
+			id: "68E87B959F6E9216"
+			optional: true
+			tasks: [
+				{
+					id: "605439A2CADCAF97"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lp_steam_solid_boiler"
+								}
+								{
+									Count: 1b
+									id: "gtceu:hp_steam_solid_boiler"
+								}
+							]
+						}
+					}
+					title: "任意固体燃料蒸汽锅炉"
+					type: "item"
+				}
+				{
+					id: "3841F8562D4A3EC1"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lp_steam_liquid_boiler"
+								}
+								{
+									Count: 1b
+									id: "gtceu:hp_steam_liquid_boiler"
+								}
+							]
+						}
+					}
+					title: "任何液体燃料蒸汽锅炉"
+					type: "item"
+				}
+				{
+					id: "5439FB3F1821906B"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lp_steam_solar_boiler"
+								}
+								{
+									Count: 1b
+									id: "gtceu:hp_steam_solar_boiler"
+								}
+							]
+						}
+					}
+					title: "任意太阳能蒸汽锅炉"
+					type: "item"
+				}
+			]
+			title: "蒸汽动力"
+			x: -11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0BFAE16A8B131E84"]
+			id: "4B8A69BC50C60891"
+			optional: true
+			size: 0.2d
+			tasks: [{
+				id: "2026CA71AB1F0711"
+				title: " "
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1405D08C6A87B3BB"]
+			id: "6FBAD17162F9A0DD"
+			optional: true
+			size: 0.2d
+			tasks: [{
+				id: "0CD3D25A52ED3F2F"
+				title: " "
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["15A5B4C632836306"]
+			id: "26D82380B5107E13"
+			optional: true
+			size: 0.2d
+			tasks: [{
+				id: "1852A862553D4C79"
+				title: " "
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7D72B3FF808CE13C"]
+			id: "26B573257E13389B"
+			optional: true
+			size: 0.2d
+			tasks: [{
+				id: "5B2F5A3BD09E835A"
+				title: " "
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2D10F2E538486624"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&3大型等离子涡轮&r是一种高效的后期&aEU&r生产方式，但需要一定的投入。"
+				""
+				"一台大型等离子涡轮&2在使用IV转子支架时，可产生16384 EU/t的基础输出&r。"
+			]
+			icon: "gtceu:plasma_large_turbine"
+			id: "1405D08C6A87B3BB"
+			rewards: [{
+				id: "265F8AF395C89377"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "5CA6A3EE3EF632F5"
+					item: "gtceu:plasma_large_turbine"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "6324614154FC58BF"
+					item: "gtceu:tungstensteel_turbine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3D5916D81DAB1BCC"
+					item: "gtceu:tungstensteel_gearbox"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2DEBD8A6A8BC0170"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:rotor_holder"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "596B8FB04A7A1632"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "000856171A15B268"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "123613F91F5DF726"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B8B86BDA4967B87"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2大型等离子涡轮"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1A30472430354F1E"]
+			description: [
+				"&6燃气轮机发电机&r是起步阶段另一个不错的&eEU&r发电选择，而且与&9蒸汽&r发电相比，更适合在中后期进行扩展。"
+				""
+				"如果您希望在&7LV&r之前就使用&6燃气涡轮发电机&r进行发电，您最好的燃料选择是从生物物质中离心出的&9甲烷气&r。"
+			]
+			id: "34F0E33D33EB82E2"
+			tasks: [{
+				id: "18C84802C176E92E"
+				item: "gtceu:lv_gas_turbine"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1A30472430354F1E"]
+			description: [
+				"使用 &7LV&r 中的燃烧产生能量有点困难，但如果您可以轻松采集附近的 &9石油&r 泉，这可能对您有益;&6燃烧发电机可以使用&9原油&r和&9轻油&r作为动力。"
+				""
+				"然而，燃烧 &9石油&r 发电并不是很有效。如果你想更好地利用这些东西，你会想要蒸馏 &9石油&r。"
+			]
+			id: "685330660E88E827"
+			tasks: [{
+				id: "57620380ADE48C1B"
+				item: "gtceu:lv_combustion"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"685330660E88E827"
+				"5C4E189A3E401566"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"每一新等级的发电机消耗的燃料是上一等级的 4 倍，产生的 &eEU&r 也是 4 倍，所以你应该考虑使用更好的燃料了。"
+				"[\"\",{\"text\":\"尤其是如果你还没在用 \"},{\"color\":\"blue\",\"underlined\":\"true\",\"text\":\"柴油\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"74EDAE84246C7228\"}},{\"text\":\"，现在就应该开始生产它了。\"}]"
+			]
+			id: "63B27CA5BB60B740"
+			tasks: [{
+				id: "3F91A33584716219"
+				item: "gtceu:mv_combustion"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"63B27CA5BB60B740"
+				"15E34DEC491FAB81"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"[\"\",{\"text\":\"到了这个阶段，\"},{\"underlined\":\"true\",\"text\":\"蒸馏塔\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7641AE777370BE1A\"}},{\"text\":\"应该已经触手可及了。\"}]"
+				""
+				"这使您能够从 &9石油&r 生产所有副产品，而不仅仅是一种。"
+				""
+				"[\"\",{\"text\":\"到了这个阶段，如果你发现发电机消耗当前燃料太快，就应该考虑生产 \"},{\"color\":\"blue\",\"underlined\":\"true\",\"text\":\"汽油\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4C76017864258EA9\"}},{\"text\":\" 或 \"},{\"color\":\"blue\",\"underlined\":\"true\",\"text\":\"十六烷值强化柴油\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0D0A0C18ED958511\"}},{\"text\":\"——它们比那些不够精炼的燃料更持久。\"}]"
+			]
+			id: "6974AA409CC355E6"
+			tasks: [{
+				id: "3C450EE0A20FD1D5"
+				item: "gtceu:hv_combustion"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7976402E2E5FD625"
+				"15E34DEC491FAB81"
+			]
+			dependency_requirement: "one_completed"
+			description: ["如预期的那样，&6高级蒸汽涡轮发电机 II&r 的能耗更高，需要更多的&9蒸汽&r来产生更多的电力。\n此时，蒸汽的需求可能会稍微失控，因此您可能会开始考虑&3大型钢锅炉&3。"]
+			id: "1B04AA7D9AEB2CFA"
+			tasks: [{
+				id: "149469B15ABAD598"
+				item: "gtceu:hv_steam_turbine"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"34876F54406B6A04"
+				"5C4E189A3E401566"
+			]
+			dependency_requirement: "one_completed"
+			description: ["要升级&b格雷科技&r的电力生产，您可以制造更好的发电机，也可以制造更多的发电机。&6进阶蒸汽轮机&r消耗的&9蒸汽&r是原来的4倍，但作为交换，它产生的&eEU&r是原先的4倍。"]
+			id: "7976402E2E5FD625"
+			tasks: [{
+				id: "04357A2098C6F6CC"
+				item: "gtceu:mv_steam_turbine"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"34F0E33D33EB82E2"
+				"5C4E189A3E401566"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"在&bMV&r，你可以解锁生产成本更低或在发电机中使用时间更长的新气体，其中&9苯&r和&9液化石油气&r是很好的选择。你可能会需要其中一个，因为先进的燃气涡轮发电机消耗4倍的燃料来产生4倍的&eEU&r。"
+				"你很可能需要其中一种，因为&6高级燃气轮机发电机&r会消耗 4 倍燃料来产生 4 倍 &eEU&r。"
+			]
+			id: "2BCE3E3E0B8180F7"
+			tasks: [{
+				id: "2D43432E922A6B74"
+				item: "gtceu:mv_gas_turbine"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2BCE3E3E0B8180F7"
+				"15E34DEC491FAB81"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"就像上次一样，&6进阶燃气轮机II&r相当于4台上一级别的轮机。"
+				""
+				"如果你当时没有选择更好的燃料，现在你肯定需要一种。&9硝基苯&r是远胜其他的选择，因为它是目前为&3燃气轮机&r提供的最有效率的燃料。"
+			]
+			id: "7E276DF48E9085A4"
+			tasks: [{
+				id: "23848009B2E2FE45"
+				item: "gtceu:hv_gas_turbine"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["21E10888F52A3C73"]
+			id: "3DD98BBF240F54D0"
+			optional: true
+			size: 0.2d
+			tasks: [{
+				id: "5C7471C734001626"
+				title: " "
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["61301FBD825F8280"]
+			description: [
+				"&3硅岩反应堆&r是一种结构，用于从衰变的&6硅岩燃料棒&r中产生大量EU电力。你需要一些&6万象&r来制作。"
+				""
+				"反应堆有两种配方，每种配方在功率输出和燃料效率之间都有不同的平衡。"
+			]
+			icon: "gtceu:naquadah_reactor"
+			id: "425D1C34A82B054D"
+			rewards: [{
+				id: "01C277FEA61EBA19"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7890B705137B8EA5"
+					item: "gtceu:naquadah_reactor"
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "2D40468415EA637F"
+					item: "gtceu:reaction_safe_mixing_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2FF2B4C219053E6A"
+					item: "ae2:spatial_pylon"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "27B323E3ADED4829"
+					item: "gtceu:fusion_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4F11D4069AEF06CA"
+					item: "gtceu:trinium_coil_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4FE47BEFAE4E9E6C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "721FF89E84E9906E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "445CE7EB4B5AE481"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9 硅岩反应堆"
+			x: 2.75d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"786AECA42F53B45A"
+				"040B3FCD82533BD9"
+			]
+			description: [
+				"提供燃料后，&3跨维度能量奇点&r能为所有使用EU能量的机器和能源仓提供无限能量，使它们无需再发电或用电。"
+				"这同样适用于&6激光仓和动力仓&r，让你能够保持 AE2 网络和&3维度超级组装机&r持续运行。"
+				""
+				"（此独特的多机制代码由Cosmic Frontiers团队提供，并经Caitlynn慷慨授权。）"
+				""
+				"（独有的多方块机制代码，经 Ghosti 慷慨许可取自 Cosmic Frontiers 团队。）"
+			]
+			icon: "monilabs:creative_energy_multi"
+			id: "19084E91F357C8C2"
+			size: 1.0d
+			subtitle: "为你的工厂注入无限电力！"
+			tasks: [{
+				id: "0312D4E6C4C1C552"
+				item: "monilabs:creative_energy_multi"
+				type: "item"
+			}]
+			title: "&9创造能源"
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"15607184B546F5EE"
+				"22E50A6923EBF5CB"
+				"4E9530E62A4B673B"
+				"425D1C34A82B054D"
+			]
+			description: [
+				"&3大型硅岩反应堆&r 是一种升级的反应堆，可以通过燃烧液体硅岩燃料产生大量的EU能量。燃料比燃料棒更复杂，但会产生大量的电力作为回报。"
+				""
+				"你需要相当强大的聚变基础设施来制造线圈所需的所有&6三钛&r。"
+			]
+			icon: "gtceu:large_naquadah_reactor"
+			id: "21E10888F52A3C73"
+			rewards: [{
+				id: "50D8FC0D09DC8FDC"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "51C99B20F637AA2C"
+					item: "gtceu:large_naquadah_reactor"
+					type: "item"
+				}
+				{
+					count: 170L
+					id: "735C1733E96029C6"
+					item: "gtceu:atomic_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 96L
+					id: "264506E3BF561E65"
+					item: "gtceu:fusion_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 72L
+					id: "0CDC3230F8226D66"
+					item: "gtceu:tritanium_coil_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "1454471FB0635EF4"
+					item: "gtceu:high_temperature_smelting_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "531672A1EA9FE108"
+					item: "ae2:spatial_pylon"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "4997B8A1A60256C5"
+					item: "gtceu:heat_vent"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "552162424282713A"
+					item: "gtceu:fusion_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "5E6F1984D122A181"
+					item: "gtceu:naquadah_alloy_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7043FBE6B2CDA7FD"
+					item: "gtceu:tungsten_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "18055674BE83C339"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "78CF01BB53CA4768"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9大型硅岩反应堆"
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"062B4DDD703338D1"
+				"113E9543ADB1666B"
+			]
+			description: [
+				"&3反物质对撞机&r是一个大型多方块机器，其产生的能量将超过你能传输的量。"
+				""
+				"它通过湮灭&6反物质燃料&r以及两种对撞物中的一种（&6中子素&r或&6无尽&r）来收集能量。"
+				""
+				"在建造对撞机时，请注意，每个&6下界合金机械方块&r环都必须有自己的流体输入仓，并且只接受单个流体输入仓。"
+				"{@pagebreak}"
+				"&c一旦对撞机启动，两个仓中的所有流体都将持续被消耗。&r物质和反物质的能量产生量相等，且对撞剂批量越大，能量产生量加成越高。"
+				""
+				"&e多余的流体将被销毁&r。动力仓/激光源仓无法利用的能量&e将损失&r。"
+			]
+			icon: "gtceu:antimatter_collider"
+			id: "5EE2338113F22952"
+			optional: true
+			tasks: [
+				{
+					id: "0AFCD5A8CB53424F"
+					item: "gtceu:antimatter_collider"
+					type: "item"
+				}
+				{
+					count: 202L
+					id: "4E7968B0C145FFD2"
+					item: "gtceu:atomic_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 163L
+					id: "5D19F043CA2830BB"
+					item: "monilabs:dimensional_stabilization_netherite_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 55L
+					id: "1CDD1BC04403A6A6"
+					item: "gtceu:superconducting_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "649E69133E0FB4A6"
+					item: "gtceu:fusion_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 136L
+					id: "72B341D3FFB75DFD"
+					item: "gtceu:hsse_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "403A7248D61807FB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "2376BF2FB1E854F0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "69008CFFD19026C7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9反物质对撞机"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5EE2338113F22952"]
+			id: "4834AF5189F0AB37"
+			optional: true
+			size: 0.2d
+			tasks: [{
+				id: "34DF3E0D12FE0A8D"
+				type: "checkmark"
+			}]
+			title: " "
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5C4E189A3E401566"]
+			description: [
+				"如果你想告别&9蒸汽&r，但又不太喜欢&3内燃发电机&r和&3燃气轮机&r，Monifactory 还提供了第三种选择：&3拉普托龙发电机&r。"
+				""
+				"有了它，你可以&e用宝石发电&r。目前你可以使用&6黄玉&r、&6钻石&r和&6绿宝石&r，但之后还能解锁更好的燃料。"
+			]
+			id: "3467DBD5B3D84F51"
+			tasks: [{
+				id: "0A6DF2A9B9BC5EC6"
+				item: "monilabs:mv_lapotronic"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"3467DBD5B3D84F51"
+				"15E34DEC491FAB81"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6高级拉普托龙发电机 II&r燃烧宝石的速度&e快 4 倍&r，作为交换输出的 EU/t 也&e提高 4 倍&r。因此每颗宝石的总 EU 产量不变。"
+				""
+				"在&6HV&r阶段获得&6微型采矿机&r后，你就能自动生产各种宝石。尤其是&6Energium&r和&6Lapotron&r宝石，它们比普通宝石经过了更多加工。"
+			]
+			id: "2FA11287735CE67F"
+			tasks: [{
+				id: "5A04194846F29AED"
+				item: "monilabs:hv_lapotronic"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2FA11287735CE67F"
+				"785C6332FC7A07A5"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"大型拉普托龙发电机堪称 &5EV&r 版的 &6HV&r 拉普托龙发电机，但有几处不同。"
+				""
+				"首先，它是一个多方块结构。这意味着它占用更多空间，需要&6维护仓&r，并且耗费大量钛。"
+				""
+				"其次，除了常规的拉普托龙燃料外，它还会消耗少量&9液态红石&r。"
+				""
+				"第三，它可以用极少量&9原始魔力&r进行超充，以 &e2A&r 的燃料产生 &5EV&r 的 &e3A&r 电力。"
+			]
+			icon: "monilabs:large_lapotronic_generator"
+			id: "7EC8FB68BD2AB417"
+			tasks: [
+				{
+					id: "30F87C1F36EF0136"
+					item: "monilabs:large_lapotronic_generator"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "5C10B8D78F60E258"
+					item: { Count: 6, id: "gtceu:stable_machine_casing" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "322EA160CAD9AC64"
+					item: { Count: 2, id: "gtceu:titanium_gearbox" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "7454C711D2F19706"
+					item: { Count: 20, id: "monilabs:energetic_titanium_casing" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4A795B80331A8962"
+					item: { Count: 4, id: "gtceu:titanium_frame" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1557ED0AD97AD3E2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "64C1BCDCA013452D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "315F0560311C1BE7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"7EC8FB68BD2AB417"
+				"605062720747B482"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"终极拉普托龙发电机是大型拉普托龙发电机的直接升级版。"
+				""
+				"与其他发电机升级一样，它以 &e4 倍&r 的燃料产生 &e4 倍&r 的电力，但消耗的&9液态红石&r量相同。"
+				""
+				"此外，用&9原始魔力&r超充的效率更高，能以 &e2A&r 的燃料产生 &9IV&r 的 &e4A&r 电力。"
+			]
+			icon: "monilabs:extreme_lapotronic_generator"
+			id: "11CF72393601F450"
+			tasks: [
+				{
+					id: "653ECF6D0B4EC32F"
+					item: "monilabs:extreme_lapotronic_generator"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "459928CD1EF289CD"
+					item: { Count: 6, id: "gtceu:robust_machine_casing" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0174D69C294267A3"
+					item: { Count: 2, id: "gtceu:tungstensteel_gearbox" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "463A26F2B638923D"
+					item: { Count: 20, id: "monilabs:lapotronic_tungstensteel_casing" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5183C056B8D157BD"
+					item: { Count: 4, id: "gtceu:tungsten_steel_frame" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2F69DD8612BD4338"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1F7BDDB4E6F31918"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "36F7F8F62814B2D1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["11CF72393601F450"]
+			id: "3E9842ABB6C5B16A"
+			optional: true
+			size: 0.2d
+			tasks: [{
+				id: "661057768850D9B1"
+				type: "checkmark"
+			}]
+			title: " "
+			x: 2.5d
+			y: -4.0d
+		}
+	]
+	title: "电力来源"
+}

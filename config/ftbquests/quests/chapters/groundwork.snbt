@@ -1,0 +1,2477 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "groundwork"
+	group: "18F0ED1F9A002C08"
+	icon: "gtceu:advanced_integrated_circuit"
+	id: "0E9D23BEF4A86E57"
+	order_index: 2
+	quest_links: [
+		{
+			id: "20D596271688188F"
+			linked_quest: "0D6C8FFD01BE5C21"
+			shape: "hexagon"
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			id: "25268A98C673BBDE"
+			linked_quest: "6F32A8739D8E792A"
+			shape: "hexagon"
+			size: 2.0d
+			x: -3.25d
+			y: 4.5d
+		}
+		{
+			id: "4A06A6BAEA6B6E24"
+			linked_quest: "73C1AB31431B5C11"
+			shape: "hexagon"
+			x: 6.5d
+			y: 11.0d
+		}
+		{
+			id: "6DB017E9911300A9"
+			linked_quest: "2F04FA8D3E15E375"
+			shape: "hexagon"
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			id: "4065DEBE89F8D723"
+			linked_quest: "3650EF39B5AB4A7D"
+			shape: "hexagon"
+			x: 6.0d
+			y: -4.25d
+		}
+		{
+			id: "3127A65D63213C8E"
+			linked_quest: "3B639F4061B00F1A"
+			shape: "gear"
+			size: 1.5d
+			x: 4.25d
+			y: -6.0d
+		}
+		{
+			id: "54DA67D96DDF6F24"
+			linked_quest: "73F8EA8E7DCC94E9"
+			shape: "hexagon"
+			size: 2.0d
+			x: 4.25d
+			y: -3.0d
+		}
+		{
+			id: "5E540F00EDE093D8"
+			linked_quest: "27FAD6A8FCFAB543"
+			shape: "hexagon"
+			x: -3.25d
+			y: -3.0d
+		}
+		{
+			id: "033ECFDA3CD105A5"
+			linked_quest: "2AC61192BCD459F2"
+			shape: "hexagon"
+			x: -3.25d
+			y: -0.5d
+		}
+		{
+			id: "72565F33DD274CB5"
+			linked_quest: "6169C04DF463502F"
+			shape: "gear"
+			size: 2.0d
+			x: -3.25d
+			y: 2.0d
+		}
+		{
+			id: "1D8205BE97493DA8"
+			linked_quest: "1F101D4F758ACECB"
+			shape: "hexagon"
+			size: 2.0d
+			x: -7.25d
+			y: 8.5d
+		}
+		{
+			id: "095B07996EF4FCCF"
+			linked_quest: "7D3FAEA5E0071BDC"
+			shape: "hexagon"
+			x: -4.25d
+			y: 8.5d
+		}
+		{
+			id: "78B3988C652487F4"
+			linked_quest: "2FD1AE24CD8BEBEB"
+			shape: "hexagon"
+			x: -7.25d
+			y: 11.0d
+		}
+		{
+			id: "5C0A6679A759B924"
+			linked_quest: "7308924C9A481443"
+			shape: "hexagon"
+			size: 1.5d
+			x: -4.25d
+			y: 11.0d
+		}
+		{
+			id: "4E53C85BF1D03BB8"
+			linked_quest: "5759E8587624BEF1"
+			shape: "hexagon"
+			x: -2.25d
+			y: 11.0d
+		}
+		{
+			id: "6844D95401E27B3A"
+			linked_quest: "244F2CC5484A7B21"
+			shape: "hexagon"
+			size: 2.0d
+			x: 0.75d
+			y: 8.5d
+		}
+		{
+			id: "2AC2C9110FDD0D04"
+			linked_quest: "7E09D4E00BFA4970"
+			shape: "hexagon"
+			size: 2.0d
+			x: 0.75d
+			y: 11.0d
+		}
+		{
+			id: "1CC86021C7B35D80"
+			linked_quest: "7B1D349ADD9D1140"
+			x: 8.75d
+			y: 8.5d
+		}
+		{
+			id: "7E3F8641F38F97A4"
+			linked_quest: "15A43AB700CADF2D"
+			x: 8.75d
+			y: 10.0d
+		}
+		{
+			id: "7FC84014DAAD0025"
+			linked_quest: "6D434F3B0E720A5A"
+			shape: "hexagon"
+			size: 1.25d
+			x: 1.5d
+			y: 4.25d
+		}
+		{
+			id: "316BD105F19E454C"
+			linked_quest: "648B1E09AA648798"
+			x: 3.75d
+			y: 4.25d
+		}
+		{
+			id: "6E2A278B1FB94559"
+			linked_quest: "6197C51E04761371"
+			shape: "hexagon"
+			size: 2.0d
+			x: 4.25d
+			y: -11.0d
+		}
+		{
+			id: "75CC820F97210BF1"
+			linked_quest: "3000798ACA51BFDC"
+			shape: "hexagon"
+			x: 0.75d
+			y: 12.5d
+		}
+		{
+			id: "4CA98E8FC9082FA2"
+			linked_quest: "5F9C7FB40AD2640B"
+			x: 2.75d
+			y: -1.0d
+		}
+		{
+			id: "481713554AE262D9"
+			linked_quest: "31EE6E41F509A8CF"
+			shape: "hexagon"
+			x: -6.25d
+			y: -5.0d
+		}
+		{
+			id: "46C91BC7D1FBA463"
+			linked_quest: "3115EAF1F70A613E"
+			shape: "hexagon"
+			x: -5.5d
+			y: -4.25d
+		}
+		{
+			id: "6D8DCF46A3036C88"
+			linked_quest: "5C78349343BA40D7"
+			shape: "hexagon"
+			x: -8.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["74935A3553451178"]
+			dependency_requirement: "one_completed"
+			description: ["&aMV电池&r的功能与&aLV电池&r基本相同，只是更强大。它们也需要放入&3&aMV机器&f，&a中压电池箱&r或&3MV闪聚充电箱&r。"]
+			icon: {
+				Count: 1
+				id: "gtceu:mv_lithium_battery"
+				tag: {
+					Charge: 420000L
+				}
+			}
+			id: "5543D84CB5E37E01"
+			rewards: [{
+				id: "6F3179DB5E612A15"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0AF65DBF4EA32996"
+				item: "gtceu:mv_battery_hull"
+				type: "item"
+			}]
+			title: "MV 能量存储"
+			x: -5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["61CC4AD6FAE15248"]
+			description: [
+				"&3离心机&r在处理矿石粉末时有几率产生额外的材料。有时和主要材料相同，但通常是普通方式无法获得的其他有用的材料。"
+				""
+				"与其在炼药锅中清洗&e含杂粉末&r(通过粉碎或锻造矿石获得)，你可以通过离心获得更多的材料。当你最终制作&3洗矿机&r或&3&a化学浸洗器&f&r时也可以获得。但请注意，洁净粉末和含杂粉末通常会产生不同的副产品(请勤看&bEMI&r里的配方)。"
+				""
+				"离心机还有其他用途，如分离复合粉末和流体，比如&e&a橡胶浆&f&r，它可以与&e硫&r产生化学反应，高效制造&9液态橡胶&r。"
+			]
+			icon: "gtceu:lv_centrifuge"
+			id: "5F109188BE4D9767"
+			rewards: [{
+				id: "42D617F339691CDD"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "79E44B9FE48FA14C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_centrifuge"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_centrifuge"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_centrifuge"
+							}
+						]
+					}
+				}
+				title: "LV、MV或HV离心机"
+				type: "item"
+			}]
+			title: "离心机"
+			x: -5.5d
+			y: -10.75d
+		}
+		{
+			dependencies: ["5F109188BE4D9767"]
+			description: [
+				"&aLV电池&r制作非常简单，但更有效的能量存储形式将更复杂，因此我们现在需要打下基础。"
+				""
+				"让你的&3离心机&r开始加工，获取所需的&e锑&r，它来自&e&a辉锑矿&r以及处理&e黝铜矿&r和&e雄黄矿&r。"
+			]
+			icon: "gtceu:lv_canner"
+			id: "74935A3553451178"
+			rewards: [{
+				id: "1BE0BCDCAD59B0D7"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "738E125A32EE6F95"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lv_canner"
+								}
+								{
+									Count: 1b
+									id: "gtceu:mv_canner"
+								}
+								{
+									Count: 1b
+									id: "gtceu:hv_canner"
+								}
+							]
+						}
+					}
+					title: "低压、中压或高压装罐机"
+					type: "item"
+				}
+				{
+					id: "4D63025FF7ECE794"
+					item: "gtceu:antimony_dust"
+					type: "item"
+				}
+				{
+					id: "508B2CC77AAF69B7"
+					item: "gtceu:battery_alloy_ingot"
+					type: "item"
+				}
+			]
+			title: "装罐机"
+			x: -5.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"5B0200011DF8E1B6"
+				"45FA4FF0B16B3879"
+				"5F109188BE4D9767"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"当你刚开始玩这个整合包时，我们曾对你说矿石处理可以先等等。现在，等待已经结束。你需要开始为副产品进行一些基本的矿石处理。"
+				""
+				"副产品是只能通过在特定机器中处理矿物获得的额外材料。例如，没有\"镓矿石\"或\"砷矿石\"。你可以通过处理其他矿物来获得&e镓&r和&e砷&r作为副产品。\n\n&c你的研磨机必须为HV或更高等级，才能制造副产品。其他矿石处理设备则没有此限制。&r"
+				""
+				"&c你的研磨机必须达到 HV 或更高等级才能产出副产物。其他矿石处理机器没有这一限制。&r"
+				""
+				"你最初进入矿物处理以获得副产品应该使用的是电解机和离心机。"
+				"{@pagebreak}"
+				"&e目前，粗矿应先在研磨机中粉碎，再在洗矿机中清洗，然后用锻造锤敲碎，最后在离心机中分离。&r如有需要，随后可将得到的粉末进行电解。"
+				""
+				"这条矿石处理路线能在副产物方面取得不错的综合收益，同时处理矿石也不会耗费太多时间。"
+			]
+			icon: "gtceu:small_gallium_dust"
+			id: "61AD3760E271B431"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "5E6A27EC5AF00A4B"
+				type: "checkmark"
+			}]
+			title: "&2矿物处理副产物"
+			x: -1.25d
+			y: -10.75d
+		}
+		{
+			dependencies: ["604CCBE824D03A74"]
+			description: [
+				"&2筛选机可以从粉碎的&a纯净宝石&f矿石中获得无瑕和精致的宝石。总体上产量更高。"
+				""
+				"&2你需要少量的无瑕绿宝石用于MV发射器和传感器组件。"
+			]
+			icon: "gtceu:lv_sifter"
+			id: "376EE785F4204FFE"
+			rewards: [{
+				id: "3E228AA9187BBA13"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B2421DDCE5F8C75"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_sifter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_sifter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_sifter"
+							}
+						]
+					}
+				}
+				title: "低压、中压或高压筛选机"
+				type: "item"
+			}]
+			title: "&2筛选机"
+			x: -7.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["61AD3760E271B431"]
+			description: [
+				"&2在GTm中，初始电路组件可能很复杂，因为你需要砷和镓。&r"
+				""
+				"对于&9镓&r，你可以从最差到最好的方法中选择："
+				""
+				"- &3电解&a闪锌矿&r，有较低几率获得少量粉末。注意，直接熔炼会损失锌。"
+				""
+				"（此处原文内容缺失）"
+				""
+				"- 在&a闪锌矿&r的&a矿物处理&f中作为副产品获得，使用&3&a热力离心机&f&r或&3离心机&r。"
+				""
+				"&2对于砷，你必须离心雄黄粉，或者(更复杂地)在电力高炉中熔炼辉钴矿粉，然后电解生成的&a砒霜&f。"
+				""
+				"将两者在搅拌机中混合以制作&a砷化镓&f。"
+			]
+			id: "53347AAAE4495F95"
+			rewards: [{
+				id: "7E9DED83C17EA29F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2125B9BDF4FD7904"
+				item: "gtceu:gallium_arsenide_dust"
+				type: "item"
+			}]
+			title: "&2砷化镓"
+			x: -1.25d
+			y: -9.0d
+		}
+		{
+			dependencies: ["776199B37A19A592"]
+			description: [
+				"&3&a原子重构仪&f&r能够将标准材料重构成特殊变体。\n&2注：像虚空水晶，和类似1.12 AA的原子再构机制作的红宝石水晶等是在这个机器制作的。"
+				""
+				"大多数重要的配方都在 &bMV&r，因此您需要一个该级别或更高的机器。"
+			]
+			icon: "gtceu:mv_atomic_reconstructor"
+			id: "5F688F22A3DB2ADD"
+			rewards: [{
+				id: "77BC7B0E9F4A7CF8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3F39E9B829DAE2F2"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:mv_atomic_reconstructor"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_atomic_reconstructor"
+							}
+						]
+					}
+				}
+				title: "MV或HV原子重构仪"
+				type: "item"
+			}]
+			title: "原子重构仪"
+			x: 2.75d
+			y: -11.0d
+		}
+		{
+			dependencies: ["5F688F22A3DB2ADD"]
+			description: [
+				"原版的附魔机制实在是太繁琐了。你不希望可以直接制作特定的附魔，而不是磨练等级和掷骰子吗？"
+				""
+				"&e哦，等等——你可以！&r"
+				""
+				"&3&a玄钢&f附魔台&r是一种使用&e书与笔&r、经验等级、青金石和特定附魔物品来创建带有你选择的附魔的&e&a附魔书&f&r的设备。然后你可以像往常一样使用铁砧来附魔你的物品。"
+				""
+				"你还可以制作&9经验修补&r附魔，它允许你在物品磨损时使用&9&a液态经验&f&r在&b&d末影接口&f的&a&a流体储罐&f&r或&a&a高压流体储罐&f&r中无限修复物品。请记住，&9经验修补&r对&3格雷科技工具&r无效。"
+			]
+			id: "4D6AC14CAEEFC793"
+			rewards: [{
+				id: "137208D6F57D3451"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "14460F34821482E6"
+				item: "enderio:enchanter"
+				type: "item"
+			}]
+			x: 0.75d
+			y: -11.0d
+		}
+		{
+			dependencies: ["53347AAAE4495F95"]
+			description: [
+				"在&3电力高炉&r中，把大量&e&a硅粉&f&r和少量&2&a砷化镓&f&r熔炼后将获得&e&a单晶硅&f&r，这是&e电路晶圆&r的起点。"
+				""
+				"确保你的电力系统能够完成任务。每次处理需要&27.5分钟和1,080,000 EU&r。"
+			]
+			id: "5567F5E5926664F4"
+			rewards: [{
+				id: "42595C5F9C24A629"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7FB518F0E0CE601E"
+				item: "gtceu:silicon_boule"
+				type: "item"
+			}]
+			title: "&2单晶硅"
+			x: -3.25d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"5567F5E5926664F4"
+				"1F7FD354C79771A1"
+			]
+			description: [
+				"&e晶圆&r是从&e&a单晶硅&f&r中切割出的薄硅片。"
+				"它们的主要用途是雕刻&e电路晶圆&r。"
+				""
+				"你将需要大量的这些晶圆来制作电路。&a单晶硅&f目前制作时间非常长，所以考虑在多个&3电力高炉&r中并行制作，并存储一些。"
+			]
+			id: "5BC89A6032EC5EF5"
+			rewards: [{
+				id: "6CA38D63EE235DBE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "45C8C466D93D048F"
+				item: "gtceu:silicon_wafer"
+				type: "item"
+			}]
+			title: "硅晶圆"
+			x: -3.25d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2977E1AF13E42DCB"]
+			description: [
+				"切割物品。"
+				""
+				"&3&a切割机&f&r能够为你切割晶圆、杆、木头和各种其他物品，它是一个多功能的制作工具。将方块切割成9个板可能比使用&2卷板机&r一次制作一个更快。"
+				""
+				"&bMV&r版本的切割机需要用于切割&e单晶硅&r，以便在你获得&9聚乙烯(PE)&r后更容易制作&e二极管&r，以及将&e晶圆&r切割成可用的组件。 "
+				""
+				"刀片需要使用&2钒钢&r制作。"
+				""
+				"&a切割机&f可以使用普通的&9水&r进行所有配方。你也可以使用&9&a蒸馏水&f&r，这会稍微加快处理速度，或者使用&9润滑油&r，这会大大加快处理速度(并且每次使用的&a数量&f非常少)。这些现在可能有点难以制作，但在未来是非常值得的升级。"
+				"&2手工合成一桶润滑油或许很值得，能节省大量处理时间。之后，你就可以完全自动化润滑油的生产与供应。&r"
+			]
+			id: "1F7FD354C79771A1"
+			rewards: [{
+				id: "452FCD9D15402A48"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7263ADE06351D41D"
+				item: "gtceu:mv_cutter"
+				type: "item"
+			}]
+			title: "&2MV切割机"
+			x: -1.25d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"5BC89A6032EC5EF5"
+				"21B917932F5B25BA"
+				"61FA0AACDF4AC11D"
+			]
+			description: [
+				"&e电路晶圆&r是将集成电路雕刻在电子级硅晶圆上的成批电路。"
+				""
+				"你需要把这些雕刻完的晶圆使用过&3板材切割机&r切割成单个集成电路(称为die)。"
+				""
+				"这些是重要的组件，将用于制作更高级的电路。"
+			]
+			icon: "gtceu:ilc_wafer"
+			id: "7AA5FD63FA3BA43C"
+			rewards: [{
+				count: 2
+				id: "7B4E830CC447A442"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "08336DC0C42C1DC7"
+					item: "gtceu:ilc_wafer"
+					type: "item"
+				}
+				{
+					id: "28723DA0D730F029"
+					item: "gtceu:ilc_chip"
+					type: "item"
+				}
+			]
+			title: "电路晶圆"
+			x: -3.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3781AD70E71CA0D7"]
+			description: [
+				"一台&3&a精密激光蚀刻机&f&r用于将电路刻蚀到&e晶圆&r上。"
+				""
+				"电路的&a类型&f取决于所使用的晶圆种类以及机器中的&a透镜&r。"
+			]
+			id: "61FA0AACDF4AC11D"
+			rewards: [{
+				id: "59B26E425B76BBB6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4E0709ABB3A4680B"
+				item: "gtceu:mv_laser_engraver"
+				type: "item"
+			}]
+			title: "MV 激光蚀刻机"
+			x: -4.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["376EE785F4204FFE"]
+			description: [
+				"&2一个昂贵的高级组件，用于构建MV &a精密激光蚀刻机&f和MV &a电路组装机&f。"
+				""
+				"在筛选机中处理一些&a绿宝石矿石&f以获得制作所需的无瑕绿宝石。"
+			]
+			id: "3781AD70E71CA0D7"
+			rewards: [{
+				id: "5CC7F08AA6297902"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4EC114672D703667"
+				item: "gtceu:mv_emitter"
+				type: "item"
+			}]
+			title: "&2MV发射器"
+			x: -6.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2A84013C14085C7B"]
+			description: [
+				"你需要各种&a透镜&r用于&3&a精密激光蚀刻机&f&r，这些透镜都是在&2车床&r中制作的。"
+				""
+				"最初你需要一个&a&3&2红宝石透镜&r。很快你将需要&2钻石、绿宝石和蓝宝石透镜。&2你可以选择使用板材在MV车床中制作透镜，或者筛选出精致的宝石之后使用LV车床加工。"
+			]
+			icon: "gtceu:ruby_lens"
+			id: "21B917932F5B25BA"
+			rewards: [{
+				id: "73BEE68AA66AB31A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "374764695C1CE305"
+				item: "gtceu:ruby_lens"
+				type: "item"
+			}]
+			title: "&2透镜"
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"061904A6FEED5B66"
+				"776199B37A19A592"
+			]
+			description: [
+				"&2制作一些钒钢用于推进进程。它也是一种非常坚固的工具材料。"
+				""
+				"&e钒&r可以从&e&a钒磁铁矿&f矿石&r中获得。"
+			]
+			id: "2977E1AF13E42DCB"
+			rewards: [{
+				id: "4ABC51F1E54A1545"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1E20421B7F182541"
+				item: "gtceu:vanadium_steel_ingot"
+				type: "item"
+			}]
+			title: "&2钒钢"
+			x: 0.75d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"517A89E954C7EA74"
+				"776199B37A19A592"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6铬&r 用于生产各种合金。&6不锈钢&r，&6钒钢&r，和&6坎塔尔合金&r都是是很快就要用到的一些材料。 "
+				""
+				"它主要是通过电解 &6红宝石粉&r 获得的，尽管你也可以在末地中开采一些 &6铬铁矿&r。您很快就会需要很多铬，所以一定要提前准备好。"
+			]
+			id: "061904A6FEED5B66"
+			rewards: [{
+				id: "38EA21A767F0FFBB"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4419A85563C11EB3"
+				item: "gtceu:chromium_dust"
+				type: "item"
+			}]
+			title: "铬"
+			x: 0.75d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"3B639F4061B00F1A"
+				"5C4E189A3E401566"
+			]
+			description: [
+				"一台&3MV电解机&r允许你处理需要&bMV&r功率的配方，并且可以选择超频最多需要&8LV&r功率的配方。"
+				""
+				"这意味着你可以分解更多种类的物质以获得有用的产品。"
+			]
+			icon: "gtceu:mv_electrolyzer"
+			id: "517A89E954C7EA74"
+			rewards: [{
+				id: "25B8F48FBC8E77AD"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "4EAF3DDFCD0B6CC9"
+				item: "gtceu:mv_electrolyzer"
+				type: "item"
+			}]
+			title: "&bMV 电解机&r"
+			x: 3.25d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"5C4E189A3E401566"
+				"3B639F4061B00F1A"
+			]
+			description: [
+				"&2在GTm中，更高等级的粉末混合物需要更高等级的搅拌机来混合。MV搅拌机用于制作钒钢和不锈钢。"
+				""
+				"在这之后不会有更多的搅拌机任务。在制作更高等级的粉末混合物时记住这一点。"
+			]
+			id: "776199B37A19A592"
+			rewards: [{
+				id: "4953A8DE183D1E35"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1A75AC8DC6ABF569"
+				item: "gtceu:mv_mixer"
+				type: "item"
+			}]
+			title: "&2MV搅拌机"
+			x: 2.75d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"53347AAAE4495F95"
+				"6197C51E04761371"
+			]
+			description: [
+				"&e二极管&r是下一个等级的电路组件。它们在&3组装机&r中用&9液态玻璃&r、&e&a细铜导线&f&r和&e&a砷化镓&f&r制作。 "
+				""
+				"时刻留意&e更好的配方&r！&e细&a退火铜导线&f&r使你的产量翻倍，而&9聚乙烯&r解锁了几个更高效的配方。"
+			]
+			id: "591A1B8B279DFCC9"
+			rewards: [{
+				id: "1FB54E4EC1F36941"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "768DB070EA8F5B25"
+				item: "gtceu:diode"
+				type: "item"
+			}]
+			title: "二极管"
+			x: 4.25d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6197C51E04761371"]
+			description: [
+				"&e&a机器控制覆盖板&f&r是一种管理&b&d格雷科技&f&r机器操作的覆盖板，类似于&a&a软锤&f&r。这些对于&e被动自动化&r至关重要，即一台机器专门用于持续制作一种物品。"
+				""
+				"\"机器\"的范围比你想象的要广。它当然适用于单方块机器，但也可以用于&e多方块控制器&r，如你的&3电力高炉&r。但它甚至更灵活：你可以将其用于任何接受传输覆盖板的&b&d格雷科技&f&r方块，只要先把覆盖板首先放在它上面！这意味着它也适用于&e箱子&r、&e缸&r和多方块输入等。"
+				"{@pagebreak}"
+				"该覆盖板通过检测&e红石信号&r工作。默认情况下，如果覆盖板检测到足够强的信号，整个机器将被禁用。"
+				""
+				"当你用&a螺丝刀&r打开&a机器控制覆盖板&f的GUI时，你会看到几个配置其行为的选项："
+				""
+				"&a信号强度&f可以通过顶部滑块配置，以触发&a机器控制覆盖板&f。"
+				""
+				"另一个按钮允许你选择是控制整个机器(如果适用)还是特定覆盖板。这让你可以做诸如停止向机器移动物品，但仍允许机器继续工作。"
+				""
+				"从&e正常&r切换到&e反转&r模式将使&a机器控制覆盖板&f在接收到所需的红石信号之前禁用机器。当与&e&a存储状态发信器&f&r一起工作时，这通常是可取的，以防止机器在&eME网络&r离线时启动。"
+			]
+			id: "1CB14AC299A8EDD9"
+			rewards: [{
+				id: "00D6F05B08AFE26F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F80F5642ADD27DA"
+				item: "gtceu:machine_controller_cover"
+				type: "item"
+			}]
+			x: 6.25d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"3B639F4061B00F1A"
+				"5C4E189A3E401566"
+			]
+			description: [
+				"&3压模器&r是一种通用的金属加工机器。&a模头形状&r用于告诉压模器要制作哪种形状。"
+				""
+				"压模机&2并非任何配方都严格需要，但通常能提供其他方法的一步式或免工具替代方案。&r压模机使用锭，但在制造&6齿轮&r时，其效率与提取再固化相当。此外，压模机还是制造&6螺栓&r、&6小齿轮&r和&6环&r的最有效方式。"
+				""
+				"你还可以使用压模器制造其他机器(如板和线)所制作的物品，但压模器比使用专用机器消耗的能量更多。"
+				""
+				"&2还有一个LV版本，但绝大多数压模器的配方必须在MV或更高电压下运行。"
+			]
+			icon: "gtceu:mv_extruder"
+			id: "64B52DA2ABD5152D"
+			rewards: [{
+				id: "190155709EAC7418"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "11511AE6B55626FB"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:mv_extruder"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_extruder"
+							}
+						]
+					}
+				}
+				title: "中压或高压压模器"
+				type: "item"
+			}]
+			title: "&2压模器"
+			x: 6.0d
+			y: -7.75d
+		}
+		{
+			dependencies: [
+				"3E51686E2DBD380F"
+				"0D6C8FFD01BE5C21"
+			]
+			description: [
+				"&9苯酚&r是在&3&a热解炉&f&r中制作&e&a焦煤&f&r时的副产品。"
+				""
+				"这些电路板将助力打造下一级别的电路。"
+			]
+			id: "71C7B47DC85AA016"
+			rewards: [{
+				id: "5203F4EBD9C5160B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "49F6E02DD39F9B85"
+				item: "gtceu:phenolic_circuit_board"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["604CCBE824D03A74"]
+			description: ["这是你进行第一个化学反应的地方，即制作一些改进的基板。"]
+			id: "3E51686E2DBD380F"
+			rewards: [{
+				id: "05FA79E0880B72BC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0F8637A79E4018DE"
+				item: "gtceu:lv_chemical_reactor"
+				type: "item"
+			}]
+			title: "LV化学反应釜"
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3E51686E2DBD380F"]
+			description: [
+				"&2&a过硫酸钠&f和&a三氯化铁&f&r用于制作更便宜的&9优质电路板&r，因为它将银的用量减少了四倍。它们也是&9&r制作&9&a塑料电路基板&f&r以及后续电路板的材料。"
+				""
+				"用&6盐&r制造&a过硫酸钠&r时会副产&a盐酸&r，你可以将其重新用于制造&a三氯化铁&r。"
+				"用&6盐&r制作&a过硫酸钠&r会产生&a盐酸&r副产品，你可以将其重新用于制作&a三氯化铁&r。或者，制作&a三氯化铁&r时产生的&a氢气&r副产品可以在一个闭环中回收成&a盐酸&r，只需要&a氯气&r和&a铁&r作为输入。这个决定完全取决于您，因为目前并没有一种最佳方法。随着游戏后期自动化程度的提高，三氯化铁将成为更便宜、更直接的途径。"
+				"目前没有唯一的最佳方案，选择完全取决于你。随着游戏后期自动化程度提高，三氯化铁路线会更便宜、也更直接。"
+				""
+				"&a过硫酸钠&f&r还可以在&3&a化学浸洗器&f&r中用于&9&a矿物处理&f&r，以获得通常无法获得的额外输出。这是完全可选的，但非常值得。"
+			]
+			icon: "gtceu:sodium_persulfate_bucket"
+			id: "4F4D0F44B615AF4C"
+			rewards: [{
+				id: "1665820920C762E6"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "三价铁"
+			tasks: [
+				{
+					id: "7D0DC42B9CBAA736"
+					item: "gtceu:sodium_persulfate_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "41E11975C676C1A1"
+					item: "gtceu:iron_iii_chloride_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "407673EAB357D752"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2&a过硫酸钠&f 和 &a三氯化铁&f"
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"785300684B1846B2"
+				"061904A6FEED5B66"
+				"776199B37A19A592"
+			]
+			description: [
+				"&6不锈钢&r将是&6HV&r的主要材料，就像&6铝&r之于MV和&6钢&r之于LV一样。"
+				""
+				"&6锰&r可以通过电解&6钽铁矿&r、&6软锰矿&r或&6锰铝榴石粉&r获得。你已经拥有&6铬&r了。"
+				""
+				"在 MV &3搅拌机&r中混合一堆粉末，并开始通过&3工业高炉&r进行处理。这可能是重新评估发电和储能基础设施的好时机。"
+				""
+				"你需要HV电压来冶炼它，这可以通过2个&bMV&6能源仓&r来实现。"
+			]
+			icon: "gtceu:stainless_steel_ingot"
+			id: "2823D7B4C8F900CA"
+			rewards: [{
+				id: "39E334FB022AD74E"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "50921E36B3A588F6"
+				item: "gtceu:stainless_steel_ingot"
+				type: "item"
+			}]
+			title: "不锈钢"
+			x: 0.75d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1A30472430354F1E"]
+			description: ["用于电路组装机的高级组件。"]
+			id: "3E42B4AAA6D2A05B"
+			rewards: [{
+				id: "6F3EA1CA9FD0EE59"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "306711569FD0B84D"
+				item: "gtceu:lv_emitter"
+				type: "item"
+			}]
+			x: 4.25d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2C6BEB5BBE5A91DC"]
+			description: [
+				"&bMV&3组装机&r允许你制作&6MV线圈&r，你的&3激光蚀刻机&r可以用&6蓝宝石透镜&r制作&6超低功耗集成电路（ULPIC）&r。"
+				""
+				"将它们与一些MV零件结合，你终于可以制作一个&eMV能源仓&r。"
+				""
+				"&a更高等级&f的能源仓将需要类似的资源。"
+				""
+				"注意：要从GT多方块发电机中提取能量，你需要&e动力仓&r。它们的制作方式与能源仓类似，但用&e弹簧&r代替1x电缆。"
+			]
+			id: "785300684B1846B2"
+			rewards: [{
+				count: 2
+				id: "109C67E2AC27BCDE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4C8A9840DD4A970E"
+				item: "gtceu:mv_energy_input_hatch"
+				type: "item"
+			}]
+			title: "&2MV能源仓"
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5C4E189A3E401566"]
+			description: ["&2有了MV &a组装机&f，你可以组装一些下一个电路等级所需的部件。"]
+			hide_dependency_lines: true
+			id: "2C6BEB5BBE5A91DC"
+			rewards: [{
+				id: "319DE2BCED6B7457"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "495FB1B792F34BE5"
+				item: "gtceu:mv_assembler"
+				type: "item"
+			}]
+			title: "&2MV组装机"
+			x: -6.75d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5C78349343BA40D7"]
+			description: [
+				"&6硅锭&r可以制造&6晶体管&r，进而制造&6HV电路&r。请注意制作&6硅锭&r的配方需要&d2，273K&r。这就是为什么我们之前制造了&6坎塔尔合金线圈&r—因为&6白铜线圈&r达不到需要的温度。"
+				""
+				"直接熔炼从电解各种材料中获得的&6硅粉&r是一种选择，但是这种方式非常的慢且耗能高。有一种别的办法是重新利用起你已经制作好的&6玻璃产线&r去获得&6二氧化硅粉&r，并将它和&6碳粉&r一起熔炼。这会以超过前者&d五倍&r的速度生产&6硅锭&r，并且它的副产物&e一氧化碳&r可以用于各种化学配方。"
+			]
+			id: "0002BA59214CE34A"
+			rewards: [{
+				id: "4103CB323F5BA7A1"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5F5C08701D516EA3"
+				item: "gtceu:silicon_ingot"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0002BA59214CE34A"
+				"417D97D9E3562F45"
+			]
+			description: [
+				"&e晶体管&r是可以放大或切换电信号和电力的半导体。它们可能是20世纪最重要的发明之一。"
+				""
+				"它们可以用作更好电路的元件。这种元件有点贵，需要 &2聚乙烯、硅板和细锡线。"
+			]
+			icon: "gtceu:transistor"
+			id: "13035465E07E34CF"
+			rewards: [{
+				id: "1192C721D08CF8B4"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B68D20D0B8C8886"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:transistors"
+					}
+				}
+				title: "任意晶体管"
+				type: "item"
+			}]
+			title: "&2晶体管"
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6169C04DF463502F"]
+			description: [
+				"&3工业熔炉&r绝对是一个熔炼机器，且很可能是由模组添加的最好的熔炉和合金炉。"
+				""
+				"它是一个3x3x3的多方块机器，能够&e每秒熔炼大量物品&r。通过升级其线圈和能源仓，它能够每秒熔炼多达数千个物品。"
+				""
+				"按住Shift并悬停在不同的线圈块上：它们会告诉你&a工业熔炉&f每秒可以熔炼的物品数量：&e每级32个物品&r。最基础的&a工业熔炉&f可以在相同时间内熔炼32个物品，而一个普通熔炉只能熔炼一个。使用一套&9钨钢合金合金&r线圈方块，这个数字就会跳到每秒128个物品。"
+				"{@pagebreak}"
+				"这个任务不要求线圈、能源仓或总线的等级：你可以自由选择任何组合。你需要&a8个线圈方块&r，&a1个输入总线&r，&a1个输出总线&r，以及&21个维护仓&r，&21个消音仓&r，和至少&a1个能源仓&r，这些都可以是任何等级的。"
+				""
+				"&2工业熔炉可以通过在其GUI中按下机械臂按钮在电炉和合金炉配方之间切换模式。&r因此，你最终可能至少需要两台。其他一些多方块结构也使用这种机制。"
+			]
+			icon: "gtceu:multi_smelter"
+			id: "2C3C6D2038B01948"
+			rewards: [{
+				count: 2
+				id: "570A42DE5182460E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4E0E2A8C97046848"
+					item: "gtceu:multi_smelter"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "0F6DA40F845EB704"
+					item: "gtceu:heatproof_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6A89FBAD7498086D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:heating_coil"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "62F12BA3B6FA408B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2C58DEED8CC0A1A1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:muffler_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1694E5B8C2F84FCB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "40A6244AC2D781F8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5069AB6458137945"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9工业熔炼"
+			x: -5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["500E619D568C07C2"]
+			description: ["&e&a退火铜&f&r 是在&a电弧炉&f中用&9氧气&r处理&e铜&r制成的。当用作电缆时，它的功率损失比普通铜少，并且也是更高级电子元件的必需品。"]
+			id: "6C8DE5DC18CDADF0"
+			rewards: [{
+				id: "613E0382FE4BD7E8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0676AE8DAE7AAF77"
+				item: "gtceu:annealed_copper_ingot"
+				type: "item"
+			}]
+			title: "退火铜"
+			x: -5.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2823D7B4C8F900CA"]
+			description: [
+				"有了&eHV &a机械外壳&f&r，你就迈出了前往&e&a高压&f（HV)&r阶段的第一步！"
+				""
+				"虽然你可以在工作台上使用 &6聚乙烯片&r 制作这些，但液态&9聚乙烯&r 可以在 &3组装机&r 中直接制作。"
+			]
+			id: "15E34DEC491FAB81"
+			rewards: [{
+				id: "2994608F544B8B67"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "6E6B85ED9264F8CE"
+				item: "gtceu:hv_machine_hull"
+				type: "item"
+			}]
+			title: "HV 机器外壳"
+			x: 0.75d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6169C04DF463502F"
+				"15E34DEC491FAB81"
+			]
+			description: [
+				"手握三级电路，是时候制作一个&3&a蒸馏塔&f&r了，它开启了石油化工和更高级塑料如&e环氧树脂&r的大门。"
+				""
+				"在困难或专家模式下，&3蒸馏塔&r需要&5EV&r电路。"
+				""
+				"蒸馏塔是一个高度灵活的多方块结构，高度可以从&62层到13层不等&r（12种流体输出）。其工作原理是，从第一层开始，每增加一层，就会从配方中输出一种额外的流体。&c如果配方中流体的输出数量超过可用的出口数量，或者出口太小无法容纳输出物，则配方将无法运行&r。 "
+				"{@pagebreak}"
+				"最初，你需要蒸馏塔来将&9石油&r和&9发酵生物质&r分解成有用的资源。&9石油&r蒸馏有四个产出物，需要一个&五层高的蒸馏塔&r（任务材料就是为这样的塔准备的；如果你想把它建得更大，每层楼需要额外增加7个机械方块和1个流体输出仓&r）。"
+				""
+				"任何产出超过四种流体（如&9发酵生物质&r）的配方都需要一个更大的塔。请确保增加塔的高度，以容纳您希望保留的所有产出。同时，请检查配方的电压要求，因为许多蒸馏塔配方的电压需求高于中压（MV）。&e当需要时，您可以将能源仓替换为更高级别的&r。此外，任何有物品产出的配方都需要一个&6输出总线&r，位于底层的任何位置。"
+				"{@pagebreak}"
+				"我们首先将要建造的塔是3x3x5（长x宽x高），中间是空心的。&6流体输入仓&r和&6维护仓&r&2可以放在底层的任何位置。&6控制器&r放在底层外边缘的中间。&6能源仓&r可以放在底层你能放下的任何位置。3x3的其余部分必须用&6清洁不锈钢机械方块&r填充。&2其上每一层都是一圈7个清洁不锈钢机械方块，一个&6流体输出仓&r，中间什么都没有，除了最顶层需要第八个机械方块来填充中心，作为顶部封盖。 "
+				""
+				"对于仅产出一种有用物质的蒸馏流体，如生物质，建议使用单方块蒸馏室，因为它们能效高且成本通常较低。"
+			]
+			icon: "gtceu:distillation_tower"
+			id: "7641AE777370BE1A"
+			rewards: [{
+				id: "4F9D2AFE960FCF5D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "04B09521675B866B"
+					item: "gtceu:distillation_tower"
+					type: "item"
+				}
+				{
+					count: 33L
+					id: "1FB27D5C167BD42B"
+					item: "gtceu:clean_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "444A645B6B1BC86C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7506B76C757A2CB2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					disable_toast: true
+					id: "5864B152107FCE6C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "601F027D7E5D187D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6DDA8E557481D63E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2蒸馏塔"
+			x: -1.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7641AE777370BE1A"]
+			description: [
+				"&3&a热解炉&f&r可以制造比&9苯酚&r更有趣的产物。"
+				""
+				"&9木炭副产物&r可以分解，也就是&9木焦油&r、&9木炭气&r和&9木醋酸&r，每种都可以进一步分解成各种有用的化合物，如&9甲苯&r、&9甲醇&r等。"
+				""
+				"然而，要充分利用这些木制品的分解，需要一个&3蒸馏塔&r，以便获得所有的产物。你需要的&e蒸馏塔&r比任务中要求的层数更多，所以准备好花费更多的&6不锈钢&r。"
+			]
+			icon: "gtceu:phenol_bucket"
+			id: "451FD5817C0415D7"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3899A3D5954DC65D"
+					item: "gtceu:phenol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "50D2923A31B5F1B4"
+					item: "gtceu:charcoal_byproducts_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1FE15147FC41A587"
+					item: "gtceu:wood_tar_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5F786AAFEF3E1E3C"
+					item: "gtceu:wood_gas_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "15F040D3335ABC5F"
+					item: "gtceu:wood_vinegar_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0984AE73716D4A9B"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "热解产物"
+			x: -0.75d
+			y: 2.0d
+		}
+		{
+			dependencies: ["153BDCAE4D1CC407"]
+			description: [
+				"&9聚乙烯(PE)&r是最常见的塑料，由&9乙烯&r的聚合物制成。在&3&a化学反应釜&f&r中加入&9氧气&r(带有一定的艺术夸张)可以再现早期偶然合成的聚乙烯的过程。"
+				""
+				"当你拥有大量&e金红石&r和&e铝土矿&r(可能是在你访问月球之后)时，你可以考虑使用&9&a四氯化钛&f&r作为催化剂来提高聚乙烯的产量。目前这不是一个好主意，因为除了它在主世界的稀有性之外，你还需要它来制作&e钛&r。"
+				""
+				"使用&3流体固化机&r和&a板模具&r制作&a聚乙烯片&r，用于制作电子元件。你需要液态和板材两种形式。对于&9聚乙烯(PE)&r管道，你可以将板材粉碎成粉末并在压模器中使用，或者将&9聚乙烯（PE)&r单独固化成&e聚乙烯棒&r。"
+			]
+			icon: "gtceu:polyethylene_plate"
+			id: "417D97D9E3562F45"
+			rewards: [{
+				id: "3F36144D3B8FF660"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7E297FE5F2C0019A"
+				item: {
+					Count: 1
+					id: "itemfilters:id_regex"
+					tag: {
+						value: "polyethylene"
+					}
+				}
+				title: "任何聚乙烯制品"
+				type: "item"
+			}]
+			title: "聚乙烯"
+			x: -3.25d
+			y: 7.0d
+		}
+		{
+			dependencies: ["417D97D9E3562F45"]
+			description: ["&e电容&r是存储电能的装置，对于电路非常有用。 不要和&b末影接口&r中的&r电容&r搞混了，后者是用来存储红石通量（RF）的。"]
+			id: "7D0351942F4DB8E0"
+			rewards: [{
+				id: "258264528D30B707"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7766ABA36439522B"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:capacitors"
+					}
+				}
+				title: "任意电容"
+				type: "item"
+			}]
+			title: "电容"
+			x: -5.75d
+			y: 8.5d
+		}
+		{
+			dependencies: ["15E34DEC491FAB81"]
+			description: [
+				"&2你可以像制作LV和MV电池一样制作HV电池，但有一个更好的选择。"
+				""
+				"&2能量水晶可以存储6,400,000 EU，但代价是制作复杂度较高。它们需要一个HV高压釜。"
+			]
+			id: "1EBF9D9EADB7C451"
+			rewards: [{
+				id: "1CEAE69B1694CF46"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "23C8E19877C450E6"
+				item: "gtceu:energy_crystal"
+				type: "item"
+			}]
+			title: "&2HV能源存储"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"15E34DEC491FAB81"
+				"6169C04DF463502F"
+			]
+			description: ["&2组装机的下一个阶段。这个可以做很多东西 - 检查周围的任务。"]
+			id: "0C4E18B05F9E68DE"
+			rewards: [{
+				id: "1BB8C0E48C4BAE2E"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6A35A6FEE154B3F9"
+				item: "gtceu:hv_assembler"
+				type: "item"
+			}]
+			title: "HV 组装机"
+			x: -1.25d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"616555E46F314F04"
+				"244F2CC5484A7B21"
+				"0C4E18B05F9E68DE"
+			]
+			description: [
+				"&2使用银、LPIC芯片、钠钾合金和HV组装机，你终于可以制作HV能源仓和动力舱。"
+				""
+				"你应该已经掌握了制作这些的要点，所以不会再有关于能源仓和动力舱的进一步任务了。"
+			]
+			id: "5BC6DB754207D4A8"
+			rewards: [{
+				id: "682F89895E02DB2A"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "7819AF44A918EC8E"
+				item: "gtceu:hv_energy_input_hatch"
+				type: "item"
+			}]
+			title: "&2HV能源仓"
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3E51686E2DBD380F"]
+			description: [
+				"&2钠钾合金是什么材料做的...猜猜看。"
+				""
+				"&2它用于制作HV及以上电压的能源仓和动力舱。"
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:sodium_potassium_bucket"
+			id: "616555E46F314F04"
+			rewards: [{
+				id: "3815CE147C3B07C5"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "778C1437764DF9E9"
+					item: "gtceu:sodium_potassium_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6C13CB1FDE79CC66"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2钠钾合金"
+			x: 3.75d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0C4E18B05F9E68DE"]
+			description: [
+				"&e表面贴装器件&r，简称&eSMD&r，是&2制作电路元件的更高效方式。&r"
+				""
+				"所有贴片元件至少需要在&2HV组装机&r中生产，并且它们都需要液态&9聚乙烯&r。"
+				""
+				"首先从&e&a贴片晶体管&f&r开始。这些只是&e镓 &2箔&r和&e细 &a退火铜导线&f&r。"
+				""
+				"接下来是&e&a贴片电阻&f&r，也很简单：&e&a碳粉&f&r和&e细&a琥珀金线&f&r。"
+				""
+				"接下来是&e&a贴片二极管&f&r，相当简单。&2&a砷化镓&f粉&r和&e细&a铂导线&f&r可以获得半组。"
+				""
+				"然后是&e&a贴片电容&f&r。你需要&e&a聚氯乙烯&f&r的板材来制作这些，或者也可以用&e&a硅橡胶&f&r更慢地制作。&2使用钽箔代替铝可以使产量翻倍。"
+				""
+				"最后是&6贴片电感&r。由&6镍锌铁氧体&r和细&6白铜导线&r制作。"
+				""
+				"建立一个强大的贴片元件及其所有原料的自动化系统，因为你接下来的几个等级你将大量需要它们。它们也可以替代你在所有除了最简单的配方外的配方中使用的非贴片版本元件。"
+			]
+			hide_dependency_lines: false
+			id: "7256E0064F967C93"
+			rewards: [{
+				count: 3
+				id: "568615DC956F2D3C"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "23590179340FDEBD"
+					item: "gtceu:smd_transistor"
+					type: "item"
+				}
+				{
+					id: "333761903A684A5D"
+					item: "gtceu:smd_resistor"
+					type: "item"
+				}
+				{
+					id: "4EB4872E8B7A6F65"
+					item: "gtceu:smd_diode"
+					type: "item"
+				}
+				{
+					id: "32E433DEEE5CD4EE"
+					item: "gtceu:smd_capacitor"
+					type: "item"
+				}
+				{
+					id: "56B5983BCF6EF318"
+					item: "gtceu:smd_inductor"
+					type: "item"
+				}
+			]
+			title: "&2SMD元件"
+			x: -1.75d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"153BDCAE4D1CC407"
+				"10722CBC4DAD28F4"
+			]
+			description: [
+				"&9&a氯乙烯&f&r是一种工业化学品，通过在&3&a化学反应釜&f&r中氯化&9乙烯&r(在高温下添加&9氯&r)制成。&9乙烷&r可以用作替代反应物。"
+				""
+				"它用于制造塑料&9&a聚氯乙烯&f&r，最广为人知的是PVC。虽然这与现实有所偏离，但在&d格雷科技&f中，你通过化学反应&a氯乙烯&f和&9氧气&r将其聚合成PVC。 "
+				""
+				"之后，你可以使用&9&a四氯化钛&f&r来催化这个反应，以获得更高的产量。"
+				""
+				"你只需要将其固化成片状。如果你想要PVC管道，你可以将片材粉碎成粉末并在压模器中使用，或者可以把它固化成管道。"
+				""
+				"&ePVC片&r在制作塑料基底方面优于&e&a聚乙烯片&f&r，每次可生产两倍的&e塑料板&r。"
+			]
+			id: "338ED53463203472"
+			rewards: [{
+				id: "2865986A098DD48B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5744E29C138E876A"
+				item: "gtceu:polyvinyl_chloride_plate"
+				type: "item"
+			}]
+			title: "聚氯乙烯"
+			x: 2.5d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"48E83C38B37DFEE6"
+				"6D434F3B0E720A5A"
+				"648B1E09AA648798"
+				"5357A16B5BF62C96"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&9乙烯&r是从&9石油加工&r中获得的碳氢化合物，或通过在&3化学反应釜&r中将&9乙醇&r与&9硫酸&r脱水而获得的。选择适合您的方法："
+				""
+				"- &9乙醇&r 的路线允许您使用现有的 &6甘蔗&r 农场来生产 &9乙烯&r。然而，配方需要 &bMV电压&r 的机器才能运行。"
+				""
+				"- &9石油处理&r 的路线只需要 &2台 LV 机器&r，但您必须从某个地方采集 &9石油&r 或其变体。&2重度蒸汽裂化的轻燃油&r在&9石油和重油&r中是最高效的。&2重度蒸汽裂化石脑油&r在 &9原油和轻油&r 中是最高效的。"
+				""
+				"它是塑料生产中极其重要的化学品，因为在生产 &9聚乙烯 （PE）&r、&9聚氯乙烯 （PVC）&r 时需要 &9乙烯&r，并且可用于生产 &9 丁苯橡胶 （SBR）&r，这是橡胶的最佳形式。"
+			]
+			icon: "gtceu:ethylene_bucket"
+			id: "153BDCAE4D1CC407"
+			rewards: [{
+				id: "2013156BC98A6B3E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "476704217FDC81A0"
+					item: "gtceu:ethylene_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1B17DC921919912F"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2乙烯"
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			description: [
+				"&e硫&r将用于接下来的各种化学反应。"
+				""
+				"它可以很容易地通过电解&e闪锌矿&r(同时也提供&e镓&r)、&e朱砂&r和&e黄铁矿&r获得。普通模式下，硫也可以通过&bHNN（怪物模拟）&r获得。"
+			]
+			id: "0E010F5348FC89BF"
+			rewards: [{
+				id: "00EB9EBC989522B3"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "13B36FBF7AB99852"
+				item: "gtceu:sulfur_dust"
+				type: "item"
+			}]
+			title: "硫磺"
+			x: 3.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5357A16B5BF62C96"]
+			description: [
+				"你可以用&3酿造室&r将&e&a植物球&f&r和其他各种&e含糖作物&r转化为&9生物质&r。生物质是制造&9聚乙烯&r塑料的第一步。"
+				""
+				"&a酿造室&f是一个&o非常&r慢的机器，但它几乎不需要电力。建造&2多个酿造室&r是酿造足够生物质以制造塑料所必需的。&2另一种更资源高效的方法是使用&a热解炉&f、水和生物糠来制造生物质。"
+			]
+			icon: "gtceu:mv_brewery"
+			id: "383FADC5E8BC4E91"
+			rewards: [{
+				id: "6B30FA728917F1B8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "45EF5902181733A9"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_brewery"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_brewery"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_brewery"
+							}
+						]
+					}
+				}
+				title: "LV、MV或HV啤酒厂"
+				type: "item"
+			}]
+			title: "酿造室"
+			x: 6.25d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5C4E189A3E401566"]
+			description: [
+				"化学反应来了。"
+				""
+				"现在看来可能有些疯狂，但你确实会想要各配一个专用的&3化学反应釜&r来处理大部分你想处理的化学物质。不过，在你有了一个坚实的自动合成基础之前，你可能还是需要先缓一缓……当你能够从AE2系统中直接请求化学反应釜的制作时，这种感觉就会好很多。此外，&3大型化学反应釜&r将来更容易升级。"
+			]
+			id: "5357A16B5BF62C96"
+			rewards: [{
+				id: "184A514EEA6A4CCE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "06864115DFFF1EDD"
+				item: "gtceu:mv_chemical_reactor"
+				type: "item"
+			}]
+			title: "MV化学反应釜"
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"5357A16B5BF62C96"
+				"5BE3E37772FAF6CB"
+			]
+			description: [
+				"[\"\",{\"text\":\"这是产线的重要组成部分。访问 \"},{\"color\":\"yellow\",\"underlined\":true,\"text\":\"处理线\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"055C0B43FE14258F\"}},{\"text\":\" 选项卡以获取更多信息、有用的提示以及可视化的查看如何被动地自动化生产。\"}]"
+				""
+				"&6铀矿&r 是 &6脉动之尘&r 的第一个来源，但从长远来看并不是一个非常好的来源。相反，你应该制作 &6谐振络合物&r，这是一种无限可再生且有效的脉动之尘来源。"
+				""
+				"谐振络合物是通过将 &6末影珍珠&r 在 &3提取机&r 熔融成 &9谐振末影&r，然后把他和&6下界石英&r 在 MV 或更好的 &3化学反应釜&r 中混合制成的。烧炼这个络合物会得到脉动之尘。"
+				""
+				"随着获得了谐振络合物，制作 &6脉冲预测矩阵&r 所需的一切都有了稳定的来源和产线。这样做是 &bHNN&r 自动化的第一步&r，它是 &e 这个包接下来的进程中重要材料的主要来源&r。"
+				""
+				"具体的实现方式由你而定。利用您拥有的各种 LV 和 MV 机器，并查看 &bEMI&r 和加工线以获取每种材料的无限来源的方法（例如珍珠的 &a末影人模型&r）。"
+			]
+			disable_toast: true
+			hide_until_deps_visible: true
+			id: "0C10EC03A01E7334"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "5326C255DC39819A"
+				item: "kubejs:resonant_clathrate"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5357A16B5BF62C96"]
+			description: [
+				"你的&3&a化学反应釜&f&r将会产生许多不同的流体。你需要管理自动化过程中所有不同流体的传输和存储。"
+				""
+				"在可能的情况下，将一个&a化学反应器&f的输出直接连接到另一个需要其输出化学物质的机器，可以避免你不得不解决额外的存储和路由问题。&a&a流体过滤卡&f&r和&a电动泵覆盖板&r在紧凑的处理管道中移动流体非常有用。"
+				""
+				"但是，对于你需要在其他地方使用的最终输出流体呢？"
+				"{@pagebreak}"
+				"一种选择是使用化学反应釜的输出槽作为小型存储缓冲区，让它自动堵塞并停止合成。机器上的&a存储总线&r会将流体暴露给你的ME网络。每当你需要这种流体时，你的AE2系统会拉出所需的流体，机器将恢复处理。"
+				""
+				"不过，这种方法有一些问题。首先，&a存储总线&r默认是双向输入输出的。你可以将存储总线设置为&e仅取出&r，这样AE就不会尝试在&a化学反应釜&f中存储随机流体，你还可以&e降低存储总线的优先级&r：这将向AE发出信号，表明你希望它首先从该位置移除流体。此外，如果产生多种流体，&e如果机器没有足够的空间容纳所有流体输出，它将不会恢复处理&r。"
+				""
+				"当你可以使用时，使用单流体格式的&a流体存储单元&f&r并将输出通过&a流体接口&f倒入AE可能更好。你可以填满这些单元，然后在你需要的任何地方拉出流体。另一种选择是在&3GT金属桶和缸&r上使用存储总线。"
+			]
+			icon: "gtceu:mv_electric_pump"
+			id: "1D0DF2330B113B7A"
+			shape: "hexagon"
+			tasks: [{
+				id: "516FB95F4092E0AB"
+				type: "checkmark"
+			}]
+			title: "流体物流"
+			x: 3.75d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"5C4E189A3E401566"
+				"1510DC51CDC3F609"
+			]
+			description: [
+				"如果你正在蒸馏乙醇，你现在需要一个MV蒸馏室。"
+				""
+				"&r&3蒸馏室&r是一个单块机器，它只输出几种蒸馏物中的一种，并&c丢弃&r其余的。你现在可以使用它从&9生物质&r中获取&9乙醇&r，或者通过多个步骤选择性地将&9石油&r蒸馏成&9乙烯&r。与整个蒸馏塔相比，除了成本之外，它的优势在于&9能源效率&r。因此，对于只有一种有用输出的流体，如&9生物质&r、&9&a稀硫酸&f&r和&9&a稀盐酸&f&r，推荐使用它。"
+				""
+				"然而，对于高级化学，推荐使用&a蒸馏塔&f，因为大多数物质有不止一种重要输出：&9&a发酵生物质&f&r、&9&a木炭副产物&f&r来自你的&3&a热解炉&f&r，以及从&9石油&r开始的整个石化产品线，仅举几例。"
+				""
+				"你很快就会需要它了！"
+			]
+			icon: "gtceu:mv_distillery"
+			id: "48E83C38B37DFEE6"
+			rewards: [{
+				id: "14D06E944207ACDE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "036F1F8553EEC984"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_distillery"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_distillery"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_distillery"
+							}
+						]
+					}
+				}
+				title: "LV、MV或HV酿造机"
+				type: "item"
+			}]
+			title: "&2蒸馏室"
+			x: 2.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5B0200011DF8E1B6"]
+			description: [
+				"在这个阶段，你需要&9氯气&r。它是许多化学反应的重要成分，你目前可以通过电解&e盐&r或&e&a岩盐&f&r获得。"
+				""
+				"&2稍后，你可以使用流体钻机或分解恶魂之泪来获得&a盐水&f，之后电解以获得氯气。 "
+				""
+				"&r使用流体钻机是获得大量氯气的最佳方式。"
+			]
+			icon: "gtceu:chlorine_bucket"
+			id: "10722CBC4DAD28F4"
+			rewards: [{
+				id: "00856065A8DB0F17"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4787CC8A2A2100FB"
+					item: "gtceu:chlorine_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0B50F7FD599AE240"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2氯气"
+			x: 3.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["417D97D9E3562F45"]
+			description: [
+				"&o注意：此任务接受任何超级缸或量子缸。"
+				""
+				"&2超级缸与&a量子缸&f是GT流体存储的高级解决方案。&r"
+				""
+				"第一级可存储&e8,000桶&r，更高级别可存储更多。它们也可以像桶一样用于将流体输入和输出机器。"
+				""
+				"您可以方便地配置&c清空&r，以便它们始终清空、在容量达到95%时开始清空，或永不清空。"
+				""
+				"其物品等价物是&3超级箱&r，用于某些&e微型采掘机&r配方中。"
+				""
+				"更高级别的版本称为&3&a量子缸&f&r和&3&a量子箱&f&r。它们都需要相应级别的&3密封外壳&r来制作。"
+			]
+			id: "447F6F4642A36F9D"
+			rewards: [{
+				id: "4BA7C6C744F7D41D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "472DBFA310FC29D0"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_super_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_super_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_super_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:ev_super_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:iv_quantum_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:luv_quantum_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:zpm_quantum_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:uv_quantum_tank"
+							}
+							{
+								Count: 1b
+								id: "gtceu:uhv_quantum_tank"
+							}
+						]
+					}
+				}
+				title: "任何超级或量子缸"
+				type: "item"
+			}]
+			title: "&2超级缸与量子缸"
+			x: -4.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"64F45D98FA48D834"
+				"73C1AB31431B5C11"
+			]
+			description: ["2个 &6双层电容&r ，2个&6脉冲合金&r 和 1个 &6萤石块&r 可以做一个 &6八位电容&r，这是&b末影接口&r 的第三级电容。"]
+			id: "0607A59215F0F8B3"
+			rewards: [{
+				id: "19758A42D6370AF6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5471C4A062CF95A9"
+				item: "enderio:octadic_capacitor"
+				type: "item"
+			}]
+			x: 7.25d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7842EC1C389C4B7E"]
+			description: [
+				"使用&e基础电容&r与一些&e&a煤粉&f&r和&e&a充能合金&f&r就能合成一个&e双层电容&r。"
+				""
+				"这是一个二级电容器。&a更高等级&f RF电容器将使&b&d末影接口&f&r机器处理速度更快，并根据机器进一步扩展其功能(如效果范围)。"
+			]
+			id: "64F45D98FA48D834"
+			rewards: [{
+				id: "5B21BA317A200AEB"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5C5170A07C454E7A"
+				item: "enderio:double_layer_capacitor"
+				type: "item"
+			}]
+			x: 7.25d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1BC6DDC2D50F9C46"]
+			description: [
+				"除了超频之外，随着你在&5Monifactory&f中的进展，&3电力高炉&f制造的材料将需要更长的时间来完成。&e更高级的线圈使高炉能够&e达到足够高的温度以处理更高级的材料&f，&2并且它们还提供能量效率奖励和超频速度奖励。&r"
+				""
+				"尽管如此，你仍然需要不断扩展你的冶炼和发电基础设施。"
+				""
+				"你不必立即完成并运行所有四个&a电力高炉&f，但要做好在整个过程中制造更多电力高炉的准备。"
+				""
+				"&2提醒一下，所有方块和接口都可以在电力高炉之间共享，除了维护仓！"
+			]
+			id: "508452E1A3E09B56"
+			rewards: [{
+				id: "4B8C70D4E2DB2E1B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "2665B99B9AC8965C"
+				item: "gtceu:electric_blast_furnace"
+				type: "item"
+			}]
+			title: "&2更多高炉"
+			x: 10.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B639F4061B00F1A"]
+			description: [
+				"所有用于MV电路的&9苯酚&r和制作&e钢&r可能会给你的煤炭供应带来很大的压力，因此值得考虑建造一个 &9温室&r，并将产出的&e木材&r转化为&e木炭&r以帮助解决这个问题。"
+				""
+				"为其提供 &e肥料&r 将显著增加其输出。"
+			]
+			id: "3A71D736AE5C17E2"
+			rewards: [{
+				id: "1FE4BFEFDB4C34FC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "64DDAB8716E84F19"
+				item: "gtceu:greenhouse"
+				type: "item"
+			}]
+			title: "&9无限木材"
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3E42B4AAA6D2A05B"]
+			description: ["在你经常活动的区域（例如你进行制作的地方）放置一个&9无线充电器&r，可以确保你使用RF能量的物品始终保持满能量状态。&4不能给使用EU能量的物品充电！&r"]
+			hide_dependency_lines: true
+			id: "1AA0A089DCA17FC8"
+			rewards: [{
+				id: "67EDE8C53008B226"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "因为等待物品充电的是最新版本才有的"
+			tasks: [{
+				id: "6BB55ED56C49A2B0"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "wirelesschargers:basic_wireless_player_charger"
+							}
+							{
+								Count: 1b
+								id: "wirelesschargers:advanced_wireless_player_charger"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&9无线充电"
+			x: 10.25d
+			y: 8.5d
+		}
+		{
+			dependencies: ["64ABEB1EF9F81EA4"]
+			description: [
+				"&6蒸汽离心机（Steam Separator）&r 的功能相当于 5.3个 &7LV &3离心机&r！它需要通过 &e蒸汽输入仓&r 输入 &9蒸汽&r，但它仅使用一点蒸汽。"
+				""
+				"尽管它不能处理&9流体&r，但它非常适合矿石加工，让您充分利用矿物粉末，并且不必在&3炼药锅&r 中清洗矿石。"
+			]
+			hide_until_deps_visible: true
+			icon: "steamadditions:steam_separator"
+			id: "45FA4FF0B16B3879"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "4FEF69C507C110DC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "78893122841FDA9D"
+					item: "steamadditions:steam_separator"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "3AF9F74D8F9D2FD3"
+					item: "gtceu:steam_machine_casing"
+					type: "item"
+				}
+				{
+					id: "5D781D04826C9000"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "124EF465D4193C41"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+				{
+					id: "4E8ABCD4889B4717"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+			]
+			title: "&9蒸汽离心机"
+			x: -2.25d
+			y: -9.75d
+		}
+		{
+			dependencies: ["3B639F4061B00F1A"]
+			description: ["现在你有了一些&eMV电路&r，你可以制作一个&e工厂增强&r，让你的熔炉可以&2同时熔炼多个物品&r！"]
+			id: "6DAA25CA26AE05E9"
+			optional: true
+			subtitle: "多功能熔炉，算是吧！"
+			tasks: [{
+				id: "530D4E4EF55BAC5F"
+				item: "ironfurnaces:augment_factory"
+				type: "item"
+			}]
+			title: "工厂增强"
+			x: 3.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6169C04DF463502F"]
+			description: [
+				"&6末影流体连接覆盖板&r是一种可以放置在机器侧面的覆盖板。"
+				""
+				"当与之交互时，它会打开一个GUI，允许您指定它将与哪个频道交互，即从同一频率的所有其他链接中推送或拉取流体。"
+				""
+				"频率根据一个由8个字符组成的十六进制颜色代码进行区分。您也可以为每个频率添加描述。在GUI的左上角，有一个按钮，点击后可打开一个菜单，其中列出了所有可用频率及其描述。"
+				""
+				"可用频率数量有限，因此请尽量将流体链接覆盖板的数量控制在16,777,216以下。"
+			]
+			hide_dependency_lines: true
+			id: "7C5CE283172CD952"
+			size: 1.5d
+			subtitle: "受够了乱成意大利面一样的线缆?"
+			tasks: [{
+				id: "5F8C10A49B639228"
+				item: "gtceu:ender_fluid_link_cover"
+				type: "item"
+			}]
+			title: "末影流体连接覆盖板"
+			x: 10.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1EBF9D9EADB7C451"]
+			description: [
+				"&6NanoMuscle™ 套装&r是你目前能获得的最佳护甲套装。即使在和平模式下也很有用，因为它能抵消摔落伤害。"
+				""
+				"&e对于不在和平模式下游玩的玩家，&6NanoMuscle™ 套装&e充满电后拥有与&6下界合金盔甲&e相同的护甲值。它的盔甲韧性也更高，每件为 5 而非每件 3。"
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:nanomuscle_helmet"
+				tag: { }
+			}
+			id: "17B9395C7D995286"
+			rewards: [{
+				id: "688724D812C46E78"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "电力服装！"
+			tasks: [
+				{
+					id: "2974A24073D05532"
+					item: {
+						Count: 1
+						id: "gtceu:nanomuscle_helmet"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "399D6F2F537899F2"
+					item: "gtceu:nanomuscle_chestplate"
+					type: "item"
+				}
+				{
+					id: "2A00C78684CD78C6"
+					item: "gtceu:nanomuscle_leggings"
+					type: "item"
+				}
+				{
+					id: "4FB2BEB8132C74BC"
+					item: "gtceu:nanomuscle_boots"
+					type: "item"
+				}
+			]
+			title: "NanoMuscle™ 套装"
+			x: 2.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["417D97D9E3562F45"]
+			description: ["&6电感%r是小型线圈的后续产品，也是您需要的另一种电路元件。为了获得最佳效果，请使用&6镍锌铁氧体&r和&6退火铜&r来制作。但是，根据你首先构建的设置，你可能不需要在贴片版本的基础上制作太多基础版本。"]
+			id: "66E1F1B28E4577B2"
+			shape: "hexagon"
+			tasks: [{
+				id: "794BDECD8EBE2F25"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:inductors"
+					}
+				}
+				title: "任意 #gtceu:capacitors"
+				type: "item"
+			}]
+			title: "电感"
+			x: -2.25d
+			y: 8.5d
+		}
+		{
+			dependencies: ["74935A3553451178"]
+			description: [
+				"&6空喷漆罐&r可以在&3装罐机&r中装入任何颜色的液体染料。装满后，只需右键点击即可给任何可染色的方块（如&6羊毛&r或&bAE2&6电缆&r）上色。另外，罐子也可以装入溶剂，使它们能够给被点击的方块脱色。"
+				""
+				"在给方块染色时按住Shift键，可以一次给多个相连的方块染色！"
+				""
+				"除了可染色的方块外，&bGregTech&r的&6导线&r、&6线缆&r、&6机器&r、&6仓&r和&6总线&r也可以被染色。"
+				""
+				"重要的是，已染色的&bGT&r仓/总线与未染色时的行为不同。染色后，它们会与多方块机器中所有其他相同颜色或未染色的仓/总线共享内容。不同颜色的仓/总线则不会共享内容。当您需要在多方块机器上创建独立的仓/总线“组”时，这一点非常有用，例如在处理不同的程序电路时。"
+			]
+			hide_dependency_lines: true
+			id: "2C7306C74609E995"
+			size: 1.5d
+			subtitle: "不仅仅是上色！"
+			tasks: [{
+				id: "6BE07CD22A1130B1"
+				item: "gtceu:empty_spray_can"
+				type: "item"
+			}]
+			title: "喷漆"
+			x: 10.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5C78349343BA40D7"]
+			description: [
+				"一种更高级的&6单晶硅&r，通过在&6硅&r晶格中掺杂&6磷&r形成。"
+				""
+				"这些在&3电力高炉&r中使用&2坎塔尔&r或更好的线圈制作，并且需要&2氮气&r进行过程。它所需的硅是普通单晶硅的两倍，但在切片时也会产生两倍的&a磷掺杂硅晶圆&f。"
+				""
+				"使用这些掺杂的&a硅晶圆&f可以更高效地制作电路晶圆，但它们也是一些更高级电路晶圆所必需的，这些高级电路晶圆无法刻在基础晶圆上。"
+			]
+			id: "349869EBF2D9FAF1"
+			rewards: [{
+				id: "43A8ED9E9FB6365D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "50CCF15D11C3B693"
+				item: "gtceu:phosphorus_boule"
+				type: "item"
+			}]
+			title: "&2磷掺杂单晶硅"
+			x: -8.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["61AD3760E271B431"]
+			description: [
+				"矿石有多种处理方式，最终你会使用机器产线以特定方式处理矿石，从而优化获得的副产物。你可以在&bEMI&r中查看矿石的&6矿石副产物页面&r：对矿石按 'U' 并切换到副产物标签页，即可查看获得目标副产物所需的处理路线。"
+				""
+				"相关机器如下："
+				""
+				"- &3研磨机&r：将矿石变为&6粉碎矿石&r，将&6粉碎矿石&r变为&6不纯粉末&r，将&6纯净粉碎矿石&r变为&6纯净粉末&r。&eHV&r及以上的研磨机拥有副产物槽位，并有机会从矿石和两种粉碎矿石中获得一整份副产物。"
+				"{@pagebreak}"
+				"- &3洗矿机&r：用&9水&r清洗粉碎矿石，得到纯净粉碎矿石&r，并有机会获得一整份副产物。使用&9蒸馏水&r可加快速度。&2你还可以进行类似炼药锅清洗的简单清洗。速度极快，但不会产出副产物。&r"
+				""
+				"- &3化学浸洗机&r：&2使用过硫酸钠或汞来提纯特定矿石，有机会产出一整份副产物。"
+				""
+				"- &3离心机&r：将纯净或不纯粉末分离为最终材料，有机会获得一整份副产物。"
+				"{@pagebreak}"
+				"- &3电解机&r：消耗电力将化合物分解为单质元素，过程中有时会获得有用的副产物。&2请注意，某些粉末直接熔炼可能比电解更好！&r"
+				""
+				"- &3热力离心机&r：不要与普通离心机混淆。&2现在没那么慢、也没那么耗电了，但依然偏慢且耗电。不过，它有机会产出副产物，而将离心矿石研磨可获得特殊的第三种副产物。"
+				""
+				"- &3筛选机&r：&2从纯净粉碎宝石矿石中筛出高品质宝石，总体产量更高。"
+				""
+				"-&3电磁选矿机&r：从特定矿石中分离出磁性金属，提高其产量。&r"
+			]
+			icon: "gtceu:lv_ore_washer"
+			id: "2B7B623879D6E94A"
+			tasks: [{
+				id: "0B7B0FFB3FEE3F79"
+				type: "checkmark"
+			}]
+			title: "矿石处理机器"
+			x: -1.25d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3E42B4AAA6D2A05B"]
+			description: [
+				"这个&3个人缩小装置&r可以缩放你的大小。"
+				""
+				"把装置拿在手上，用鼠标右键点击并使用按钮指定缩放比例。按住Shift键的同时用鼠标右键点击以激活。"
+				""
+				"非常适用于穿梭在线缆和管道之间！"
+			]
+			id: "114B300F56E48351"
+			shape: "hexagon"
+			tasks: [{
+				id: "17D47466DED091B3"
+				item: {
+					Count: 1
+					id: "shrink:shrinking_device"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+	]
+	title: "基础建设（MV）"
+}

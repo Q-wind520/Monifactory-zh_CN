@@ -1,0 +1,3826 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "scaling_up"
+	group: "18F0ED1F9A002C08"
+	icon: "gtceu:tungsten_steel_ingot"
+	id: "7489B5042AFE2290"
+	order_index: 4
+	quest_links: [
+		{
+			id: "4864F8F7C33860D9"
+			linked_quest: "244F2CC5484A7B21"
+			shape: "hexagon"
+			size: 1.5d
+			x: -12.5d
+			y: -7.25d
+		}
+		{
+			id: "47A998CDEFCF834D"
+			linked_quest: "7E09D4E00BFA4970"
+			shape: "hexagon"
+			x: -10.75d
+			y: -7.25d
+		}
+		{
+			id: "749D2634CA4F7836"
+			linked_quest: "6B908DECFA46C8E0"
+			shape: "hexagon"
+			size: 1.5d
+			x: -6.0d
+			y: -8.25d
+		}
+		{
+			id: "7050009D3BC75483"
+			linked_quest: "39FD6F1076559156"
+			shape: "gear"
+			size: 1.5d
+			x: -1.25d
+			y: -7.25d
+		}
+		{
+			id: "2F8475A98F03F508"
+			linked_quest: "0B8CE3FBF62B099D"
+			shape: "hexagon"
+			x: 2.75d
+			y: -3.25d
+		}
+		{
+			id: "7DE39179D1EA5189"
+			linked_quest: "5672773780EE8267"
+			shape: "hexagon"
+			size: 1.25d
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			id: "7F49F7308AF0F518"
+			linked_quest: "5B9F1EE13E397DEE"
+			shape: "hexagon"
+			size: 2.0d
+			x: -1.25d
+			y: -5.5d
+		}
+		{
+			id: "7891D352106D66FD"
+			linked_quest: "0A9BC922CF76F48A"
+			shape: "hexagon"
+			x: 3.25d
+			y: 5.0d
+		}
+		{
+			id: "1CDC489E37B0D834"
+			linked_quest: "5D0A642048AF909B"
+			shape: "hexagon"
+			x: 4.0d
+			y: 2.75d
+		}
+		{
+			id: "441DC395A05CBC01"
+			linked_quest: "6DC635766CD40FFF"
+			shape: "hexagon"
+			size: 1.25d
+			x: 5.75d
+			y: 2.75d
+		}
+		{
+			id: "3402D483AEEB7A4B"
+			linked_quest: "3115EAF1F70A613E"
+			shape: "hexagon"
+			x: -13.75d
+			y: 8.75d
+		}
+		{
+			id: "5138206A04C3BBCD"
+			linked_quest: "5C78349343BA40D7"
+			shape: "hexagon"
+			x: -12.25d
+			y: 8.75d
+		}
+		{
+			id: "3AD37D413E66BDEE"
+			linked_quest: "56924FC6B029BA0F"
+			x: -1.25d
+			y: -8.75d
+		}
+		{
+			id: "6100D90CF10C7FEC"
+			linked_quest: "399AE4E449872B8A"
+			shape: "hexagon"
+			x: -9.75d
+			y: -5.5d
+		}
+		{
+			id: "78CBAAFFCED49F1C"
+			linked_quest: "1DB3CCC10C0EB1A8"
+			shape: "hexagon"
+			x: -10.75d
+			y: 8.75d
+		}
+		{
+			id: "752245BAE721598C"
+			linked_quest: "53EC3831D66769CA"
+			shape: "hexagon"
+			x: 9.0d
+			y: 3.75d
+		}
+		{
+			id: "207DD39F07E9EAC9"
+			linked_quest: "3DD8D9EEA7189186"
+			shape: "hexagon"
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			id: "01878A313A454D5D"
+			linked_quest: "53C00EA9D9BEE776"
+			shape: "hexagon"
+			size: 2.0d
+			x: -5.75d
+			y: -3.0d
+		}
+		{
+			id: "79E03BBE3F281AD5"
+			linked_quest: "664107ED03A944CD"
+			shape: "hexagon"
+			size: 1.25d
+			x: 5.0d
+			y: 6.5d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["004344AC70AE88F1"]
+			description: ["&6流明精华&r不仅用于扩展工作台，还用于许多其他物品，例如下界之星。"]
+			disable_toast: true
+			id: "588048A00A6250FB"
+			shape: "hexagon"
+			tasks: [{
+				id: "726E5CFBCCB4B99F"
+				item: "extendedcrafting:luminessence"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"67C7895F2722D348"
+				"0B6ACDE565DB7862"
+				"5D5B76387841C3FA"
+				"6D70F91101D8CBB4"
+				"588048A00A6250FB"
+			]
+			description: [
+				"对了，你是可以制造&6下界之星&r的。很酷，不是吗？"
+				""
+				"在这个整合包中，下界之星的需求量是远高于玩家制造凋零农场的。&e制造它们吧，别想着去通过凋零农场获得下界之星。"
+			]
+			id: "00203B07F8A930DA"
+			rewards: [{
+				id: "386F154B1160F203"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "还需要组装！"
+			tasks: [{
+				id: "6D869576B5A06D95"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			title: "可制作的下界之星"
+			x: -9.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["4489F567154BDB09"]
+			description: ["&6&6红石&r，&6硫磺&r，和&6烈焰粉&r制作出&6炽焱粉&r，一种充满强大元素火焰的混合物。"]
+			id: "67C7895F2722D348"
+			rewards: [{
+				id: "3F8BBD3932AB851B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "38C04D2A3FD88FB6"
+				item: "kubejs:pyrotheum_dust"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"58FCAC329B09FEB0"
+				"47A81FADD828772D"
+				"6DBD1492197AC92D"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&6烈焰棒&r 的碎片。使用 &3研磨机&r 可使产量翻倍。"]
+			id: "4489F567154BDB09"
+			rewards: [{
+				id: "1DF5664A05805FA9"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "140B84013154D318"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3FF918B4CF33E8F7"]
+			description: ["&6&6红石&r，&6黑曜石粉&r，和&6岩石粉&r创造了&6地岩粉&r，一种充满了强效元素土的混合物。"]
+			id: "5D5B76387841C3FA"
+			rewards: [{
+				id: "3C2437836E336ECA"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1C703B7BA54A5D6B"
+				item: "kubejs:petrotheum_dust"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"58FCAC329B09FEB0"
+				"47A81FADD828772D"
+				"6DBD1492197AC92D"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&6岩石裂骸&r的碎片。使用&3研磨机&r可使产量翻倍。"]
+			id: "3FF918B4CF33E8F7"
+			rewards: [{
+				id: "29B960A8AF0D34C8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "360CBAF82535EDEB"
+				item: "thermal:basalz_powder"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"67C7895F2722D348"
+				"0B6ACDE565DB7862"
+				"5D5B76387841C3FA"
+				"6D70F91101D8CBB4"
+			]
+			description: ["&6元始魔力尘&r是一种重要的材料。与 &b热力膨胀&r 相关的各种材料都需要它。"]
+			id: "227F448DFCC3E8C3"
+			rewards: [{
+				id: "6CA886F14DF08A57"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "组装！"
+			tasks: [{
+				id: "25D333A97EBBD6A4"
+				item: "kubejs:primal_mana"
+				type: "item"
+			}]
+			x: -5.75d
+			y: 2.75d
+		}
+		{
+			dependencies: ["6F11E32BA70CA38C"]
+			description: ["&6&6红石&r， &6硝石&r，还有&6狂风粉&r可以制作&6空气尘&r，一种充满了强效元素空气的混合物。"]
+			id: "0B6ACDE565DB7862"
+			rewards: [{
+				id: "1A4F7D7DCCD5355D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "404D017870C349C7"
+				item: "kubejs:aerotheum_dust"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"58FCAC329B09FEB0"
+				"47A81FADD828772D"
+				"6DBD1492197AC92D"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&6狂风沙尘&r的碎片。使用&3粉碎机&r可以使产量翻倍。"]
+			id: "6F11E32BA70CA38C"
+			rewards: [{
+				id: "739F3AC195D9D236"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: "thermal:blitz_powder"
+				id: "456DD6FD7A2C49D7"
+				item: "thermal:blitz_powder"
+				type: "item"
+			}]
+			title: "狂风粉"
+			x: -5.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0E419DD2C6D58F49"]
+			description: ["&6&6红石&r、&6雪球&r和&6暴雪粉&r可以制成&6凛冰粉&r，一种蕴含强大寒冰元素的混合物。"]
+			id: "6D70F91101D8CBB4"
+			rewards: [{
+				id: "2DD9462FC699AF14"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "70831A01976A53FC"
+				item: "kubejs:cryotheum_dust"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"58FCAC329B09FEB0"
+				"47A81FADD828772D"
+				"6DBD1492197AC92D"
+			]
+			dependency_requirement: "one_completed"
+			description: ["来自&6暴雪立方&r的碎片。使用&3研磨机&r可以使产量翻倍。"]
+			id: "0E419DD2C6D58F49"
+			rewards: [{
+				id: "2A2BD2E24C11417C"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "15FD650C7B772E55"
+				item: "thermal:blizz_powder"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"0006FEA1843FEA0A"
+				"5BE3E37772FAF6CB"
+			]
+			description: ["&6炽焱粉&r 可以用 &6烈焰粉&r 制作，您已经拥有制作方法。使用它来制作 &a热力元素数据模型&r。然后可以用热力元素预测产物制作其余的粉末。"]
+			hide_until_deps_visible: true
+			icon: "hostilenetworks:blank_data_model"
+			id: "47A81FADD828772D"
+			optional: true
+			rewards: [{
+				id: "76C5C1CA73A3AB1B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "替代路线"
+			tasks: [{
+				id: "28D34F773FBF78A8"
+				type: "checkmark"
+			}]
+			title: "&9神经网络"
+			x: -9.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["476F71CC0B0AC2A4"]
+			description: ["&9元素还原液&r是困难模式中早期生产&6热力元素粉&r的主要方法，但在普通模式中也有一些用途。"]
+			icon: "gtceu:elemental_reduction_fluid_bucket"
+			id: "58FCAC329B09FEB0"
+			rewards: [{
+				id: "6CB97C9998423632"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "756E0F6D89C5EAF0"
+					item: "gtceu:elemental_reduction_fluid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2CD24A37A4A4E6DE"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "元素还原液"
+			x: -5.75d
+			y: 6.25d
+		}
+		{
+			dependencies: ["517A89E954C7EA74"]
+			description: [
+				"&2 氢氟酸是由氢和氟混合而成的高危酸。它用于生产聚四氟乙烯，以及用于铀和硅岩加工。"
+				""
+				"氟的最佳获取途径是通过微型采掘机采掘任务中的黄玉或氟碳镧铈矿石加工，以及加工可再生的&9深板岩（深板岩粉离心-黑云母粉电解-氟）。"
+			]
+			icon: "gtceu:hydrofluoric_acid_bucket"
+			id: "476F71CC0B0AC2A4"
+			rewards: [{
+				id: "7CAFCC053CC1526A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					icon: "gtceu:hydrofluoric_acid_bucket"
+					id: "410F772752989787"
+					item: "gtceu:hydrofluoric_acid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "38AAD2B4B4F01DCD"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2氢氟酸"
+			x: -8.75d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"0874A0191325CFDB"
+				"227F448DFCC3E8C3"
+			]
+			description: [
+				"将&6钛&r与&6元始魔力尘&r混合会产生&6蕴魔秘银粉&r。这可以在配备&6坎塔尔合金线圈&r或更好的&3电炉中冶炼成锭。"
+				""
+				"秘银可用于制作多种实用工具，例如&6ME无限水元件&r和&6ME无限圆石元件&r。"
+			]
+			id: "3E12862AD553EB8A"
+			rewards: [{
+				id: "35630B1716A6DAEA"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4BA139CAD2C74A24"
+				item: "gtceu:mythril_ingot"
+				type: "item"
+			}]
+			x: -5.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["441E5CDAD5007906"]
+			description: [
+				"&6金红石&r、&6碳&r和&9氯&r可以发生化学反应形成&9四氯化钛&r。"
+				""
+				"这种液体是金属 &6钛&r 的前体，同样是卤化钛，可用于催化各种聚合物反应（如塑料）以获得更高的产量。"
+			]
+			icon: "gtceu:titanium_tetrachloride_bucket"
+			id: "5BE9EDB88D656840"
+			rewards: [{
+				id: "71343BFD7B180C0A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "55E406D669A95D6A"
+					item: "gtceu:titanium_tetrachloride_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6EF18668229EDB33"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "四氯化钛"
+			x: -7.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["5BE9EDB88D656840"]
+			description: [
+				"在&3电力高炉&r中将&9四氯化钛&r与&6镁粉&r一起煅烧（近似于Kroll工艺），就能获得第一个&6钛&r。 "
+				""
+				"这个过程是一个循环，因此如果你处理得当，它不会花费你任何资源（除了 &6金红石&r）。"
+				""
+				"不幸的是，它非常热。您需要在 &3真空冷冻机&r 中冷却它才能使用。"
+				""
+				"如果您还没有搭建或想要改进，使用AE物流是除LaserIO和GT管道外的另一种方法。只需在真空冷冻机的输入总线上放置ME标签存储总线，并且在其中输入“forge：hot_ingots”，最后将优先级设置的高些。这样就可以接受进入系统的任何新热锭，而无需使用网络。"
+				""
+				"它还顺便消除了对专门用于冷却热锭的单独样板的需求。"
+			]
+			icon: "gtceu:hot_titanium_ingot"
+			id: "15372CBC9F2EA9BC"
+			rewards: [{
+				id: "0EEE8E7CD495E61E"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "41C8D4CA16D237DC"
+				type: "checkmark"
+			}]
+			title: "热钛"
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"15372CBC9F2EA9BC"
+				"3000798ACA51BFDC"
+			]
+			description: [
+				"制作筷子（？）的完美材料。"
+				""
+				"也是 超高压（EV） 级的材料。"
+			]
+			id: "0874A0191325CFDB"
+			rewards: [{
+				id: "61701B06472AFA90"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "52DA77396FBEFC90"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			title: "钛"
+			x: -5.75d
+			y: -0.25d
+		}
+		{
+			dependencies: ["78DCEF2FF2E1AC8C"]
+			description: [
+				"&6金红石&r 是一种 &6钛&r 的化合物，可在 &6钛铁矿&r 和 &6铝土矿&r 中发现，这两种矿石在末地中罕见地生成。"
+				""
+				"&6&r月球和其他行星上可能存在大量钛铁矿和铝土矿，或者也可以从&3微型采掘机&r中获取。"
+			]
+			id: "441E5CDAD5007906"
+			rewards: [{
+				id: "1A24B071CD779CC6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "408AF0E440D9B9AB"
+				item: "gtceu:rutile_dust"
+				type: "item"
+			}]
+			title: "早期金红石"
+			x: -7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["15E34DEC491FAB81"]
+			description: ["您需要一个&3HV化学反应器&r来加工&6钛&r。"]
+			id: "78DCEF2FF2E1AC8C"
+			rewards: [{
+				id: "7DC26BD00EC30EF0"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3ABC2F0DA299750C"
+				item: "gtceu:hv_chemical_reactor"
+				type: "item"
+			}]
+			title: "HV化学反应釜"
+			x: -7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["476F71CC0B0AC2A4"]
+			description: [
+				"&2聚四氟乙烯是由碳和氟制成的聚合物。"
+				""
+				"&2这种聚合物主要用于制造大型化学反应釜。IV和LuV机器也需要这种聚合物，在某些情况下可以替换它以提高产量。"
+			]
+			icon: "gtceu:polytetrafluoroethylene_bucket"
+			id: "0143E903317263D4"
+			rewards: [{
+				id: "7B765F0CA1B23968"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3243A3CE807A3DC1"
+					item: "gtceu:polytetrafluoroethylene_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7F0D2A9B85C1905F"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2聚四氟乙烯"
+			x: -5.75d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"53C00EA9D9BEE776"
+				"399AE4E449872B8A"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"将大量需要&6氡&r。"
+				""
+				"你可以通过以下两种方式获得它：一是从&6二阶微型采掘机&r采掘任务中以&6氡盐&r的形式获得；二是在&3蒸馏塔&r上使用两个&5EV&6能源仓&r来蒸馏&6液态末影空气&r，以运行&9IV&r配方。"
+				""
+				"稍后，将有可能使用&b格雷科技&3核聚变反应堆&r制造氡。"
+			]
+			icon: "gtceu:radon_bucket"
+			id: "49D33146A1F417E8"
+			rewards: [{
+				id: "25D8F3FDB3D8A0D6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "229C13A334082C92"
+					item: "gtceu:radon_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "56DF519F24A3F11B"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2氡"
+			x: -5.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["49D33146A1F417E8"]
+			description: ["你需要一个HV或更高等级的&3&a化学浸洗器&f&r来制作。配方相当慢，所以制作你能制作的最高等级的&a化学浸洗器&f并且考虑使用多个机器并行制作这个配方。"]
+			id: "11154356854B64DA"
+			rewards: [{
+				id: "3BB23BE4C21AB7BD"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "当&6末影之眼&r还不够吓人。"
+			tasks: [{
+				id: "0F943E48FD2BF651"
+				item: "gtceu:quantum_eye"
+				type: "item"
+			}]
+			x: -3.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1DB3CCC10C0EB1A8"]
+			description: [
+				"&6镍铬合金&r是可用的第三种线圈材料，可以将你的电力高炉的工作温度提升至3600K，从而处理更高级的材料。"
+				""
+				"请注意，制作它们需要一个&6HV&r&3组装机&r。每种线圈等级都需要相应等级的组装机——我们不会再提醒你这一点。"
+				""
+				"&93600K&r现在也足够热，可以为1800K及以下的配方提供一次&9100%效率的超频&r。这意味着一次超频将提供&94倍速度&r，而不是通常的&92倍&r。实际上，通过一次超频，你将获得额外的2倍速度提升。 "
+				""
+				"这意味着&e铝&r的氮气加速配方在HV下将从大约&e7秒&r缩短到&e3秒&r。一旦你将电力高炉升级到EV电源，&6不锈钢锭&r将从大约&e37秒&r缩短到&e9秒&r！一旦你能负担得起，将生产这些材料的电力高炉升级到&6镍铬合金&r是非常值得的。 "
+				""
+				"后续的线圈也会提供类似的加成。此外，随着电压等级每高于MV一级，电力高炉的温度将增加&9100K&r，这可能会对未来的材料产生影响。"
+			]
+			id: "28263004814F0F64"
+			rewards: [{
+				id: "02A444D4E7FC7D2C"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				count: 16L
+				id: "771DAE6E383B0605"
+				item: "gtceu:nichrome_coil_block"
+				type: "item"
+			}]
+			title: "&2镍铬合金线圈方块"
+			x: -9.25d
+			y: 8.75d
+		}
+		{
+			dependencies: ["7E09D4E00BFA4970"]
+			description: [
+				"&3真空冷冻机&r主要用于冷却&6热锭&r。"
+				""
+				"它还能够将空气冷冻成液态，并制造超导体。"
+				""
+				"你至少需要一个能源仓、一个输入总线、一个输出总线、一个维护仓，以及21个&e铝制防冻机械方块&r来组成处理热锭的多方块机器。"
+				""
+				"如果你想处理流体，&a减去&f两个外壳，并用流体输入仓和流体输出仓代替它们。"
+				""
+				"除了控制器的放置位置，通常仓/总线可以放在任何地方。使用&bEMI&r中的建筑指南，可以从控制器块中唤醒。"
+			]
+			icon: "gtceu:vacuum_freezer"
+			id: "3000798ACA51BFDC"
+			rewards: [{
+				id: "219281A5FEE8A69B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "00BC07CA2824F6C0"
+					item: "gtceu:vacuum_freezer"
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "031D8A22AAFE1B3E"
+					item: "gtceu:frostproof_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "23845830830BCF9E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "42D43C71C08BF962"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "225C49AF7F59064D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "453A00FCB7204DE8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -10.75d
+			y: -0.25d
+		}
+		{
+			dependencies: ["77CEA89E47BB3B7A"]
+			description: [
+				"你将需要大量各种&a稀有气体&f，因此你应该实现自动化生产并持续运行。 "
+				""
+				"&2在液化后，主世界的空气产生氦气和氩气；下界的空气产生氦-3和氖气；末地的空气产生氦气、氪气、氙气和氡气。"
+				""
+				"某些&a稀有气体&f(以及氮气)也可以加速电力高炉的处理速度。"
+			]
+			icon: "gtceu:argon_bucket"
+			id: "4C475D22CC95EB93"
+			rewards: [{
+				id: "5BE67701C3604EA5"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "32ABC9C584E278E7"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:helium_bucket"
+								}
+								{
+									Count: 1b
+									id: "gtceu:argon_bucket"
+								}
+								{
+									Count: 1b
+									id: "gtceu:krypton_bucket"
+								}
+								{
+									Count: 1b
+									id: "gtceu:xenon_bucket"
+								}
+								{
+									Count: 1b
+									id: "gtceu:radon_bucket"
+								}
+							]
+						}
+					}
+					optional_task: true
+					title: "任意稀有气体桶"
+					type: "item"
+				}
+				{
+					id: "52C9E6D39D3A0B8E"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2稀有气体"
+			x: -13.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"2DCD08F30EC049D1"
+				"3000798ACA51BFDC"
+			]
+			description: [
+				"&9空气&r可以送入&3真空冷冻机&r将其转化为&9液态空气&r。"
+				""
+				"&9液态空气&r可以送入&2蒸馏塔&r将其分解成各种成分。"
+				""
+				"&2液态下界空气和液态末地空气也提供不同的有用成分。"
+			]
+			icon: "gtceu:liquid_air_bucket"
+			id: "77CEA89E47BB3B7A"
+			rewards: [{
+				id: "7EA237F4D10FCC5D"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "42AC56FDBA8442EE"
+					item: "gtceu:liquid_air_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0C34F182662A1AB7"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2蒸馏&a液态空气&f"
+			x: -13.0d
+			y: -0.25d
+		}
+		{
+			dependencies: ["15E34DEC491FAB81"]
+			description: [
+				"注意：此任务接受LV/MV/HV/EV &3集气器室&r。"
+				""
+				"&3集气室&r将以不错的速度吸收空气，前提是顶部没有被阻挡。收集的空气会通过输出面自动输出到相邻的储罐中。"
+				""
+				"&2集气室在下界和末地分别收集下界空气和末地空气，它们产生不同的产品。确保为所在维度设置正确的电路配置。&r"
+				""
+				"IV+的空气收集器不属于此任务，与英语命名不同的是，汉化名依旧是XX集气室。"
+			]
+			id: "2DCD08F30EC049D1"
+			rewards: [{
+				id: "71A3B40C98FC222D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7FC04E0CB9796A66"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_gas_collector"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_gas_collector"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_gas_collector"
+							}
+							{
+								Count: 1b
+								id: "gtceu:ev_gas_collector"
+							}
+						]
+					}
+				}
+				title: "任意气体容器"
+				type: "item"
+			}]
+			title: "&2基础空气收集"
+			x: -13.0d
+			y: -2.75d
+		}
+		{
+			dependencies: [
+				"27CE1D6B9683755F"
+				"77CEA89E47BB3B7A"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&9氮气&r占据了大气中的78%。正因为如此，在经过最初的几个&9液态空气&r处理步骤后，你可能会拥有比你想象中更多的氮气。"
+				""
+				"如果你是通过离心空气来到这里的，那么到达这个点可能会花费你更长的时间。"
+				""
+				"即便如此，除非你已经确保了非常大的储备量，否则不要将其浪费。存储成本低廉，而氮气在许多重要的事情中用量较大，其中一项你很快就会需要。"
+			]
+			icon: "gtceu:nitrogen_bucket"
+			id: "6203088E30E34B45"
+			rewards: [{
+				id: "75223C7CF65CA6A8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2F60FFACB0B47C9F"
+					item: "gtceu:nitrogen_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1C09298892C632ED"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2氮气"
+			x: -14.5d
+			y: -0.25d
+		}
+		{
+			dependencies: ["2DCD08F30EC049D1"]
+			description: [
+				"注意：此任务接受LV/MV/HV 离心机。"
+				""
+				"离心空气是在你在&3液态空气分馏&r之前获取&9氮气&r的可靠方法。"
+			]
+			icon: "gtceu:lv_centrifuge"
+			id: "27CE1D6B9683755F"
+			rewards: [{
+				id: "1452768E6BEFA7DD"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2415BC74E202A3D1"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_centrifuge"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_centrifuge"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_centrifuge"
+							}
+						]
+					}
+				}
+				title: "离心机"
+				type: "item"
+			}]
+			title: "离心空气"
+			x: -14.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["3E51686E2DBD380F"]
+			description: [
+				"&9二氧化氮&r、&9氧气&r和&9水&r将生成&9硝酸&r，这是你化学之旅的下一步。"
+				""
+				"&9二氧化氮&r可以通过&9一氧化氮&r和&9氧气&r的简单组合制成，或者使用&3大型化学反应釜&r完全跳过这一步骤。&r"
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:nitric_acid_bucket"
+			id: "595F205B551A53C9"
+			rewards: [{
+				count: 2
+				id: "39FA46859D2FA9B6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "别让环保局抓到你制造这些东西。"
+			tasks: [
+				{
+					id: "73779F75B9CA3B06"
+					item: "gtceu:nitric_acid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6CFC10641179186D"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "硝酸"
+			x: 9.75d
+			y: -1.75d
+		}
+		{
+			dependencies: ["5357A16B5BF62C96"]
+			description: [
+				"有几种方法可以获得&9乙酸&r……最简单的方法是将&9氧气&r、&9氢气&r和&6碳&r结合起来，但其他几种方法中的一种可能更吸引你，特别是如果你有一个&3蒸馏塔&r。"
+				""
+				"查看&bEMI&r以了解各种选项。"
+			]
+			icon: "gtceu:acetic_acid_bucket"
+			id: "5FF33EF493DB7E01"
+			rewards: [{
+				id: "05B6976952CDA31F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "32FEE3B58C918C4A"
+					item: "gtceu:acetic_acid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "512BE947AFB06A80"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "乙酸"
+			x: 13.25d
+			y: -3.25d
+		}
+		{
+			dependencies: ["5FF33EF493DB7E01"]
+			description: [
+				"&9乙酸&r 和 &9硫酸&r 生成 &9乙烯酮&r。"
+				""
+				"或者您可以加热 &9丙酮&r，或者使用其他几种方法。查看 &bEMI&r 了解各种选项。"
+			]
+			icon: "gtceu:ethenone_bucket"
+			id: "51F895647CB242F1"
+			rewards: [{
+				id: "4F3636FD998B7A2C"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "07AB0C8153AB8153"
+					item: "gtceu:ethenone_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "370700662A7102A8"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "乙烯酮"
+			x: 13.25d
+			y: -1.75d
+		}
+		{
+			dependencies: [
+				"51F895647CB242F1"
+				"595F205B551A53C9"
+			]
+			description: [
+				"这种助剂将使我们的柴油燃料更上一层楼。"
+				""
+				"将 &9硝酸&r 和 &9乙烯酮&r 在 &3化学反应釜&r 中混合，制成 &9四硝基甲烷&r。"
+				""
+				"在新添加的路线中，您还可以在 &3化学反应釜&r 中混合 &9硝酸&r 和 &9乙酸甲酯&r。"
+			]
+			icon: "gtceu:tetranitromethane_bucket"
+			id: "16EACCF9B4FA89B3"
+			rewards: [{
+				id: "6E9E23E1E73B28F8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "673BEB0E2F9992E8"
+					item: "gtceu:tetranitromethane_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "21E63B60CA97F1F9"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "四硝基甲烷"
+			x: 11.5d
+			y: -1.75d
+		}
+		{
+			dependencies: ["48E83C38B37DFEE6"]
+			description: [
+				"石化工业是与石油有关的有机化学，也称为&9石化&r。"
+				""
+				"&b&d格雷科技&f&r的石化工业可能一开始看起来令人望而生畏，因为有大量的化学品和处理选项，但实际上比你想象的要容易上手。"
+				"{@pagebreak}"
+				"石油是起点，可以在&a主世界&f中从有限的自然油井中抽取，也可以从&e油砂矿石&r和&e&a灵魂沙&f&r中再生，或者直接从&3流体钻机&r中以液体形式获取。"
+				""
+				"&2流体钻机还可以根据流体矿脉采集原油、重油和轻油。这四种油在蒸馏时会产生不同的比例，因此最适合你的油取决于你的具体情况。&r "
+				"{@pagebreak}"
+				"首先蒸馏石油。这将产生&9含硫重燃油&r、&9含硫轻燃油&r、&9含硫石脑油&r和/或&9含硫炼油气&r。"
+				""
+				"这些都需要在&3化学反应釜&f中使用&9氢气&r进行加氢脱硫，从而产生非硫化版本。"
+				"{@pagebreak}"
+				"所有这些产物都很有用，所以你需要考虑如何存储这些多样且大量的流体。"
+				""
+				"接下来的任务将引导你了解石化工业的基础知识。一旦你掌握了这些，就可以自由探索更深层次的内容。"
+			]
+			icon: "gtceu:oil_bucket"
+			id: "6D434F3B0E720A5A"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1815999D66C3206E"
+					item: "gtceu:oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "11965D5CFFF1F0EE"
+					item: "gtceu:oil_heavy_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1B2995D1E1AC363E"
+					item: "gtceu:oil_medium_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6E6CE2A79EB83580"
+					item: "gtceu:oil_light_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "365BCE97D7BB1075"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "掌握石油化工"
+			x: 11.5d
+			y: -8.75d
+		}
+		{
+			dependencies: [
+				"0E20199737DFE4AC"
+				"1F2E76FA4B2C2E84"
+			]
+			description: [
+				"&9柴油&r是&9轻燃料&r和&9重燃料&r的混合物。"
+				""
+				"主要用途是制造&2高十六烷值柴油&r，您需要大量储存这些柴油，以便以后生产&6寒触合金&r。&2或者，&6汽油&2也可用于该目的，之后可将其升级为&6高辛烷值汽油&2和&6吉恩汽油&r。"
+				""
+				"&2如果你正从原油生产柴油，&6蒸馏塔&2在分离原油时的能效与单方块蒸馏室相同，同时还能产出有用的副产物。如果你还没有使用，建议尽快用上。"
+			]
+			icon: "gtceu:diesel_bucket"
+			id: "74EDAE84246C7228"
+			rewards: [{
+				id: "19B21A629B488588"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4FE2BF6F06A4D9BF"
+					item: "gtceu:diesel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "44C9958B26BAB9CC"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "柴油"
+			x: 11.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6D434F3B0E720A5A"]
+			description: [
+				"&2&a轻燃油&f的蒸馏产物现在更有用，它是高辛烷值汽油的唯一辛烷来源。"
+				"而且如果你选择生产柴油，你生产的&a轻燃油&f仍有很大一部分要用于柴油生产。"
+			]
+			icon: "gtceu:light_fuel_bucket"
+			id: "0E20199737DFE4AC"
+			rewards: [{
+				id: "7FB47FCB7F1894ED"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "76BE3671F88639AD"
+					item: "gtceu:light_fuel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "63AF565D3B78C9F7"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "轻燃油"
+			x: 9.75d
+			y: -6.75d
+		}
+		{
+			dependencies: ["6D434F3B0E720A5A"]
+			description: ["&9重燃油&r 与 &9轻燃油&r 混合制作 &9柴油&r。"]
+			icon: "gtceu:heavy_fuel_bucket"
+			id: "1F2E76FA4B2C2E84"
+			rewards: [{
+				id: "643B3A9C2025408C"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7D024FBCBF0F1DDB"
+					item: "gtceu:heavy_fuel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "29D112F427E97FCA"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "重燃油"
+			x: 11.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["6D434F3B0E720A5A"]
+			description: [
+				"&9硫化氢&r是加氢脱硫的副产品。&2它也可以通过蒸馏液态下界空气获得。&r"
+				""
+				"与&6氧气&r的简单化学反应可以将其重新加工成有用的&9硫酸&r，或者可以通过电解回收&9氢气&r。"
+			]
+			icon: "gtceu:hydrogen_sulfide_bucket"
+			id: "6FE459376BF7ABBA"
+			rewards: [{
+				id: "27A2A4E427EC919F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4E6B5549E5808764"
+					item: "gtceu:hydrogen_sulfide_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4B775DCD6941A4CF"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2硫化氢"
+			x: 13.25d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6D434F3B0E720A5A"]
+			description: [
+				"与其他石油产物一样，&9含硫炼油气&r 或 &2天然气&r 在一个 &3化学反应器&r 中使用 &9氢气&r 加氢脱硫为 &9炼油气&r。"
+				""
+				"炼油气可以裂解并进一步蒸馏其成分，但它也可用作 &3燃气轮机&r 的燃料。虽然它可以直接燃烧，但离心炼油气会产生 &9LPG&r（液化石油气），这是燃气轮机的理想燃料；以及 &9甲烷&r，这是一种有潜力的（次优的）涡轮机燃料，但也可用于各种化学反应。"
+			]
+			icon: "gtceu:refinery_gas_bucket"
+			id: "2396EF225839C65D"
+			rewards: [{
+				id: "70073E9059FEF2F4"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7F5D3D54B145AE62"
+					item: "gtceu:refinery_gas_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "36340115B3BCC255"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2炼油气"
+			x: 13.25d
+			y: -6.75d
+		}
+		{
+			dependencies: ["6D434F3B0E720A5A"]
+			description: [
+				"&9石脑油&r 最适合用于其成分的蒸汽裂解和蒸馏或者&6汽油&r的生产。"
+				""
+				"值得注意的是，它包含 &9轻度燃料&r 和 &9重度燃料&r，用于制造更多的 &9柴油&r，以及许多其他用于各种用途的有用化学品。"
+			]
+			icon: "gtceu:naphtha_bucket"
+			id: "04BDE09518C184E4"
+			rewards: [{
+				id: "388AF4AD8543E77D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "65EB9C1F38F1D80B"
+					item: "gtceu:naphtha_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5BDEB9CBC2C49CAF"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "石脑油"
+			x: 9.75d
+			y: -8.75d
+		}
+		{
+			dependencies: ["0143E903317263D4"]
+			description: [
+				"&2大型化学反应釜 （LCR） 是一个多方块化学反应器，可以有更多的输入/输出槽。&r"
+				""
+				"&3LCR&r 还可以执行一些独特的反应，允许您将多个常规 &3化学反应器&r 的步骤合并为 &6单步&r，例如："
+				"- &a四氟乙烯&r"
+				"- &a二氧化氮&r"
+				"- &a硫酸&r"
+				"- &a环氧氯丙烷&r，需要…"
+				"- &a环氧树脂&r"
+				""
+				"执行一些配方也需要 &3LCR&r，例如 &a粗汽油&r 生产和 &a聚苯并咪唑&r。"
+				""
+				"其他任何可以在普通的 &9化学反应釜&r 中完成的配方，以及某些 &9混合器&r 配方，也可以在 &3LCR&r 中完成。"
+				""
+				"在&3LCR&r中所有的&9超频&r效率&r&r为&6100%，每次超频将使速度&r增加4倍，而不是2倍。这种超频被称之为无损超频。"
+			]
+			icon: "gtceu:large_chemical_reactor"
+			id: "21B16C005E9E3B0E"
+			rewards: [{
+				count: 2
+				id: "4D5C5770FD6B48D0"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "3BF3E9B84CD1E41A"
+					item: "gtceu:large_chemical_reactor"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "01BC2A4FA1A35088"
+					item: "gtceu:inert_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6E87BEEC10CA1366"
+					item: "gtceu:ptfe_pipe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2F1EA4DBA0F1AB0A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:heating_coil"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "37887F0566785330"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "145EE4395CE04F02"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "712400E527F1FF3B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1183DBEA9D844DED"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1A741C0D8AA27D32"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6C8A751C48E6EBBC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2大型化学反应釜"
+			x: -2.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["21B16C005E9E3B0E"]
+			description: [
+				"&2汽油是一种强大的燃烧燃料，每mb液体产生1600EU。它也可以在寒触合金生产中替代十六烷增强柴油。"
+				""
+				"汽油由以下成分组成："
+				"-16份石脑油"
+				"-2份炼油气"
+				"-2份甲苯"
+				"-1份甲醇"
+				"-1份丙酮"
+				""
+				"为了最大限度地利用，请在液氧助燃的极限内燃引擎中使用它。"
+			]
+			icon: "gtceu:gasoline_bucket"
+			id: "4C76017864258EA9"
+			rewards: [{
+				id: "75650BCA363714AB"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6E1239406B0E8A94"
+					item: "gtceu:gasoline_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "649102C9E206A098"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2汽油"
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4C76017864258EA9"]
+			description: [
+				"&6高辛烷值汽油&r&2是一种更强大的燃料，每mB燃料产生3200 EU。它也可以用于Cryolobus生产，燃料消耗比使用高十六烷值柴油或普通汽油少75%。代价是您必须为此设置非常复杂的处理线。&r"
+				""
+				"要将汽油提炼为高辛烷值汽油，您需要："
+				"- 20单元汽油"
+				"- 2单元辛烷（C8H18）"
+				"- 2单元氧化亚氮（N2O）"
+				"- 1单元甲苯（C7H8）"
+				"- 1单元乙基叔丁基醚（C6H14O）"
+				""
+				"为了最大限度地利用它，请让它在带有液氧的极限燃油引擎中运行。"
+			]
+			icon: "gtceu:high_octane_gasoline_bucket"
+			id: "2CC50101A39EA2C0"
+			rewards: [{
+				id: "18AB98476104E3CE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5C57B3D8A0E38AB2"
+					item: "gtceu:high_octane_gasoline_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3AA4DB0A68D5C588"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2高辛烷值汽油"
+			x: 0.25d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"2FFEE746B0ECA2D8"
+				"78EB8574A67B10D4"
+			]
+			description: [
+				"生产&9生物柴油&r的反应也是&9甘油&r的唯一来源，而甘油是制造&9环氧氯丙烷&r的简便方法，而&9环氧氯丙烷&r是&9环氧树脂&r的重要成分。"
+				""
+				"&9甘油&r 还用于生产&9硝酸甘油&r，这是制造&6炸药&r 的重要步骤，稍后可在&3聚爆压缩机&r 中使用。"
+				""
+				"即使您全力投入环氧树脂的石油化学生产，您最终也可能会通过生产甘油而得到一些生物柴油，除非您使用&6TNT&r。"
+				""
+				"生物柴油可用于发电，但最好将其转化为&2高十六烷值柴油&r。"
+			]
+			icon: "gtceu:bio_diesel_bucket"
+			id: "502AB887CB316377"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "367E9D27A7C7F256"
+					item: "gtceu:bio_diesel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "63D3DA5D05F712B5"
+					item: "gtceu:glycerol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "55C220937726D83D"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "生物柴油和甘油"
+			x: 9.75d
+			y: -3.25d
+		}
+		{
+			dependencies: ["517A89E954C7EA74"]
+			description: [
+				"&6氢氧化钠&r是一种强碱，也是&6生物柴油&r和其他反应的一种原料。"
+				""
+				"最初的来源是在&3电解槽&r中电解&6盐水&r——这也是&6氯&r的很好的来源。你可以通过混合&6盐&r和&6水&r来获得盐水，也可以通过溶解&6恶魂之泪&r来获得，或者从盐水流体矿脉中钻取盐水，这种矿脉只在海洋上产生。"
+				""
+				"或者，你可以在化学反应釜中将&6钠&r和&6水&r混合。"
+			]
+			id: "2FFEE746B0ECA2D8"
+			rewards: [{
+				id: "77DAA0DE7114952F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3DA4431E1896AE38"
+				item: "gtceu:sodium_hydroxide_dust"
+				type: "item"
+			}]
+			x: 9.25d
+			y: -5.0d
+		}
+		{
+			dependencies: ["038D06BCA022C1BF"]
+			description: [
+				"在制作通过提取种子或鱼类制成的&9生物柴油&r的过程中，您将需要&9种子油&r或&9鱼油&r。"
+				""
+				"获得种子的最简单方法是使用&9温室&r。"
+				""
+				"获取鱼最简单的方法是使用&a格雷科技捕鱼机&r。如果你在玩普通模式，也可以选择使用&b敌对神经网络&r的&a守卫者模型&r。"
+				""
+				"两者都是可行的，所以最终取决于你。"
+			]
+			icon: "gtceu:fish_oil_bucket"
+			id: "78EB8574A67B10D4"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7643AD091F86BD96"
+					item: "gtceu:fish_oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "66A2F2EA875FFF16"
+					item: "gtceu:seed_oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0FBE66675FF8113F"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&9生物柴油原料"
+			x: 10.25d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"502AB887CB316377"
+				"2EFC9DDA09527638"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"一种无色液体，带有刺鼻的类似大蒜的气味。它在 &9环氧树脂&r 的生产中是必需的。"
+				""
+				"&2您可以使用大型化学反应釜跳过制作这一步。"
+			]
+			icon: "gtceu:epichlorohydrin_bucket"
+			id: "7174484A926682F3"
+			rewards: [{
+				count: 2
+				id: "66BDFCA2BC6CD3F8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "79AA407B90ECD8DC"
+					item: "gtceu:epichlorohydrin_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "19D16D07AD508439"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2环氧氯丙烷"
+			x: 8.0d
+			y: -3.25d
+		}
+		{
+			dependencies: ["7174484A926682F3"]
+			description: [
+				"&r双酚A可以通过石油化工蒸馏产物生产，或者通过将&3热解炉&r中的&9木炭副产品&r蒸馏成有用的成分来获得。此外，你也可以通过&6煤&r热解获得&9苯酚&r。&9发酵生物质&r也很有用，因为它提供了许多有用的产物。"
+				""
+				"&2使用大型化学反应器，你可以跳过环氧树脂生产线中的两个步骤。"
+			]
+			icon: "gtceu:epoxy_bucket"
+			id: "58A9F4F2BEDB1B96"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "30618007E2FC134F"
+					item: "gtceu:epoxy_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "333472FD94C53B6B"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2环氧树脂生产"
+			x: 6.25d
+			y: -3.25d
+		}
+		{
+			dependencies: ["04BDE09518C184E4"]
+			description: [
+				"&2只有在使用普通化学反应器时才需要这一步。如果你使用大型化学反应器，就跳过烯丙基氯吧。"
+				""
+				"&9烯丙基氯&r为&9环氧树脂&r提供了另一种生产&9环氧氯丙烷&r的方法。"
+				""
+				"&9氯&r和&9丙烯&r反应生成氯丙烯。丙烯是在&3蒸馏塔&r中从各种裂解石油产品（如&9蒸汽裂解石脑油&r）中蒸馏出来的。"
+			]
+			icon: "gtceu:allyl_chloride_bucket"
+			id: "2EFC9DDA09527638"
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2C81A045D91C55AA"
+					item: "gtceu:allyl_chloride_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "145A12C5AFB81CD4"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "烯丙基氯"
+			x: 8.0d
+			y: -6.75d
+		}
+		{
+			dependencies: ["58A9F4F2BEDB1B96"]
+			description: [
+				"最后，&6环氧树脂基板&r。"
+				""
+				"这些可以制成高级电路的基板。"
+			]
+			id: "26ECEC06CCAB3E56"
+			rewards: [{
+				id: "680E81B7AA6684B1"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "40BF356B8738C0AC"
+				item: "gtceu:epoxy_plate"
+				type: "item"
+			}]
+			title: "环氧树脂"
+			x: 4.5d
+			y: -3.25d
+		}
+		{
+			dependencies: [
+				"28263004814F0F64"
+				"53C00EA9D9BEE776"
+			]
+			description: [
+				"&6钨&r是一种需要&5EV&3电解机、&2化学浸洗机&r和至少配备&6镍铬合金线圈&r的&3电力高炉&r的材料。"
+				""
+				"目前，钨只能从&6白钨矿粉&r或&6黑钨矿粉&r中提炼。它们以矿石形式来自二级微型采矿机（T2MM）任务。另外两种钨矿石——&6钨酸盐&r和&6钨铅矿&r——需要&9IV&r的化学浸洗机。"
+				""
+				"这些粉需要先&2在盐酸中浸泡以制得钨酸，然后进行电解&r以获得钨，接着需要在电力高炉中冶炼成钨锭。"
+				""
+				"你最初获得的钨应当用于制作&6RTM线圈&r。"
+			]
+			icon: "gtceu:tungsten_dust"
+			id: "3B3F46345D39CAE2"
+			rewards: [{
+				id: "56277B0B269AC0D5"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6062E6C36F2DF938"
+					item: "gtceu:scheelite_dust"
+					type: "item"
+				}
+				{
+					id: "16DAA041787CE890"
+					item: "gtceu:wolframite_dust"
+					type: "item"
+				}
+				{
+					id: "5B04A772005B3D99"
+					item: "gtceu:tungsten_dust"
+					type: "item"
+				}
+			]
+			title: "&2钨"
+			x: 4.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["6DC635766CD40FFF"]
+			description: [
+				"一种由等量的&e钨&r和&e&a碳粉&f&r组成的合金。"
+				""
+				"&6碳化钨&r 是一种非常致密、坚固且耐热的材料，有很多种用途。用碳化钨制作的工具拥有非常快的挖掘速度。"
+			]
+			id: "14F1FF4656693711"
+			rewards: [{
+				id: "2B2A8D6D88EBB4BE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B886CA87892FBE7"
+				item: "gtceu:tungsten_carbide_ingot"
+				type: "item"
+			}]
+			title: "碳化钨"
+			x: 5.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["14F1FF4656693711"]
+			description: ["&3合成核心&r用于制作微型采掘机护甲板和一些终局物品。"]
+			icon: "extendedcrafting:crafting_core"
+			id: "49C8716030809478"
+			rewards: [{
+				count: 2
+				id: "6694DC039D1FD1E7"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "54BD95C8E2BF7DF4"
+					item: "extendedcrafting:crafting_core"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "184D8B8C8770C62B"
+					item: "extendedcrafting:pedestal"
+					type: "item"
+				}
+			]
+			title: "&9组合合成"
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["358D9A7B1BCFA30A"]
+			description: [
+				"&6纳米CPU芯片&r是一种先进的芯片，它是在&3化学反应釜&r中由&6纳米CPU圆晶&r、&6生碳纤维&r和&6液态萤石&r制作得到的。"
+				""
+				"然后，使用&3&a切割机&f&r将晶圆切割成芯片。"
+			]
+			id: "1207189AD233A746"
+			rewards: [{
+				id: "3C2FEAF67B00D26B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2F7CBD80E9241524"
+				item: "gtceu:nano_cpu_chip"
+				type: "item"
+			}]
+			x: 2.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["417D97D9E3562F45"]
+			description: [
+				"&6碳纤维&r可用于多种用途。"
+				""
+				"&2它们由碳粉和聚合物制成。更高层次的聚合物具有更高的收率。并不再是概率产出。"
+			]
+			id: "358D9A7B1BCFA30A"
+			rewards: [{
+				id: "535CC17F21E9AC46"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0EB84CAF9F2C94AE"
+				item: "gtceu:carbon_fibers"
+				type: "item"
+			}]
+			title: "&2碳纤维"
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5B9F1EE13E397DEE"
+				"349869EBF2D9FAF1"
+			]
+			description: [
+				"&2SoC可用HV电和磷掺杂的多晶硅制作。这可解锁 EV 电路组装机中的终极电路配方。"
+				""
+				"最终的二阶电路配方需要一个IV电路组装机。"
+			]
+			icon: "gtceu:soc_wafer"
+			id: "360B577684B1AB1B"
+			rewards: [{
+				id: "386430CD06FF62A0"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "237B8FA53789FE37"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:soc_wafer"
+							}
+							{
+								Count: 1b
+								id: "gtceu:soc"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "SoC晶圆"
+			x: 0.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["0874A0191325CFDB"]
+			description: [
+				"随着&6钛&r冶炼的自动化，您现在可以为EV电压机器建造机器外壳。"
+				""
+				"EV马达的磁性需求比&6钢&r更好的材料。"
+				""
+				"此时需要&6钕&r，它主要来自&6稀土&r。稀土的主要来源是&6红石&r，以及&6氟碳铈矿和&r矿脉内的所有物质。"
+				""
+				"&2从EV开始，每级电压都有4A和16A能源仓和动力仓。"
+			]
+			id: "785C6332FC7A07A5"
+			rewards: [{
+				id: "018F59985157C145"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7FFE374BAF574325"
+				item: "gtceu:ev_machine_hull"
+				type: "item"
+			}]
+			title: "&2EV机器外壳"
+			x: -1.25d
+			y: -0.25d
+		}
+		{
+			dependencies: ["785C6332FC7A07A5"]
+			description: [
+				"超高压&b格雷科技&r电池。"
+				""
+				"更高级别的GT电池已经被强化到相当强——这个电池可以容纳25MEU，或者100MRF。您可能需要考虑使用它们而不是RF存储。"
+			]
+			id: "2DDD4B4EC8065980"
+			rewards: [{
+				id: "2ECBEC92606E55F4"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0A5BDCBE998FAA19"
+				item: "gtceu:lapotron_crystal"
+				type: "item"
+			}]
+			title: "&2EV 能量储存"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["785C6332FC7A07A5"]
+			description: [
+				"&9深板岩处理是获得大量氟和钍的好方法。因此，建议尽快建造此产线。&r"
+				""
+				"&6氟&r是聚四氟乙烯（PTFE）和许多未来化学工艺中所需的元素。"
+				""
+				"&3碎岩机&r首先用于实现可再生&6深板岩&r。此配方需要&5EV&r或更高的电压。"
+				""
+				"在此之后，用&3研磨机&r将深板岩粉碎成&6深板岩粉&r，有一定几率产出&6钍&r。"
+				""
+				"随后使用&3离心机&r将深板岩粉转化为&6黑云母粉&r和&6二氧化硅粉&r。后者可以电解，产生&6硅&r和&6氧气&r。"
+				""
+				"黑云母粉最终被放入一个&3电解机&r中。这会产生&6钾、镁、铝&r和&6硅粉&r，以及一些&6氟&r。"
+			]
+			id: "5FB696EF1D2412F5"
+			rewards: [{
+				id: "29E845DD3A0B570F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "73CD8DD46EA3E559"
+				item: "minecraft:deepslate"
+				type: "item"
+			}]
+			title: "&9深板岩加工"
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6DC635766CD40FFF"
+				"7F1EE712BD9CC811"
+			]
+			description: [
+				"&3合金冶炼炉&r 可以直接将混合粉末冶炼成熔融合金，跳过混合步骤，而且只需要电力高炉3/4的用时。一些熔融合金可能需要在 &a真空冷冻机&f 中冷却后才能使用，尽管这比冷冻热锭所需的时间要短得多。"
+				""
+				"这是制作一些多方块机器使用的某些高级合金的唯一方法。如果你想的话，也可以用它来制作大多数普通合金，例如&6因瓦合金&r、&6导电铁&r和&6玄钢&r。"
+			]
+			icon: "gtceu:alloy_blast_smelter"
+			id: "0FA959478905FFF3"
+			rewards: [{
+				id: "49B29238D8C173E4"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0D38C97C8AEE3AAE"
+					item: "gtceu:alloy_blast_smelter"
+					type: "item"
+				}
+				{
+					count: 35L
+					id: "1D22CC5ADFDFD0A0"
+					item: "gtceu:high_temperature_smelting_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "140DE758D9D6D18E"
+					item: "gtceu:heat_vent"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "1E8CD23CABF695AE"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:heating_coil"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "15C250422178A9A0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "15CCED1CDF19C732"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:muffler_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "71AE3301FD0800BB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "57427F93B3C60700"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5781845D5CC10C99"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "69E6D655D12BF0B9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2合金冶炼炉"
+			x: 5.75d
+			y: -0.25d
+		}
+		{
+			dependencies: ["785C6332FC7A07A5"]
+			description: [
+				"&2用于建造合金冶炼炉。 "
+				""
+				"&r&6钽&r最好从&6末影龙鳞片&r处理中获得，但也可在早期从&6钽铁矿&r中获得，或从离心&e熔岩&r中少量获得。"
+				""
+				"&6钼&r是从&6钼矿、辉钼矿、钼钙矿和钼铅矿&r中获得的。他们很少一起在&e下界&r中生成，或者其中一些来自&3一阶&r和&3五阶微型采掘机&r。"
+				""
+				"&2请记住，您需要一个适当电压的搅拌机（HV 拿来做HSLA，EV 拿来做其他的）。"
+			]
+			id: "7F1EE712BD9CC811"
+			rewards: [{
+				id: "7AE2C61EAC181F01"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "274F0587A93CEFBE"
+					item: "gtceu:hsla_steel_ingot"
+					type: "item"
+				}
+				{
+					id: "2FF57D1947E075F7"
+					item: "gtceu:titanium_carbide_ingot"
+					type: "item"
+				}
+				{
+					id: "68EB90B0E6FB43B2"
+					item: "gtceu:molybdenum_disilicide_ingot"
+					type: "item"
+				}
+			]
+			title: "&2高级合金"
+			x: 1.0d
+			y: -0.25d
+		}
+		{
+			dependencies: ["6DC635766CD40FFF"]
+			description: [
+				"&6钨钢&r是&6钨&r和&6钢&r的合金。"
+				""
+				"这种合金在&3电力高炉&r中加工，在&3真空冷冻机&r中冷却。"
+			]
+			id: "634E056463ED1532"
+			rewards: [{
+				id: "5F9123370A4D8C0A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "214A71696449A9A4"
+				item: "gtceu:tungsten_steel_ingot"
+				type: "item"
+			}]
+			title: "钨钢"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"0FA959478905FFF3"
+				"605062720747B482"
+			]
+			description: [
+				"&2利用合金冶炼炉和 IV 机器生产的高级合金，您可以制造大多数 GT 机器的大型版本。"
+				""
+				"&r它们都像多方块一样形成。您可以添加一个&3并行控制仓&r，以允许它们同时处理&9更多配方&r。最高级别的并行控制仓可以同时处理&94096个配方&r！"
+				""
+				"并行处理的每个配方仍然消耗相同的功率，因此同时运行4个配方会消耗4倍的功率。&e这比超频的效率高一倍&r，因为在功率成本增加相同的情况下，超频只能将吞吐量翻倍。"
+				"{@pagebreak}"
+				"&9制作协同处理器（Co-Processing Unit)可以提高你的 ME 网络“推送”一批物品的速度，非常适合这类机器。&r"
+				""
+				"查找 EMI 中并行仓的用法，查看所有多方块机器的详细信息。"
+				""
+				"用于制造这些多方块机械方块的大多数高级合金都是在&3合金冶炼炉&r 中制造的。如果您似乎找不到它们的配方，请查找&e熔融流体&r 表格。"
+			]
+			icon: "gtceu:large_assembler"
+			id: "4EC59BC9BCCB3C5D"
+			rewards: [{
+				id: "037FEFBD6BBD120C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "4404A112A80D0522"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:iv_parallel_hatch"
+							}
+							{
+								Count: 1b
+								id: "gtceu:luv_parallel_hatch"
+							}
+							{
+								Count: 1b
+								id: "gtceu:zpm_parallel_hatch"
+							}
+							{
+								Count: 1b
+								id: "gtceu:uv_parallel_hatch"
+							}
+							{
+								Count: 1b
+								id: "monilabs:uhv_parallel_hatch"
+							}
+							{
+								Count: 1b
+								id: "monilabs:uev_parallel_hatch"
+							}
+						]
+					}
+				}
+				title: "任何控制仓"
+				type: "item"
+			}]
+			title: "&9 疯狂地建造多方块"
+			x: 8.5d
+			y: -0.25d
+		}
+		{
+			dependencies: [
+				"634E056463ED1532"
+				"08B36E2C37C417E5"
+			]
+			description: ["随着&6钨钢&r的获得，您现在可以为强导压（IV）&b格雷科技&r机器制造外壳。"]
+			id: "605062720747B482"
+			rewards: [{
+				id: "569C43CD39E5CBF1"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "74EAB1DAE678584E"
+				item: "gtceu:iv_machine_hull"
+				type: "item"
+			}]
+			title: "&2IV机器外壳"
+			x: 11.0d
+			y: -0.25d
+		}
+		{
+			dependencies: ["6FB3E3D9CA0F4B30"]
+			description: [
+				"&9橡胶&r 到目前为止已经足以制造电缆，但您很快就会发现这种基本类型的橡胶不能承受超过 &2超高压&r的级别。需要更高质量的橡胶才能正确的绝缘电线。"
+				""
+				"有两种更好的橡胶类型，您最终需要同时制作这两种橡胶。&e这些也可以用于更有效地绝缘低压电线，只需要更少的液体&r！"
+				""
+				"&9&2丁苯橡胶 （SBR） 和硅橡胶 （SiR） 都可以包裹任何电缆。然而，SBR 需要您可能还没有的石油产线，并且在您制作游戏后期组件之前不是强制性的。另一方面，SiR 可以方便地由您已经拥有的化学品制成。现在就把产线搭好，您以后就不必更换线材涂层材料了！"
+				""
+				"要制造硅橡胶，您需要从众多路线中挑选一个合适的来生产&6聚二甲基硅氧烷粉&r，然后将其与&6硫&r在&3化学反应釜&r中混合。然后，您可以在 &3组装机&r 中用它来包裹电线。"
+			]
+			icon: "gtceu:silicone_rubber_bucket"
+			id: "08B36E2C37C417E5"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "01AE7FC86F316B66"
+					item: "gtceu:silicone_rubber_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5067C1B721747C34"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2新电缆覆盖物"
+			x: 13.25d
+			y: -0.25d
+		}
+		{
+			dependencies: ["605062720747B482"]
+			description: ["一个IV&b格雷科技&r电池。&2相当于400个强化红石通量单元！"]
+			id: "46A56A5E3CC2403F"
+			rewards: [{
+				id: "265B4D5F6DAD55AC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "23F3DF4504678C8A"
+				item: "gtceu:lapotronic_energy_orb"
+				type: "item"
+			}]
+			title: "&2IV电力存储"
+			x: 11.75d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"6DC635766CD40FFF"
+				"227F448DFCC3E8C3"
+			]
+			description: ["&6流明&r用于制造能够无损传输IV功率的导线，并且它是制造&dLuV&6机器外壳&r所需的合金成分之一。此外，您还需要一些流明来制造&6纳米处理器超级计算机&r。"]
+			id: "54C3B1B782FDF57F"
+			rewards: [{
+				id: "01BCF33781F5C38C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "闪闪发光！"
+			tasks: [{
+				id: "22A45119D9E989B7"
+				item: "gtceu:lumium_ingot"
+				type: "item"
+			}]
+			title: "流明"
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6DC635766CD40FFF"
+				"227F448DFCC3E8C3"
+			]
+			description: [
+				"这个做起来相当慢，所以一定要让它一直做着或者提前准备好。"
+				""
+				"&6信素&r 值得注意，它是继MV中的“强化升级”之后，期待已久的&b热力&r机器和发电机的下一级升级。它还能无损传导&dLuV&r电压。"
+			]
+			id: "27A80F018F59EF1E"
+			rewards: [{
+				id: "325AA0A1716A9466"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "不发光。"
+			tasks: [{
+				id: "0C387205AD0B5BAB"
+				item: "gtceu:signalum_ingot"
+				type: "item"
+			}]
+			title: "信素"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["634E056463ED1532"]
+			description: [
+				"&3头颅装配机&r 是 &bEnder IO&r 的一台机器。"
+				""
+				"它用于制作与怪物头相关的物品，这些物品是各种配方的一部分。"
+				""
+				"它需要提供斧头和剪刀，随着物品的制作，它们会随着时间的推移而慢慢损坏。"
+			]
+			id: "174C8EDDEF916209"
+			rewards: [{
+				id: "11E219D7A2DE9F4A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4E1015871D09D640"
+				item: "enderio:slice_and_splice"
+				type: "item"
+			}]
+			x: 10.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["634E056463ED1532"]
+			description: [
+				"&3&a灵魂绑定器&f&r是&b&d末影接口&f&r的机器， 使用&a&a灵魂瓶&f&r和经验来强化特定物品。"
+				""
+				"把&9液态经验&r存储在相邻的&3经验方尖碑&r中是很好的选择，灵魂绑定器 可以直接从中抽取经验，也可以使用其他传输流体的方式来输入经验。"
+				""
+				"这台机器主要用于制造&6预知水晶&r。"
+			]
+			id: "1349044BF8C04A12"
+			rewards: [{
+				id: "0ED26A36B25FCCC2"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3D9C11BCDA6D38F5"
+				item: "enderio:soul_binder"
+				type: "item"
+			}]
+			x: 10.25d
+			y: 2.75d
+		}
+		{
+			dependencies: ["1349044BF8C04A12"]
+			description: ["给我一点果汁，星期五！"]
+			id: "1E498F509DB1D460"
+			rewards: [{
+				count: 2
+				id: "36AFF6AB4D683BE1"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7AADB19DD0A9D2F4"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:vibrant"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "无限战争"
+			x: 10.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["508452E1A3E09B56"]
+			description: [
+				"&2大型采矿场从它们下方的大范围内开采矿石。它们需要钻探液才能运行。"
+				""
+				"它们会自动粉碎矿石，产量是普通粉碎机的3倍，还有正常数量的副产品。"
+			]
+			icon: "gtceu:ev_large_miner"
+			id: "6FB0357E12499B5F"
+			rewards: [{
+				id: "5E4EF45EDC85A4AE"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "26BECEC8E8BA08A3"
+					item: "gtceu:ev_large_miner"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7784F218DA88096C"
+					item: "gtceu:solid_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "7B08AB8F0B989EF2"
+					item: "gtceu:steel_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6262EB98BAF52813"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6FA7938B8E0C5C36"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7EE78DB4BBB14E96"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "大型采矿机"
+			x: 5.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["508452E1A3E09B56"]
+			description: [
+				"随着你不断进步，更高级的 &3电力高炉&r 配方的制作时间会继续增加。更高级的线圈可以提高操作温度，从而让你能够熔炼更高级的材料，&2同时它们还能提供能量效率加成和超频速度加成。&r"
+				""
+				"尽管如此，您仍然需要使冶炼和发电的基础设施达到标准。"
+				""
+				"你不需要现在就完成并运行所有八个，但可以计划在未来的某个时候。与其升级现有的EBF，不如让它们被动地自动化材料库存，并为新材料构建更高规格的新EBF。"
+				""
+				"请注意，从这之后并非所有多方块结构任务都会附带材料清单。你需要使用&3EMI/JEI&r来确认结构和仓的要求。"
+			]
+			id: "4CC612FF64877C60"
+			rewards: [{
+				id: "4724F2EF968F3DE2"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				count: 8L
+				id: "33621E89E0E8F0A0"
+				item: "gtceu:electric_blast_furnace"
+				type: "item"
+			}]
+			title: "&2高炉遍地"
+			x: 7.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["5BC6DB754207D4A8"]
+			description: [
+				"&2大型涡轮机在 GTm 中非常强力。它们运行起来相当复杂，但如果操作得当，可以产生大量电力，并且扩展性非常好。&r"
+				""
+				"[\"\",{\"text\":\"现在，你可以制作 \"},{\"color\":\"gold\",\"underlined\":true,\"text\":\"大型蒸汽涡轮\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"15A5B4C632836306\"}},{\"text\":\" 和 \"},{\"color\":\"gold\",\"underlined\":true,\"text\":\"大型燃气涡轮\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7D72B3FF808CE13C\"}},{\"text\":\"。 一旦你拥有了一个 \"},{\"color\":\"dark_aqua\",\"text\":\"核聚变反应堆\"},{\"text\":\" 运行起来，你就可以制作 \"},{\"color\":\"gold\",\"underlined\":true,\"text\":\"大型等离子涡轮\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1405D08C6A87B3BB\"}},{\"text\":\"。\"}]"
+				""
+				"每一个大型涡轮都需要一个相同等级或者更高的转子支架，以及一个能够处理能量输出的动力舱，转子支架每提高一级，能量生产翻倍并提高10%的燃料效率。"
+				""
+				"你需要将一个 &a转子&r 放入 &3转子支架&r&r，转子将根据其材料提供乘法功率和效率加成。转子也具有耐久度，即为其能够持续工作的秒数"
+				""
+				"&a例如：&r &e&a大型燃气涡轮&f&r，使用 &3高速钢-E 转子&r 和 &3IV 转子支架&r："
+				""
+				"&a产能功率为：&r 4096 * 2.80 * 2=22938 EU/t（91752 RF/t)"
+				"&a效率为：&r 1.40 * 1.10=154.0%"
+				"您可以使用&9液化石油气&r和&3流体钻机&r中获取的&9甲烷&r，或&6木材&r中获取的&9硝基苯&r来运行&6大型燃气轮机&r。"
+				""
+				"最好的 &6大型蒸汽轮机&r 燃料是官方严密保守的秘密。"
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:turbine_rotor"
+				tag: {
+					GT.PartStats: {
+						Material: "neutronium"
+					}
+				}
+			}
+			id: "0F779BEEED8E67BB"
+			size: 2.0d
+			tasks: [{
+				id: "5A291BDB06F2E56E"
+				type: "checkmark"
+			}]
+			title: "&2大型涡轮"
+			x: 9.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2977E1AF13E42DCB"]
+			description: [
+				"&2流体钻机将从地下的流体矿脉中采集流体。请注意，这些流体矿脉只是模拟的，并不存在于世界中。&r"
+				""
+				"拿着&3勘探扫描仪&r蹲下并&a右键&f切换到流体模式，然后 &a右键点击&f 以查看地下流体的类型和数量，并检查矿脉的枯竭状态。第一个数字表示每秒提取的流体基础量。你也可以查看 &e流体矿脉信息的EMI&r 页面以获取它们生成位置的信息。"
+				""
+				"在 &e主世界&r 中，它可以采集：&9石油、&a轻油&f、&a重油&f、&a原油&f和&a天然气&r"
+				"&6盐水也能采集到，但仅在海洋生物群系中。"
+				""
+				"在 &e下界&r 中：&e熔岩&f， &a天然气&f&r"
+				""
+				"在 &e月球&r 上：&9氘， 氦-3&r"
+				""
+				"在 &e虚空世界（Void）&r 中：&9&a原油&f&r"
+				""
+				"随着流体钻机的工作，它们会消耗下方的矿脉，减少产量。当矿脉枯竭时，它仍然会产出少量的流体。第一级流体钻机运行&9100,000次&r就会使一个矿脉枯竭。&a更高等级&f 的流体钻机采集流体更快，且矿脉枯竭更慢。"
+			]
+			icon: "gtceu:mv_fluid_drilling_rig"
+			id: "2F04FA8D3E15E375"
+			rewards: [{
+				id: "62433A6A37041DE1"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "47671DF3041B45B2"
+					item: "gtceu:mv_fluid_drilling_rig"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "47241D10077393C2"
+					item: "gtceu:solid_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "7B6BD324D68C5B7F"
+					item: "gtceu:steel_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7B6551F5880BED06"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2891E51789BADFAC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2流体钻机"
+			x: 3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"16EACCF9B4FA89B3"
+				"74EDAE84246C7228"
+				"502AB887CB316377"
+			]
+			dependency_requirement: "all_started"
+			description: [
+				"在 &3HV 搅拌机&r 或 &2大型化学反应釜&r 中混合 &9柴油&r（或效率较低的 &9生物柴油&r）与 &9 四硝基甲烷&r，产生 &2高十六烷值柴油&r，这是一种极其有效的燃料。"
+				""
+				"如果您拥有非常强大的石化基础设施并且产量跟得上，那么这种燃料以及适当的液氧 &2 是大型内燃机和极限内燃机的有效燃料，发电数值为 &2720 EU/mB。"
+			]
+			icon: "gtceu:cetane_boosted_diesel_bucket"
+			id: "0D0A0C18ED958511"
+			min_required_dependencies: 2
+			rewards: [{
+				id: "53EE5456026FC623"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "你需要柴油或者生物柴油"
+			tasks: [
+				{
+					id: "75538AD487A995CD"
+					item: "gtceu:cetane_boosted_diesel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "26B1E9877AD7C900"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2高十六烷值柴油！！"
+			x: 11.5d
+			y: -3.25d
+		}
+		{
+			dependencies: ["11154356854B64DA"]
+			description: [
+				"虽然不是发展路上所必需的，但空间站是建造基地的酷地方！上面显示的资源是创建空间站所需的资源，&9可以从行星部分菜单&r完成。"
+				""
+				"[\"\",{\"text\":\"你可以参考 \"},{\"underlined\":true,\"text\":\"这个任务\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4672EE66D51C32FF\"}},{\"text\":\" 复习一下任何对太空基地都有帮助的各种事情。\"}]"
+			]
+			icon: "ad_astra:oxygen_distributor"
+			id: "059A9B12C8478025"
+			rewards: [{
+				id: "62FD649920864137"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 16L
+					id: "2C7FA22F196AD3AD"
+					item: { Count: 16, id: "gtceu:double_titanium_plate" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "16A56B62395607C9"
+					item: {
+						Count: 8
+						id: "itemfilters:tag"
+						tag: {
+							value: "gtceu:circuits/ev"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "09CCE89FB8D6FD03"
+					item: { Count: 4, id: "gtceu:ev_robot_arm" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "31BF9A11512D0FAE"
+					item: { Count: 2, id: "gtceu:ev_emitter" }
+					type: "item"
+				}
+			]
+			title: "&9太空站"
+			x: -3.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6D434F3B0E720A5A"]
+			description: [
+				"&2裂化机可以提高裂化有机物质的产量。"
+				""
+				"&2在GTm中，许多有机物质提供了重度或轻度以及加氢或蒸汽裂解的选择，每种物质都有不同比例的馏分。"
+			]
+			icon: "gtceu:cracker"
+			id: "60B16BB064E2FF4C"
+			rewards: [{
+				id: "70B5CA698487B70D"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "55F52E742F32D3A0"
+					item: "gtceu:cracker"
+					type: "item"
+				}
+				{
+					count: 19L
+					id: "5E1EDCDD48695C0B"
+					item: "gtceu:clean_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "742F9D2EFEF2C66F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:heating_coil"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "451FD82CFFF2D9CF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7CDC9D5A1DB7C42A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:muffler_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "58530FCD44D4ED70"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "51DC55FFAC05DD48"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2裂化机"
+			x: 13.25d
+			y: -8.75d
+		}
+		{
+			dependencies: ["2CC50101A39EA2C0"]
+			description: [
+				"&9吉恩汽油是最强大的燃烧燃料，使用一些异常成分可产生惊人的 20480 EU/mB。相对应的需要极其复杂的加工线才能获取。"
+				""
+				"要将高辛烷值汽油精炼成吉恩汽油，您需要："
+				"- 16份高辛烷值汽油"
+				"- 10份火箭燃料"
+				"- 4份三氟化氯"
+				"- 2份四乙基铅"
+				"- 1份龙息"
+				""
+				"为了充分利用燃料，请在极限内燃引擎中配合液氧使用。"
+			]
+			icon: "gtceu:jean_gasoline_bucket"
+			id: "053DDDCD2505E20B"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6E961DB62F3D14AF"
+					item: "gtceu:jean_gasoline_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1AEC3C60527A97D7"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&9吉恩汽油"
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3B639F4061B00F1A"]
+			description: [
+				"每个2.5级采掘任务都需要几桶&6熔岩&r和&6方块&r，具体数量取决于采掘任务带回的怪物掉落物类型。"
+				""
+				"这台&9微型采掘机&r提供了一种轻松获取一些基本&6怪物掉落物&r的方法。"
+				""
+				"这台微型采掘机不仅可以带回多种不同类型的怪物掉落物，还是唯一一款能够带回&6烈焰棒、暴雪立方、狂风沙尘和岩石裂骸&r的采掘机。"
+			]
+			id: "6DBD1492197AC92D"
+			subtitle: "另一条路线"
+			tasks: [{
+				id: "41777324B5E2118C"
+				item: "kubejs:microminer_t2half"
+				type: "item"
+			}]
+			title: "&92.5阶微型采掘机"
+			x: -2.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"3E12862AD553EB8A"
+				"5BE3E37772FAF6CB"
+				"715BC5C7DAC53B7B"
+				"11154356854B64DA"
+			]
+			description: ["&3量子模拟计算机&r的功能与&3模拟室&r相同，但可以通过能源仓进行超频，以消耗更多能量来提高运行速度。如果你在解锁&b敌对神经网络&r后发现资源生成开始滞后，这个多方块机器可能会很有用。"]
+			hide_until_deps_visible: true
+			icon: "gtceu:simulation_supercomputer"
+			id: "51FD757E07E397A1"
+			optional: true
+			rewards: [{
+				id: "15A36C10C6BDE36C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "721A109D9665F701"
+					item: "gtceu:simulation_supercomputer"
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "7BC42B5A0DB23D7A"
+					item: "kubejs:dark_steel_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "35303EB3C0841529"
+					item: "gtceu:pulsating_alloy_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5DCCBCE9A4DE6807"
+					item: "gtceu:mythril_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "308C86CBD462C45E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "14619CD4237B1232"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2ECD7C641EF94755"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.75d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"51FD757E07E397A1"
+				"5BE3E37772FAF6CB"
+			]
+			description: ["可以超频的&3战利品制造器&r。"]
+			hide_until_deps_visible: true
+			icon: "gtceu:loot_superfabricator"
+			id: "7A716485BBDA8629"
+			optional: true
+			rewards: [{
+				id: "4346F69891783E73"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "32EAE4F30B3C118D"
+					item: "gtceu:loot_superfabricator"
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "372051DF4441A75D"
+					item: "kubejs:dark_steel_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "25FFFADC108CB556"
+					item: "gtceu:energetic_alloy_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "13090EB618995372"
+					item: "gtceu:mythril_block"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "23FAD96831658F1D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1F5053C9DBDDEB95"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "786EE88B2E008B81"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -2.0100000000000016d
+			y: 1.25d
+		}
+		{
+			dependencies: ["39FD6F1076559156"]
+			description: ["&6高级纳米肌体™套装胸甲&r为&6纳米肌体™套装胸甲&r添加了喷气背包。"]
+			id: "7BBDF8E5DD082310"
+			rewards: [{
+				id: "72276FF88E82A9C7"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "顺便说一下，这并未获得美国联邦航空局（FAA）的批准。"
+			tasks: [{
+				id: "01132CD07EE392CC"
+				item: {
+					Count: 1
+					id: "gtceu:advanced_nanomuscle_chestplate"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "起飞"
+			x: 0.5d
+			y: -7.25d
+		}
+		{
+			dependencies: ["595F205B551A53C9"]
+			dependency_requirement: "one_completed"
+			description: [
+				"铂处理——即将&6铂系矿泥&r（PGS）精炼成铂族金属，需要相当长的产线。现在，您只能接触到这条产线的第一部分：钌和铑的提取。"
+				""
+				"用&6硝酸&r处理某些矿石可得到&6铂系矿泥&r，其中谢尔顿矿石&r的产出率最高，但其他矿石可能更容易采集。然后，使用&6HV&r+&3离心机&r和&6王水&r，将其分解为盐，并将这些盐还原为金属。"
+				""
+				"在&6钌钨钼合金线圈&r、&3合金冶炼炉&r以及各种&9IV&r组件中，你将需要钌和铑。"
+			]
+			id: "044553423097C3C7"
+			rewards: [{
+				count: 2
+				id: "400B871C9C2B5830"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1CA9B9FE385B774C"
+					item: "gtceu:ruthenium_dust"
+					type: "item"
+				}
+				{
+					id: "18237021D2F3D527"
+					item: "gtceu:rhodium_dust"
+					type: "item"
+				}
+			]
+			title: "&2铂系处理"
+			x: 4.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["49C8716030809478"]
+			description: [
+				"&3合成核心&r的封包合成版本。"
+				""
+				"这是 &3合成核心&r的升级版本，你可以直接通过&b封包合成&r自动制作组合配方。"
+				""
+				"&a标记基座&r 可以自由放置在核心的三格方块距离之内，只要它们位于相同的 Y 轴高度上。"
+				""
+				"与 封包合成 的合成台一样，您需要以正确的模式对配方进行编码，并将封包配方存储器放置在两个位置：您网络中任意位置的 &3封包机&r，以及与 &3组合封包合成器&r 相邻的 &3解包机&r。"
+				""
+				"这些配方需要大量的RF，并且不会使用来自 &aME 网络&r 的电力，因此您还必须给封包合成器单独供电。"
+			]
+			icon: "packagedexcrafting:combination_crafter"
+			id: "13B12457AA9BF90D"
+			rewards: [{
+				id: "4659AF3C8FEEF2BB"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7CDF0029C8BCDFF9"
+					item: "packagedexcrafting:combination_crafter"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "466D4EFF46492F76"
+					item: "packagedexcrafting:marked_pedestal"
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"6DBD1492197AC92D"
+				"05ABE2A5DE6128C4"
+			]
+			description: [
+				"进行战斗的微型采掘机需要一个特殊的微型宇宙，即&3敌对微型宇宙&r。要创建一个的话，请使用绑在&62.5阶微型采掘机&r上的炸弹向普通微型宇宙宣战。"
+				""
+				"敌对微型宇宙的行为与普通微型宇宙截然不同。敌对微型宇宙无法用&6量子通量&r修复，即使没有配方在运行，也会自然衰变。然而，随着你的微型采掘机逐渐削弱敌军，微型宇宙的稳定性会得到恢复。"
+				""
+				"你需要定期执行任务以防止敌对微型宇宙的崩溃，这使得自动化变得相当具有挑战性。考虑使用一个&6微型宇宙稳定度传感仓&r来提供帮助。"
+			]
+			hide_until_deps_visible: true
+			icon: "minecraft:tnt"
+			id: "6A76B3DCA599B9B5"
+			optional: true
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2034B77FED29D890"
+				type: "checkmark"
+			}]
+			title: "敌对微型宇宙"
+			x: -0.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["605062720747B482"]
+			description: [
+				"&6高级SMD元件&r和&6高速钢-G线圈&r需要&6精英组装机&r。"
+				""
+				"考虑升级到&6大型装配厂&r，这更容易升级，可以接受并行控制舱。"
+			]
+			id: "5732018AA35D69B6"
+			rewards: [{
+				id: "7C75FECF0159D446"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0214B5E112994112"
+				item: "gtceu:iv_assembler"
+				type: "item"
+			}]
+			title: "&2IV组装机"
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["605062720747B482"]
+			description: [
+				"这是下一级别的聚合物。它用于制作&6高级贴片元件&r和&cZPM&r&6机器外壳&r，还有一些其它东西。"
+				""
+				"这种聚合物从头开始制作可能需要多达 &914 个步骤&r，但通过蒸馏各种液体可以跳过多个步骤。&6看看您可以轻松跳过哪些步骤！&r"
+			]
+			icon: "gtceu:polybenzimidazole_bucket"
+			id: "51A463024F35DC2E"
+			rewards: [{
+				id: "505C0529E6772FB9"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "043025061B52906B"
+					item: "gtceu:polybenzimidazole_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4A6C18AF7D83EF69"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2聚苯并咪唑（PBI）"
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["476F71CC0B0AC2A4"]
+			description: [
+				"将&6晶质铀矿粉&r与&6氢氟酸&r和&6氟&r或&6六氟硅酸&r混合，并对所得产物进行&3电解&r，即可提取出&6铀&r和&6铀235&r。"
+				""
+				"铀还可以通过&3研磨&r&6红花岗岩&r获得，该花岗岩可从&3碎石机&r中可再生地获取。然而，这种方法相较于处理晶质铀矿要慢得多。"
+				""
+				"晶质铀矿是多种矿石的副产品，并且可以从&6沥青铀矿&r中&3离心&r得到。另外，&6晶质铀矿矿石&r可以从地下开采或通过微型采掘机采掘任务获得。"
+			]
+			id: "386DB3C9E646764D"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "725D08AC304120DF"
+					item: "gtceu:uranium_dust"
+					type: "item"
+				}
+				{
+					id: "1922B314C34BEF73"
+					item: "gtceu:uranium_235_dust"
+					type: "item"
+				}
+			]
+			title: "铀"
+			x: -8.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["27A80F018F59EF1E"]
+			description: ["拥有一枚&3二级火箭&r，你就可以抵达&eMars&r。Mars上有&6白钨矿&r、&6砷黄铁矿&r、&6钒钾铀矿&r、&6硼砂&r，以及气态&9氟&r矿脉。"]
+			id: "3E7250EFBFF03D89"
+			rewards: [{
+				id: "48E6352BC7E3A682"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A145740391DF5FD"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_2_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["785C6332FC7A07A5"]
+			description: [
+				"到目前为止，你一直在用只能输入2A能量的&6能源仓&r。在&5EV&r你会解锁你的第一种能输入4A和16A的能量的能源仓, 称为4安和16安能源仓。"
+				""
+				"关于这些能源仓，有一点需要澄清：\n\n机器输入的&a最大 Eu/t&r是由其能源仓的总电流决定的，且只能用于&e速度的超频&r。"
+				""
+				"机器的&a最大配方等级&r决定它能够进行哪些配方，且由其最高级能源仓的数量决定。只有一个能源仓时，是该能源仓的等级，而两个能源仓时会升一级。 "
+				"{@pagebreak}"
+				"例如：\n- 使用一个16安&5EV&r能源仓会提供&dLuV&r级的速度，但只能运行&5EV&r以下的配方。\n- 同时使用2安和16安&5EV&r能源仓会提供&dLuV&r的速度，但只能运行&9IV&r以下的配方。\n- 使用两个16安&5EV&r能源仓会提供&dLuV&r的速度，但只能运行 &9IV&r以下的配方。"
+				""
+				"如果你并非一直使用超导材料，请记住：根据你的仓配置以及机器运行的配方，可容忍的线缆损耗空间可能会有所不同。&e使用两个普通仓或一个多安仓时，容错空间最小。&r"
+			]
+			icon: "gtceu:ev_energy_input_hatch_4a"
+			id: "7BC6E67521545949"
+			size: 1.5d
+			tasks: [{
+				id: "5517C58C7834BFDD"
+				item: {
+					Count: 1
+					id: "itemfilters:and"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:id_regex"
+								tag: {
+									value: "input_hatch_4a|input_hatch_16a"
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:not"
+								tag: {
+									items: [{
+										Count: 1b
+										id: "itemfilters:id_regex"
+										tag: {
+											value: "uiv|uxv|opv"
+										}
+									}]
+								}
+							}
+						]
+					}
+				}
+				title: "任意4安或16安能源仓"
+				type: "item"
+			}]
+			title: "高电流能源仓"
+			x: 0.25d
+			y: -1.75d
+		}
+		{
+			dependencies: ["39FD6F1076559156"]
+			description: [
+				"&3蓄能变电站&r是格雷科技的原生大容量储能解决方案。"
+				""
+				"该结构最多可容纳18层3x3和&a兰波顿电容&r。GT电池在制作成&a兰波顿电容&r时可以容纳&r96&r倍对应原料中电池物品的EU电量。该结构不需要由所有相同的电容器制成，但必须是满的，因此用&a空电容&r填充所有剩余空间。"
+				""
+				"通过&6能源仓&r输入电源，并从&6动力仓&r中以任意电压输出。变电站可以接受特殊的6&64A变电站能源/动力仓&r，以及&a激光舱口&r。"
+				""
+				"蓄能变电站每24（实际）小时将损失其总容量的1%&r，每个电容器块高达100000 EU/t。这相当于其每分之一秒总容量的&958亿分之一，因此在正常运行情况下这不应该是一个问题。"
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:power_substation"
+			id: "36B1B083B4FA439F"
+			rewards: [{
+				id: "74137AF1D413A38D"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "07359B5EBA5AA568"
+					item: "gtceu:power_substation"
+					type: "item"
+				}
+				{
+					count: 44L
+					id: "36BB87BEFFA295E5"
+					item: "gtceu:palladium_substation"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 41L
+					id: "595EFC5BD0293994"
+					item: "gtceu:laminated_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7398C5C724D3CE9D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "27A121A9CA1E8558"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "79A9C7566D21DEDE"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:dynamo_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5D35604B28E50444"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0669A9EE76224BE7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2蓄能变电站"
+			x: 1.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["36B1B083B4FA439F"]
+			description: [
+				"在你当前的发展阶段，建议你改用&a集中式供电布局&r。"
+				""
+				"接下来，发电机将变成多方块结构，减少大量堆砌的需求，但会占用明显更多的空间。为了节省线缆，这些多方块发电机应当靠近你的储能位置。"
+				""
+				"作为主储能设施，&3变电站&r（&3PSS&r）是最佳选择，因为它的存储容量和输入/输出速率远超普通电池缓冲器。如果你持续扩充并升级电容和仓，单个PSS就足以支撑到整合包通关。"
+				"{@pagebreak}"
+				"为了将电力从储能处分配到你的机器，建议搭建一条&a电力主干线&r：一条专门承载从储能输出的大部分电力的中央供电线路。目前它可以是普通导线或线缆，但从&9IV&r开始，应改为&6激光仓&r搭配&6激光管道&r。"
+				""
+				"当电力大致到达目标区域附近后，使用超导体或普通线缆将其输送到机器。此时有几个不错的选择：&6铂&r、&6钒镓&r和&6铀铑二硅岩&r。"
+			]
+			icon: "gtceu:empty_tier_i_battery"
+			id: "6CFAAF68D4B10062"
+			size: 2.0d
+			tasks: [{
+				id: "5AF8E611CFEF3599"
+				type: "checkmark"
+			}]
+			title: "集中供电"
+			x: -1.0d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"7A67E519745A8361"
+				"3000798ACA51BFDC"
+				"2DCD08F30EC049D1"
+			]
+			description: [
+				"从&3集气室&r中收集的&9下界空气&r可以被送入&3真空冷冻机&r以将其转化为&9液态下界空气&r。"
+				""
+				"&9液态下界空气&r 可以被送入&2蒸馏塔&r 来将其分解成各个组分。"
+				""
+				"&2液态空气和液态末地空气也提供不同的有用组分。"
+			]
+			hide_until_deps_visible: true
+			icon: "gtceu:liquid_nether_air_bucket"
+			id: "45DD07F2BB9C6A59"
+			rewards: [{
+				id: "5EEB9D28CDCA083B"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "485B18F9D8C07C54"
+					item: "gtceu:liquid_nether_air_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "64B2FB57C29031C6"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2提炼下界"
+			x: -11.5d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"4F4D0F44B615AF4C"
+				"78DCEF2FF2E1AC8C"
+			]
+			description: [
+				"与之前的&9过硫酸钠&r和&9三氯化铁&r一样，&9草酸&r也被用作&6电路板&r的蚀刻剂。"
+				""
+				"与之前的蚀刻剂不同，草酸在&5EV&r之前并非必需，只有在某些工艺流程中才会使用，如用于锗的&a煤飞灰处理&r。"
+			]
+			icon: "gtceu:oxalic_acid_solution_bucket"
+			id: "7ABC7057BC2E8CE4"
+			rewards: [{
+				id: "63338D828354FAAE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7D564A2C88DE58B3"
+					item: "gtceu:oxalic_acid_solution_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6E5CE9387C5205B1"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "草酸"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"785C6332FC7A07A5"
+				"7ABC7057BC2E8CE4"
+			]
+			description: [
+				"在&3热解炉&r或&3化学反应釜&r中燃烧&6煤炭&r或&6焦煤&r时，有可能产生一种特殊类型的灰烬，称为&6煤飞灰&r。"
+				""
+				"你会后悔把它扔掉的，因为这种灰烬比大多数普通灰烬富含更多的矿物质。它能产出&6镍&r、&6锌&r、&6镓&r、&6锂&r、&6钒&r，最重要的是，还有&6锗&r。"
+				""
+				"整条生产线将需要&9草酸溶液&r，但到目前为止，你几个阶段前就已经能够获取到它了。"
+				""
+				"关于锗的一点说明：与&6铟&r一样，它&e只在合金中以少量使用&r。因此，它&e不值得像&6铁&r、&6铜&r、&6锡&r或&6红石&r这类常见资源那样大量采集&r。"
+			]
+			icon: "gtceu:germanium_dust"
+			id: "63C3077124BC81FD"
+			rewards: [{
+				id: "73F86168083D3341"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "46D85CCD66919277"
+					item: "gtceu:coal_fly_ash_dust"
+					type: "item"
+				}
+				{
+					id: "1B19BD8698E6BFD0"
+					item: "gtceu:germanium_dust"
+					type: "item"
+				}
+			]
+			title: "煤飞灰处理"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4EC59BC9BCCB3C5D"]
+			description: [
+				"既然你已经可以使用&3GCYm多方块机器&r，现在正是借助多方块机器更高的吞吐量，开始搭建更复杂的矿石处理系统的好时机。"
+				""
+				"正如上一个相关任务中提到的，研磨 -> 洗矿 -> 锻造锤 -> 离心是一个不错的起点。不过，你可能已经注意到，这种方法有时无法提供足够的某种副产物，或者处理某些矿石耗时过长。"
+				""
+				"针对这类问题，你可以使用过滤器以不同方式处理特定类型的矿石，例如只对部分（而非全部）矿石类型使用&3热力离心机&r或&3筛选机&r。"
+				""
+				"&c请注意：基于标签的过滤在这里可能会适得其反！你需要审慎决定每种矿石的处理深度。"
+				"{@pagebreak}"
+				"更具体地说，你需要在每块矿石的副产物产出与处理时间之间取得&e平衡&r。"
+				""
+				"处理过度会导致堵塞，并浪费时间去等待你的矿石处理线“追上”最近一次采矿或微型采矿机任务的进度。"
+				""
+				"处理不足则会导致你为了矿石的副产物而额外派遣微型采矿机任务或进行更多采矿。"
+				""
+				"归根结底，&e每种矿石的最佳处理路线取决于你的基地和玩法风格。&r祝你好运，并且在推进流程时别忘了定期重新审视和调整你的过滤器。"
+			]
+			icon: "gtceu:small_cadmium_dust"
+			id: "64035276DDDD7325"
+			tasks: [{
+				id: "510F9A7F7E846C25"
+				type: "checkmark"
+			}]
+			title: "高级矿石处理"
+			x: 7.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3FF918B4CF33E8F7"]
+			description: [
+				"&a构造手雷&r是加快采矿行程的好帮手。它们会破坏一个直径11格的球形区域内的方块，这远大于你目前可用的任何钻头的范围。"
+				""
+				"它们还可以远程运作，搭配大范围&a物品磁铁&r时非常方便。"
+			]
+			id: "5A1F4D5E41787B93"
+			tasks: [{
+				count: 4L
+				id: "75DE1815B678DC46"
+				item: "thermal:earth_grenade"
+				type: "item"
+			}]
+			x: -7.25d
+			y: 7.75d
+		}
+	]
+	title: "扩大规模（HV， EV）"
+}

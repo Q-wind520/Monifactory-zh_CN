@@ -1,0 +1,1334 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "renewable_production"
+	group: "0D5BFFD0A5E49312"
+	icon: "gtceu:lv_chemical_reactor"
+	id: "055C0B43FE14258F"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2B4F44E19AA7A1B6"
+				"72861B317663600B"
+			]
+			description: [
+				"最后一步。混合 &6脉动之尘&r 和 &6粘土&r，制作 &6脉动预测矩阵&r。 "
+				""
+				"请注意，一个 &3&3化学反应釜&r 制造的 &6谐振末影络合物&r 能为一个同电压等级的 &3合金炉&r 稳定供应，而一个 &bMV&3合金炉&r 制造的 &6脉动预测矩阵&r 支持10.03个 &3模拟室&r。每增加一电压等级，其支持的 &3模拟室&r 的数量就会增加一倍。"
+				"{@pagebreak}"
+				"为避免合金炉中堆积过多的&6黏土&e或&6脉动之尘&e，可以在合金炉旁边放置两个物品容器（例如，&6箱子&e或&b精妙存储&6桶&e），并将机械臂放置在合金炉面向箱子的一面。将机械臂设置为导入并保持精确，并将保持数量设置为64或更少。"
+				""
+				"{image:ftblibrary:textures/gui/ppm_robot_arm_how_to.png width:100 height:100 align:center}"
+			]
+			id: "261F7D50E23B0789"
+			optional: true
+			size: 2.0d
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"合金冶炼炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "6D25E047579465DD"
+				item: "hostilenetworks:prediction_matrix"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"500B77982B9CDF9B"
+				"3BC7B5321B707F78"
+			]
+			description: ["将您的&6石英&r和&6熔融谐振末影珍珠&r组合在一起，制作&6谐振末影络合物&r。一个&3电解机&r生产的&6石英&r可以支持2.4个同电压等级的&3化学反应器&r。"]
+			id: "3E90A188715DA88A"
+			optional: true
+			size: 1.5d
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"化学反应釜\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "122706C284BF4311"
+				item: "kubejs:resonant_clathrate"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3E90A188715DA88A"]
+			description: ["将您的 &6谐振末影络合物&r 冶炼成 &6脉动之尘&r。如果您使用 &3熔炉&r 冶炼它，使用升级的 &3熔炉&r 更有效，例如 &3铁炉&r。您可以用 &6甘蔗&r 为其提供燃料。您也可能希望使用 &3电炉&r，具体取决于您的情况。 "]
+			id: "2B4F44E19AA7A1B6"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"熔炉\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电炉\"},\".\"]"
+			tasks: [{
+				id: "39B409F800210783"
+				item: "kubejs:pulsating_dust"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50FB5E0B0E0B142F"]
+			description: ["将&6末影珍珠&r融化成&6谐振末影&r。"]
+			icon: "thermal:ender_bucket"
+			id: "500B77982B9CDF9B"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"提取机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [
+				{
+					id: "231370C8AD261AE8"
+					item: "thermal:ender_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "25D0100456A15524"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "谐振末影"
+			x: -8.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5BE3E37772FAF6CB"]
+			description: ["您可以制作一个&6脉动预测矩阵&r产线，使用&6末影人数据模型&r 来生成&6末影珍珠&r。自我意识级别&6末影人数据模型&r 可以提供足够的&6末影珍珠&r 来支持 6.2 个其他模型的运行。"]
+			id: "50FB5E0B0E0B142F"
+			optional: true
+			tasks: [{
+				id: "3B35A9161911CB96"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 6.5d
+		}
+		{
+			dependency_requirement: "one_completed"
+			description: [
+				"前期获取&6圆石&r的最佳来源是&e热力 &3火成岩挤出机&r或&b格雷科技&r &3碎岩机&r。如果第一种不够用，你随时可以升级并多造几台。&r这是你的&e圆石产线&r的起点。"
+				""
+				"也是一种廉价的建筑材料。"
+			]
+			disable_toast: true
+			hide_until_deps_visible: true
+			id: "1881488CEB982FCD"
+			progression_mode: "flexible"
+			size: 2.0d
+			tasks: [{
+				id: "6A1B4224E18DC3EC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:cobblestone"
+					}
+				}
+				title: "圆石"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1881488CEB982FCD"]
+			description: ["主要用于装饰性方块。我想仍然是&e圆石工坊&r的一部分。"]
+			id: "6E06505BC7636985"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"熔炉\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电炉\"},\".\"]"
+			tasks: [{
+				id: "7429EE615EFC6A1C"
+				item: "minecraft:stone"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1881488CEB982FCD"]
+			description: ["将&6圆石&r碾碎成&6石头粉&r。您可以从&e矿石加工&r中获得大量&6石头粉&r，但这可能是您的副来源。您需要它来制作&6混凝土&r。您也可以离心它，尽管获得的资源不是很有用，而且数量非常少。"]
+			id: "4A56822201818607"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "3A88BF095D4C0DB9"
+				item: "gtceu:stone_dust"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"4A56822201818607"
+				"7A3F3FB2774A4632"
+				"4BC0A5F24E5837ED"
+			]
+			description: ["混合 &6 石头粉&r、&6粘土粉&r 和一些 &9水&r 制成 &6混凝土&r。这可能是获得&6混凝土&r的最简单方法。您将需要这个用于&6塑料混凝土&r，用于&2超净间&r，以及少量用于&6发射台&r。&o"]
+			icon: "gtceu:concrete_bucket"
+			id: "7F165C2BCCCBA565"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"搅拌机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [
+				{
+					id: "142F150D5A05D7FE"
+					item: "gtceu:concrete_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7A609D29572FE137"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "混凝土"
+			x: 9.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1881488CEB982FCD"]
+			description: ["将你的&6圆石&r粉碎成&6沙砾&r。"]
+			id: "2968DF8A3A0EBF89"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"锻造锤\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "4EE8610ED03A7BDD"
+				item: "minecraft:gravel"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2968DF8A3A0EBF89"]
+			description: ["在&6砂砾&r中寻找&6燧石&r。"]
+			id: "483B16F4D4291C82"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"筛选机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "3A7C55B0274C3CC2"
+				item: "minecraft:flint"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0933FF764C1D2399"]
+			description: ["粉碎你的&6粘土&r，制作&6粘土粉&r&r。它能变成许多有用的资源。"]
+			id: "7A3F3FB2774A4632"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "2F4B284ECF831238"
+				item: "gtceu:clay_dust"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"7A3F3FB2774A4632"
+				"261D2F3B1F2162D0"
+			]
+			description: ["拆分 &6粘土粉&r 可以制作 &6 钠粉&r、&6硅粉&r、&6锂粉&r 和 &6铝粉&r。&r 被动这条线非常重要，因为你需要大量的这些资源，而这是获得它们的最佳方式。"]
+			hide_until_deps_visible: true
+			id: "1D4B663AD87CA3C1"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "78F2F922F7B7F0EA"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:sodium_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lithium_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:aluminium_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:silicon_dust"
+							}
+						]
+					}
+				}
+				title: "钠、硅、锂或铝粉"
+				type: "item"
+			}]
+			title: "钠、硅、锂和铝"
+			x: 10.5d
+			y: -9.5d
+		}
+		{
+			description: ["获取&9水&r的方法有很多，但最值得注意的有：&3集水器&r，速度很慢但价格低廉；&b热力 &3水液蓄积器&r，稍贵一些但速度快得多；以及&b格雷科技 &3无限水覆盖板&r，价格贵得多，但因为是覆盖板所以节省空间，产水速度是&3蓄积器&r的16倍。\n\n目前来看，你大概应该使用&3水液蓄积器&r。"]
+			icon: "minecraft:water_bucket"
+			id: "4BC0A5F24E5837ED"
+			subtitle: "&o没错，确实有一个关于&9水&r的任务。"
+			tasks: [
+				{
+					id: "455987E6396919A1"
+					item: "minecraft:water_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "05C8F0728F992606"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "水"
+			x: 9.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"626330BB4A59E567"
+				"4BC0A5F24E5837ED"
+			]
+			description: ["将 &6尘土&r 和 &6水&r 结合起来，来生产 &6粘土&r。&r 进而获得更多资源。"]
+			id: "0933FF764C1D2399"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"化学反应釜\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "27C80697DA452BF5"
+				item: "minecraft:clay"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0933FF764C1D2399"]
+			description: ["合成黏土来制作您的&6粘土球&r。您也可以使用&3压缩抽屉&r。"]
+			id: "4107A9B0CA139E6C"
+			tasks: [{
+				id: "1EF9791BD7B77F35"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3380CBA4E4010EEC"]
+			description: ["将您的&6沙子&r破碎为&6粉&r。除了&6黏土&r和&6下界岩&r外，它什么也没用。"]
+			id: "626330BB4A59E567"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"锻造锤\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "6097D83B01AA2CBF"
+				item: "kubejs:dust"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2968DF8A3A0EBF89"]
+			description: ["将你的&6沙砾&r分解成&6沙子&r。这基本上只是&e圆石处理线&r的另一个步骤。"]
+			id: "3380CBA4E4010EEC"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"锻造锤\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "5ED3196F1A42F6C6"
+				item: "minecraft:sand"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			description: [
+				"&9熔岩&r主要有两种获取方式。第一种是使用&3化学反应釜&r将&6岩浆块&r转化为&9熔岩&r。第二种是在下界中，将&b格雷科技 &6流体钻机&r放在&9熔岩&r矿脉上方。"
+				""
+				"在这种情况下，你需要用&9熔岩&r来合成&6下界岩&r，不过&9熔岩&r也可以通过离心得到有用的资源，如&6钽铁矿&r、&6金&r和&6蓝宝石&r。"
+			]
+			icon: "minecraft:lava_bucket"
+			id: "36100ACD3655DAFF"
+			tasks: [
+				{
+					id: "3BEF917609AB7B4B"
+					item: "minecraft:lava_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "49671B99CAF250CF"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "熔岩"
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"36100ACD3655DAFF"
+				"626330BB4A59E567"
+			]
+			description: ["将你的&6尘土&r和&9岩浆&r结合成&6地狱岩&r。用于制作最初的&6地狱物质&r和&6地狱岩粉&r。"]
+			id: "33714BC51815A665"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"化学反应釜\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "1335F210887B7F3C"
+				item: "minecraft:netherrack"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["33714BC51815A665"]
+			description: ["将你的 &6下界岩&r 粉碎成 &6地狱岩粉&r 。用来制作&6下界蛋糕&r，但也可以用于离心获得&6红石&r、&6金&r、&6硫磺&r和&6煤&r。"]
+			id: "08D087B38EE0602B"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "3F8820777A1AB80D"
+				item: "gtceu:netherrack_dust"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["36100ACD3655DAFF"]
+			description: ["将你的&9熔岩&r冷却为&6黑曜石&r。你会需要很多黑曜石，所以一旦你达到&6HV&r，使用&3碎岩机&r可能是明智的，因为它们会在不消耗任何东西的情况下产生&6黑曜石&r。"]
+			id: "6B4A50B6F9F835EF"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"流体固化机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "0B086D94FCE75840"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6B4A50B6F9F835EF"]
+			description: ["将你的 &6 黑曜石&r 研磨成 &6 黑曜石粉&r。你需要很多这玩意去做 &6地岩粉&r。"]
+			id: "57D410C5A9EAFAD9"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "418DD246EDA607CD"
+				item: "gtceu:obsidian_dust"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["21654B6E703A2923"]
+			description: [
+				"将你的 &6砂岩&r 研磨成 &6硝石粉&r。这可能是获得 &6硝石粉&r 的最佳方式，&6空气尘&r需要大量的硝石粉 。如果你正在游玩普通模式，也可以通过 &b深度学习HNN&r 的方式获取 &6硝石粉&r。"
+				""
+				"你也可以电解硝石粉来获得&6钾&r，尽管并不推荐这样做，因为这样会消耗大量的&6硝石粉&r，而你很容易从其他来源获得大量的&6钾&r。"
+			]
+			id: "1349FBBCE3041081"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "6BA83E0FE524FA1B"
+				item: "gtceu:saltpeter_dust"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3380CBA4E4010EEC"]
+			description: ["将 &6沙子&r 压实成 &6砂岩&r。建议使用 &3末影接口的合成器&r 或 &6压缩机&r。"]
+			id: "21654B6E703A2923"
+			tasks: [{
+				id: "105B371C4873CAEB"
+				item: "minecraft:sandstone"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["599012DB0B179B3B"]
+			description: ["将您的 &6 石英砂&r 分解成 &6石英岩粉&r 和 &6赛特斯石英粉&r。这是&6赛特斯石英&r的良好可再生来源，同时大量用于&b应用能源2&r。"]
+			id: "201B129579ACF449"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [
+				{
+					id: "173CBB96166964FB"
+					item: "gtceu:quartzite_dust"
+					type: "item"
+				}
+				{
+					id: "60EC948DE2639EC3"
+					item: "ae2:certus_quartz_dust"
+					type: "item"
+				}
+			]
+			title: "石英岩和赛特斯石英粉"
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3380CBA4E4010EEC"]
+			description: ["将你的&6沙子&r粉碎成&6石英砂&r。可以通过离心机分离出有用的资源。"]
+			id: "599012DB0B179B3B"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "6D3FA82DF4858787"
+				item: "gtceu:quartz_sand_dust"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"3380CBA4E4010EEC"
+				"467BD25ED78C7EF8"
+			]
+			description: ["将你的&6沙子&r熔炼成&6玻璃&r。如果你在使用&3电炉&r熔炼，我认为使用升级后的&3熔炉&r（例如&3铁熔炉&r）会更高效，而且你可以用&6甘蔗&r作为燃料。不过，使用&3电弧炉&r可以使玻璃产量翻倍。之后，一旦解锁了&3多重熔炉&r，它将是完成这项任务的最佳选择。"]
+			hide_until_deps_visible: true
+			id: "33351123F08D92BE"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"熔炉\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电弧炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "70D37DC6A4C89B21"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:glass"
+					}
+				}
+				title: "玻璃"
+				type: "item"
+			}]
+			title: "玻璃"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"33351123F08D92BE"
+				"747A07B8142E9B49"
+			]
+			dependency_requirement: "one_completed"
+			description: ["将您的 &6玻璃&r 压碎成 &6玻璃粉&r。除了&6二氧化硅粉&r外，什么都没用。"]
+			id: "69BFFF8BFB3B3B5C"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "113028C111EF1CC8"
+				item: "gtceu:glass_dust"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["69BFFF8BFB3B3B5C"]
+			description: ["将&6 玻璃粉&r 离心成&6 二氧化硅粉。可电解成有用资源。"]
+			id: "3B8EFDA817243B9F"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "1DCE55AB1ECA9566"
+				item: "gtceu:silicon_dioxide_dust"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3B8EFDA817243B9F"]
+			description: ["将你的&6二氧化硅粉&r分解为&6硅粉和氧气&r。电解&6二氧化硅&r是游戏前期获取&6氧气&r的最佳来源，不过到了后期，根据你的情况，蒸馏&6液态空气&r可能更好。"]
+			id: "6E16CEC90AA82C32"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "5E475348CEFAFBBF"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:silicon_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:oxygen_bucket"
+							}
+						]
+					}
+				}
+				title: "硅粉或氧气桶"
+				type: "item"
+			}]
+			title: "硅与氧"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"33351123F08D92BE"
+				"5BE3E37772FAF6CB"
+			]
+			description: ["将您的 &6玻璃&r 变成 &6石英&r。&3电弧炉&r 制造 &6玻璃&r 支持 2.5 &3 同级别的电解机&r。您将需要大量的 &6石英&r，因此被动生产这一点至关重要。"]
+			hide_until_deps_visible: true
+			id: "6792DF5F9F320B98"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "79199213561E6E2C"
+				item: "minecraft:quartz"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6D61F343826FD239"]
+			description: ["将你的&6圆石&r粉碎成&6沙砾&r。"]
+			id: "5228EFF7200B4C91"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"锻造锤\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "7981A513A9BBFDC3"
+				item: "minecraft:gravel"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5228EFF7200B4C91"]
+			description: ["将您的&6沙砾&r分解成&6沙子&r。"]
+			id: "456239275544A789"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"锻造锤\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "3A229BA671666C89"
+				item: "minecraft:sand"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["456239275544A789"]
+			description: ["将你的 &6沙子&r 熔炼成 &6玻璃&r。如果你正在使用 &3 电炉&r 来冶炼它，使用升级后的 &3 熔炉&r 会更好，例如 &3铁炉&r，你可以用 &6甘蔗&r 来提供燃料。但是，使用 &3电弧炉&r 会使您的玻璃产量翻倍。稍后，一旦你解锁它们，&3工业熔炉&r 将是最好的。"]
+			id: "749281AED88852C2"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"熔炉\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电弧炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "5CB8E13112A61401"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["749281AED88852C2"]
+			description: ["将您的 &6玻璃&r 变成 &6石英&r。制造 &6玻璃&r 的 &3电弧炉&r 可支持 2.5 个同等级的 &3电解机&r。您将需要大量的 &6石英&r，因此建设被动产线至关重要。"]
+			id: "3BC7B5321B707F78"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "13EDE5C42D7590D4"
+				item: "minecraft:quartz"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["456239275544A789"]
+			description: ["将您的&6沙子&r破碎为&6尘土&r。"]
+			id: "66CA4A42DD474383"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"锻造锤\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "62CDC0E943DB3904"
+				item: "kubejs:dust"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"66CA4A42DD474383"
+				"447E9501E57DA010"
+			]
+			description: ["将您的 &6尘土&r 和一些 &6水&r 混合制成 &6粘土&r。 "]
+			id: "72861B317663600B"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"化学反应釜\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "1C1DC449620563CB"
+				item: "minecraft:clay"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BE3E37772FAF6CB"]
+			description: [
+				"前期获取&6圆石&r的最佳来源是&e热力 &3火成岩挤出机&r或&b格雷科技&r &3碎岩机&r。如果第一种不够用，你随时可以升级并多造几台。&r这是你的&e圆石产线&r的起点。"
+				""
+				"也是一种廉价的建筑材料。"
+			]
+			id: "6D61F343826FD239"
+			optional: true
+			size: 1.0d
+			tasks: [{
+				id: "44F09B9F2D173993"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:cobblestone"
+					}
+				}
+				title: "圆石"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BE3E37772FAF6CB"]
+			description: [
+				"获取&9水&r的方法有很多，但最值得注意的有：&3集水器&r，速度很慢但价格低廉；&b热力 &3水液蓄积器&r，稍贵一些但速度快得多；以及&b格雷科技 &3无限水覆盖板&r，价格贵得多，但因为是覆盖板所以节省空间，产水速度是&3蓄积器&r的16倍。\n\n目前来看，你大概应该使用&3水液蓄积器&r。"
+				""
+				"在这种情况下，你需要用&9水&r来制作&6黏土&r。"
+			]
+			icon: "minecraft:water_bucket"
+			id: "447E9501E57DA010"
+			optional: true
+			subtitle: "&o没错，确实有一个关于&9水&r的任务。"
+			tasks: [
+				{
+					id: "3D88A8072F2B5285"
+					item: "minecraft:water_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "62EA98351219BCF2"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "水"
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7A3F3FB2774A4632"
+				"68897FC5F720BB4F"
+			]
+			description: ["将 &6粘土粉&r 电解成 &6钠粉&r、&6硅粉&r、&6锂粉&r 和 &6铝粉&r。做被动生产非常重要，因为你大量需要这些资源，这是获得它们的最佳方式。"]
+			hide_until_deps_visible: true
+			id: "2664406B3CD20703"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "4F2994BE3E9A9D23"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:sodium_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lithium_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:aluminium_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:silicon_dust"
+							}
+						]
+					}
+				}
+				title: "钠、硅、锂或铝粉"
+				type: "item"
+			}]
+			title: "钠、硅、锂和铝"
+			x: 10.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"3380CBA4E4010EEC"
+				"07C571669B023A30"
+			]
+			description: ["将你的&6沙子&r烧炼成&6玻璃&r。如果你使用&3电炉&r来烧炼，那么使用升级版&3熔炉&r（例如&3铁熔炉&r）会更高效，你可以用&6甘蔗&r为其提供燃料。不过，使用&3电弧炉&r可以让玻璃产量翻倍。之后解锁&3多熔炉&r后，它将是做这件事的最佳选择。"]
+			hide_until_deps_visible: true
+			id: "747A07B8142E9B49"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电弧炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "6D27870CD7F95683"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:glass"
+					}
+				}
+				title: "玻璃"
+				type: "item"
+			}]
+			title: "玻璃"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["014D28F123261D8D"]
+			description: ["在一个仅存储&6紫水晶碎片&r的网络里，用&b应用能源&r的&3破坏面板&r收获正在生长的&6紫水晶簇&6，然后用您喜欢的方式把它们变成碎片。\n\n您可以使用&b应用能源&r的&3生长加速器&r让紫水晶更快地生长，就像催生赛特斯石英一样。"]
+			id: "093883A81E6926E2"
+			optional: true
+			tasks: [{
+				id: "6FA9B7FAD016DFB2"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["093883A81E6926E2"]
+			description: ["把&6紫水晶碎片&r分解成&6紫水晶粉&r。"]
+			id: "2794D9A3AD594F6A"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "26E3FA1008B6CB88"
+				item: "gtceu:amethyst_dust"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2794D9A3AD594F6A"]
+			description: ["从&6紫水晶粉&r中分离出&6二氧化硅粉&r。若拥有足够的紫水晶母岩，其产出可与&e圆石处理线&r相媲美。"]
+			id: "6F10BBD085BF7532"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "551C6F157CB6FA51"
+				item: "gtceu:silicon_dioxide_dust"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5E3CBC929557418F"]
+			description: ["首先， 你需要找到一些 &6紫水晶母岩&r， 它们位于 &e紫晶洞&r内。直接挖掉会导致它们损坏，因此你应该在现场布置自动化或者用 &3剪切粘贴小帮手&r or &3空间存储&r来搬运。"]
+			hide_until_deps_visible: true
+			icon: "minecraft:budding_amethyst"
+			id: "014D28F123261D8D"
+			optional: true
+			tasks: [{
+				id: "5D3F46B55F0E9B1C"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:budding_amethyst"
+				type: "observation"
+			}]
+			title: "紫水晶母岩"
+			x: -11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2794D9A3AD594F6A"]
+			description: ["从&6紫水晶粉&r中分离出&6铁粉&r。这是一种廉价且简便的&6铁&r来源，无需任何额外投入即可将其转化为&6钢&r。"]
+			id: "2612A01CCC73DF1A"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "4B9B9E4581922FF1"
+				item: "gtceu:iron_dust"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6F10BBD085BF7532"]
+			description: ["将你的&6二氧化硅粉&r分解为&6硅粉和氧气&r。电解&6二氧化硅&r是游戏前期获取&6氧气&r的最佳来源，不过到了后期，根据你的情况，蒸馏&6液态空气&r可能更好。"]
+			id: "7B4EB40F016DBD76"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电解机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "58C2B5EB1690BFE9"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:silicon_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:oxygen_bucket"
+							}
+						]
+					}
+				}
+				title: "硅粉或氧气桶"
+				type: "item"
+			}]
+			title: "硅与氧"
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7B4EB40F016DBD76"
+				"4EC63681CBC1CAD2"
+			]
+			description: ["使用&6二氧化硅粉&r中的&9氧气&r，将你的&6铁锭&r转化为&6锻铁锭&r。虽然还有其他方法可以获得&6锻铁&r，但这是早期游戏中最快捷的选择。"]
+			id: "7CFC483280B08A26"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电弧炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "75938527A9D05C8B"
+				item: "gtceu:wrought_iron_ingot"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2612A01CCC73DF1A"]
+			description: ["将你的&6铁粉&r烧炼成&6铁锭&r。你应该使用&b铁熔炉&r或&3电炉&r中的升级熔炉来完成这一步。之后解锁&3多熔炉&r后，它将是做这件事的最佳选择。"]
+			id: "4EC63681CBC1CAD2"
+			optional: true
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"熔炉\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电炉\"},\".\"]"
+			tasks: [{
+				id: "42D25699329E820D"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"7CFC483280B08A26"
+				"7B4EB40F016DBD76"
+			]
+			description: ["将你的&6锻铁&r冶炼成&6钢&r。此过程会产生&6灰烬&r副产品，这些灰烬可以进行离心处理以获得更多副产品，或者干脆丢弃。\n\n仅用&6紫水晶&r就能制作出&6钢&r，真是太方便了！"]
+			id: "031A5A2B3AA99782"
+			optional: true
+			size: 2.0d
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电弧高炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "5851026225C2E439"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3380CBA4E4010EEC"]
+			description: ["把&6沙子&r重塑为&6灵魂沙&r。除了在原版游戏中用于制作气泡升降机和召唤&e凋灵&r外，灵魂沙还可用于合成&6玄色魂金&r，并且可以通过离心提取资源。"]
+			id: "1E6CDC008C85D941"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"原子重构机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "173EB624F12777AD"
+				item: "minecraft:soul_sand"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1E6CDC008C85D941"]
+			description: ["将&6灵魂沙&r放入离心机中，可以得到&6硝石粉&r、&6煤粉&r、&9石油&r，以及一些原始的&6沙&r。作为这些材料的主要来源，这个过程相当耗电且缓慢，但它能很好地补充你的其他选择。"]
+			id: "1AFB2AD1A572E1D3"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "11CDB77540DAC85D"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:saltpeter_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:coal_dust"
+							}
+							{
+								Count: 1b
+								id: "gtceu:oil_bucket"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "硝石，煤炭，还有石油"
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["59CC348BC6199793"]
+			description: [
+				"[\"\",{\"text\":\"要收集\"},{\"color\":\"gold\",\"text\":\"木材\"},{\"text\":\"到所需的规模，你需要先使用\"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"植物培育机\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2607F8404B56773B\"}},{\"text\":\"，并在解锁后升级为\"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"温室\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3A71D736AE5C17E2\"}},{\"text\":\"。\"}]"
+				""
+				"这两种选择都需要&9水&r和能量来运行，并接受&6肥料&r来提高产量——不过&3温室&r的速度要快得多。"
+			]
+			id: "0E8C258BD7E36154"
+			size: 2.0d
+			subtitle: "&o单靠撸树可不够。&r"
+			tasks: [{
+				id: "10903B2BD99A6BDE"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				type: "item"
+			}]
+			title: "木材"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			description: ["在破坏相应类型树木的叶子时，可以掉落&6树苗&r。\n\n你尤其要以&6橡胶树苗&r为目标，因为它们在收获时能提供&6粘性树脂&r。"]
+			id: "59CC348BC6199793"
+			tasks: [{
+				id: "7FCB53B3E3E4F56C"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:saplings"
+					}
+				}
+				type: "item"
+			}]
+			title: "树苗"
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"59CC348BC6199793"
+				"0E8C258BD7E36154"
+			]
+			description: ["如果你选择种植&6橡胶树苗&r，那么你将获得&6粘性树脂&r。对你获得的&r橡胶原木&r进行&3离心处理&r，你将获得一些额外收益，同时还会得到&6碳粉&r和&9甲烷&r。\n\n这种物质用途广泛，尤其是在游戏初期。你一定要被动地生产它。"]
+			id: "2BF1E9CC0D7F7C91"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"植物培育机\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"温室\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "2A48AD6742E0AF73"
+				item: "gtceu:sticky_resin"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"59CC348BC6199793"
+				"2BF1E9CC0D7F7C91"
+			]
+			description: ["大多数植物材料都可以被加工或压缩成&6植物球&r。当它们被&3研磨&r成&6生物糠&r时，通常更有用。"]
+			id: "345470975C5570B7"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"压缩机\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "03F9D0068CD89D92"
+				item: "gtceu:plant_ball"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["345470975C5570B7"]
+			description: ["如果你找不到&e黏液块&r，可以把&6植物球&r熔炼成&6黏液球&r。"]
+			id: "0C80D39012952549"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"熔炉\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"电炉\"},\".\"]"
+			tasks: [{
+				id: "6BE7D65608B5E334"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["345470975C5570B7"]
+			description: ["把&6植物球&r压碎成&6生物糠&r。"]
+			id: "1FEC7E9025F6277A"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},\".\"]"
+			tasks: [{
+				id: "2A414D121B56DCC8"
+				item: "gtceu:bio_chaff"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2BF1E9CC0D7F7C91"]
+			description: ["生橡胶末可以从&6粘性树脂&r中&3离心&r提取，但如果你不追求&9胶水&r或&6植物球&r，那么使用&3提取机&r会更快。"]
+			id: "5560E43D1B773B93"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"提取机\"},\".\"]"
+			tasks: [{
+				id: "0E95715740F8359B"
+				item: "gtceu:raw_rubber_dust"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2BF1E9CC0D7F7C91"]
+			description: ["&9胶水&r可以从&6粘性树脂&r中离心提取。这是制作这种物质最简单的配方，也是最便宜的，除非你有多余的某些化学品。\n\n&9胶水&r本身有多种用途，其中大多数是与在&3工作台&r上执行的配方相对应的&3组装机&r配方。"]
+			icon: "gtceu:glue_bucket"
+			id: "519389755420A7A8"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},\".\"]"
+			tasks: [
+				{
+					id: "48CAAA4DA3F8281C"
+					item: "gtceu:glue_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5F873954A02F0209"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"2AC7A8036CA65AF3"
+				"1FEC7E9025F6277A"
+			]
+			description: ["虽然大多数植物物质可以直接获取&9生物质&r，但更有效的方法是将这些植物物质转化为&6生物糠&r，然后再将其投入&3酿造室&r。\n\n&3热解炉&r可用于以更高的效率从&6生物质糠&r中制造&9生物质&r，但速度明显较慢。"]
+			icon: "gtceu:biomass_bucket"
+			id: "3B1873913255E7C0"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"酿造室\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"热解炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [
+				{
+					id: "64C7D02CF6242D24"
+					item: "gtceu:biomass_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "044264CD41C23764"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			description: ["获取&9水&r的方法有很多，但最值得注意的有：&3集水器&r，速度很慢但价格低廉；&b热力 &3水液蓄积器&r，稍贵一些但速度快得多；以及&b格雷科技 &3无限水覆盖板&r，价格贵得多，但因为是覆盖板所以节省空间，产水速度是&3蓄积器&r的16倍。\n\n目前来看，你大概应该使用&3水液蓄积器&r。"]
+			icon: "minecraft:water_bucket"
+			id: "2AC7A8036CA65AF3"
+			subtitle: "&o没错，确实有一个关于&9水&r的任务。"
+			tasks: [
+				{
+					id: "66EE299E0F4A6BF8"
+					item: "minecraft:water_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "44E8278736719DAE"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "水"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1FEC7E9025F6277A"]
+			description: ["如果你不想大量挖土，可以将你的&6生物糠&r压碎成&6泥土&r。"]
+			id: "21CD97B41E37D290"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},\".\"]"
+			tasks: [{
+				id: "6B484201FA9B4D9E"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			x: 6.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0E8C258BD7E36154"]
+			description: ["把你的&6原木&r压碎成&6木浆&r。"]
+			id: "0C24E6D1F1D2A3AE"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"研磨机\"},\".\"]"
+			tasks: [{
+				id: "5BB26CEAFE4B5113"
+				item: "gtceu:wood_dust"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4A0D7BD20D857B73"
+				"21CD97B41E37D290"
+				"2AC7A8036CA65AF3"
+				"779632FC75C4FE6C"
+			]
+			description: [
+				"经过足够的加工处理，你可以用&6树苗&r、&6原木&r和&9水&r制作出&6肥料&r。这样，你就可以增强你的植物生长机器，使其产出倍增。"
+				""
+				"不过，用这种方法很难大量生产&6肥料&r。如果你需要的量超过了这种方法所能生产的量，请考虑使用其他方法。"
+			]
+			id: "483A64A744DA61C5"
+			subtitle: "生生不息"
+			tasks: [{
+				id: "202862FE2147DA1E"
+				item: "gtceu:fertilizer"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21CD97B41E37D290"]
+			description: ["你可以将你的&6泥土&r离心成&6沙子&r，但你可能会发现，用你的&e圆石处理线&r来辅助这一步骤会更容易。最终，这取决于你。"]
+			id: "4A0D7BD20D857B73"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"离心机\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"LV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "6A68E1D21F7FA886"
+				item: "minecraft:sand"
+				type: "item"
+			}]
+			x: 6.75d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3B1873913255E7C0"]
+			description: ["从&9生物质&r中获得&9乙醇&r时，您应该使用&3蒸馏器&r而不是&3蒸馏塔&r——额外的副产品&9水&r不值得增加的能源成本。"]
+			icon: "gtceu:ethanol_bucket"
+			id: "60A7102F5BA0DE19"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"蒸馏室\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [
+				{
+					id: "794EFF38BC2B0474"
+					item: "gtceu:ethanol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "69AB85ED2AAB7D29"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0E8C258BD7E36154"]
+			description: ["将你的&6原木&r烧成&6木炭&r和&9杂酚油&r。\n\n起初，&3焦炉&r就足够了，但&3热解炉&r的速度和效率都要高出几倍。"]
+			id: "428C5BFD6A614FE2"
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"焦炉\"},{\"italic\":\"true\",\"text\":\"或\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"热解炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [{
+				id: "24B053EBD3DD3EFB"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "minecraft:charcoal"
+							}
+							{
+								Count: 1b
+								id: "gtceu:creosote_bucket"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "木炭与杂酚油"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0E8C258BD7E36154"]
+			description: ["使用&3热解炉&r，你可以将&6原木&r烘烤成&9木炭副产品&r或其任何馏分。进入&6HV&r之后，这些馏分可以进一步蒸馏和加工成有用的化学品，如&9甲苯&r、&9苯酚&r、&9苯&r、&9甲醇&r、&9丙酮&r、&9乙酸&r等。"]
+			icon: "gtceu:charcoal_byproducts_bucket"
+			id: "57C389A59CA5E00F"
+			size: 1.25d
+			subtitle: "[\"\",{\"italic\":\"true\",\"text\":\"这一步骤需要\"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"热解炉\"},{\"italic\":\"true\",\"text\":\"，至少 \"},{\"italic\":\"true\",\"bold\":\"true\",\"text\":\"MV\"},{\"italic\":\"true\",\"text\":\" 等级。\"}]"
+			tasks: [
+				{
+					id: "06604A48AED2B19B"
+					item: "gtceu:charcoal_byproducts_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "68C4CAB6B5F7F417"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1FEC7E9025F6277A"
+				"0C24E6D1F1D2A3AE"
+			]
+			description: ["&6堆肥混合物&r是&6木浆&r和&6生物糠&r的组合，可以用作利用有机物生产&6肥料&r的方法，或者在没有&3堆肥桶&r的情况下生产&6堆肥&r。"]
+			id: "779632FC75C4FE6C"
+			tasks: [{
+				id: "3173BEB39CD72C40"
+				item: "gtceu:compost_mix_dust"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+	]
+	title: "再生资源产线"
+}

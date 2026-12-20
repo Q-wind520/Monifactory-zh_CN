@@ -1,0 +1,503 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "simulating_resources"
+	group: "0D5BFFD0A5E49312"
+	icon: "hostilenetworks:sim_chamber"
+	id: "6D8C988EFB3F7437"
+	order_index: 2
+	quest_links: [
+		{
+			id: "6EE0A9137212A27C"
+			linked_quest: "51FD757E07E397A1"
+			shape: "hexagon"
+			size: 1.5d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "710EE32CD2237464"
+			linked_quest: "7A716485BBDA8629"
+			shape: "hexagon"
+			size: 1.5d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			id: "7C96B978ECCC01E4"
+			linked_quest: "5A70898C99B828E3"
+			shape: "hexagon"
+			size: 1.75d
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			id: "58C105ED6ECB1E6D"
+			linked_quest: "161F61C28DBC5941"
+			shape: "hexagon"
+			size: 1.75d
+			x: 1.5d
+			y: -5.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"6A914B240E1A7BCB"
+				"715BC5C7DAC53B7B"
+			]
+			description: [
+				"模拟击杀怪物会按几率产出这种怪物的&6预测产物&r。"
+				""
+				"将&6怪物预测产物&r放入&3战利品制造器&r会让你得到这个怪物的其中一种掉落物。"
+				""
+				"和&3模拟室&r一样，战利品制造器是&a没有朝向&r的，并且&a所有面&r均可输入输出。"
+			]
+			hide_until_deps_visible: true
+			id: "0006FEA1843FEA0A"
+			rewards: [{
+				id: "41BB142FCD5A17DD"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "55E8991AB9A9ED20"
+				item: "hostilenetworks:loot_fabricator"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["715BC5C7DAC53B7B"]
+			description: [
+				"你可以将各种物品与 &6空白数据模型&r 结合，生成一个完整的 &6数据模型&r，然后将其放入 &3模拟室&r 中运行。"
+				""
+				"在&9Monifactory&r中，所有&6数据模型&r一开始就是自我意识级别。"
+			]
+			icon: "hostilenetworks:blank_data_model"
+			id: "73C6E2724EBEC997"
+			rewards: [{
+				id: "6D51757F4B8A104D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4E993E92512B1386"
+					item: "hostilenetworks:blank_data_model"
+					type: "item"
+				}
+				{
+					id: "7B6FC48A79FB076D"
+					item: "hostilenetworks:prediction_matrix"
+					type: "item"
+				}
+			]
+			title: "模拟生物"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["72D61AFACC53A34A"]
+			description: ["就像主世界的生物数据一样，没有必要急于完成这些。只需在处理其他项目时运行它们即可。"]
+			id: "1062A387E899434C"
+			rewards: [{
+				count: 10
+				id: "657734BD98FA415C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "39BB37A04BD2A17D"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:blaze"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "02A84CAF628AA38A"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:wither_skeleton"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "7CD80AE13126B3DC"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:ghast"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4A978A377C6FDB16"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:zombified_piglin"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "&4地狱&r 生物"
+			x: -0.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2201391DEEBE79E4"]
+			description: [
+				"不必急于完成所有这些工作并进行升级，但它们确实提供了一些基本资源的良好来源，以换取RF。"
+				""
+				"看看每个生物的 &6预测产物&r 提供了什么，并为你感兴趣的所有生物建造模拟室。如果您的电跟得上，那么运行多个相同的模型甚至可能是有利的。"
+			]
+			id: "61E018C3BAB05818"
+			rewards: [{
+				count: 10
+				id: "37D51103CDBEF3CF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "392C69C0A027A256"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:zombie"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "5AE0806274510B68"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:creeper"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "3D6D1F055EE8FCCF"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:witch"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "044CAD01DB09EE97"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:skeleton"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1FE91F62FA6DBFDC"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:spider"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "29EBB069295CAC7A"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:guardian"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4353BDD964D462FA"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:slime"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "&2主世界&r 生物"
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["73C6E2724EBEC997"]
+			description: [
+				"为 &3模拟室&r 提供RF和 &6脉冲预测矩阵&r。然后插入您选择的 &6数据模型&r。模拟室将消耗预测矩阵和相当多的能量来模拟击杀生物。这将生成 &6主世界物质&r，并可能偶尔提供 &6怪物预测&r 的数据。"
+				""
+				"&6主世界物质&r 可以食用来获得经验，或者与其他材料结合来获得主世界生物的掉落物，以及其他形式的物质。有了这些掉落物和其他类型的物质，你就可以为许多其他类型的生物创建数据模型了！"
+			]
+			id: "2201391DEEBE79E4"
+			rewards: [{
+				id: "1009ACAEC97F01D9"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "26B7583E7E5E6B17"
+				item: "hostilenetworks:overworld_prediction"
+				type: "item"
+			}]
+			title: "&2主世界&r物质"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2201391DEEBE79E4"]
+			description: [
+				"&6主世界物质&r 和 &6地狱岩&r 可以合成为 &6地狱物质&r。"
+				""
+				"下界岩可以通过在&3化学反应釜&r中结合&6尘土&r和&c岩浆&r来获得。"
+			]
+			id: "72D61AFACC53A34A"
+			rewards: [{
+				id: "364D96E3EA9A4952"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6C1AAFF54A2ADB45"
+				item: "hostilenetworks:nether_prediction"
+				type: "item"
+			}]
+			title: "&4地狱&r物质"
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["72D61AFACC53A34A"]
+			description: ["&6地狱物质&r 和 &6末影珍珠&r 可以合成界外物质。"]
+			id: "09F8678BBA41D15E"
+			rewards: [{
+				id: "1F5EA736BD59C447"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "561690BFD67351E7"
+				item: "hostilenetworks:end_prediction"
+				type: "item"
+			}]
+			title: "&5界外&r物质"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["09F8678BBA41D15E"]
+			description: ["其中一些模拟此时将开始消耗大量的电力，所以如果你发现这很困难，不要害怕推迟这些数据模型的进展，以后再说。"]
+			id: "637953544CE66BDB"
+			rewards: [{
+				count: 10
+				id: "13A8E2F02B97AC09"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4F5F5198F39BABCA"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:enderman"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1BA5BE35C701AC5C"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:shulker"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "2D300F4677701B59"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:wither"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1C75BB7AF0616CD8"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:ender_dragon"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "0A2B07B076638423"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:warden"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "&8末地&r生物"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"645B1DCB3DA7198A"
+				"3BD20358F137E7C6"
+				"5BE3E37772FAF6CB"
+			]
+			description: [
+				"来自&b敌对神经网络&r(&b简称HNN&r)的&3&a模拟室&f&r允许你以完全环保(和服务器友好)的方式养殖怪物！"
+				""
+				"模拟的怪物可以产出原始物质为你提供许多基本资源(如&e铁&r、&e金&r、&e锡&r、&e铜&r、&e钻石&r等)。"
+				""
+				"在游戏早期设置&bHNN&r自动化&a非常重要&r，因为它让你可以获得无限量的基础资源！"
+				""
+				"&3&a模拟室&f&r没有方向性，所以你可以从任何一侧输入和输出。"
+				""
+				"&9你再也不需要训练&6数据模型&9了，所有&6数据模型&9一开始都是具备自我意识的！"
+				""
+				"是的，你也可以用&6钻石&r来发电。"
+			]
+			hide_until_deps_visible: true
+			id: "715BC5C7DAC53B7B"
+			optional: true
+			rewards: [{
+				id: "518DD0C9237B4DBC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "15A06F5EF4CADA4C"
+				item: "hostilenetworks:sim_chamber"
+				type: "item"
+			}]
+			title: "&9怪物模拟"
+			x: -0.5d
+			y: -1.0d
+		}
+	]
+	title: "资源模拟"
+}

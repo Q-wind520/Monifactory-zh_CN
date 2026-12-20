@@ -1,0 +1,1959 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "some_assembly_required"
+	group: "18F0ED1F9A002C08"
+	icon: "gtceu:assembly_line"
+	id: "058B7FE882875343"
+	order_index: 5
+	quest_links: [
+		{
+			id: "4AB71382C803BD92"
+			linked_quest: "1DFF7C35B5B26B80"
+			shape: "hexagon"
+			x: -12.25d
+			y: -8.0d
+		}
+		{
+			id: "1596B621A4F022CC"
+			linked_quest: "2DD1E2391DA3170C"
+			shape: "hexagon"
+			x: -10.25d
+			y: -8.0d
+		}
+		{
+			id: "68CD175ED7E7E9FE"
+			linked_quest: "4DB622A78605A2EB"
+			shape: "gear"
+			size: 1.5d
+			x: -8.25d
+			y: -8.0d
+		}
+		{
+			id: "760BD8D5E0B0FE24"
+			linked_quest: "57A6FE885489C3ED"
+			x: -7.5d
+			y: -6.75d
+		}
+		{
+			id: "1C267CF4E1689C85"
+			linked_quest: "4E63CE9607E3B792"
+			shape: "hexagon"
+			size: 1.5d
+			x: -6.25d
+			y: -8.0d
+		}
+		{
+			id: "7E828413AC5F2CE2"
+			linked_quest: "47D092CBA484C0DE"
+			shape: "hexagon"
+			x: -6.25d
+			y: -6.0d
+		}
+		{
+			id: "7A8ECF14A7DB76F8"
+			linked_quest: "1FF5C2A3CAB76088"
+			shape: "hexagon"
+			x: -6.25d
+			y: -4.0d
+		}
+		{
+			id: "2DAEEE4673ACDE81"
+			linked_quest: "6CE6674C20500023"
+			shape: "hexagon"
+			x: -6.25d
+			y: -2.0d
+		}
+		{
+			id: "69D9E5D2192FE218"
+			linked_quest: "521977C7165229F1"
+			shape: "gear"
+			size: 1.5d
+			x: -6.25d
+			y: 0.0d
+		}
+		{
+			id: "3580707E636655C2"
+			linked_quest: "11154356854B64DA"
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			id: "1C4EBBFDD443BAE7"
+			linked_quest: "53EC3831D66769CA"
+			shape: "hexagon"
+			x: 5.75d
+			y: 0.75d
+		}
+		{
+			id: "24BED0E27BD54DB6"
+			linked_quest: "0BB798ACFE684AA9"
+			shape: "hexagon"
+			size: 1.5d
+			x: -3.25d
+			y: 0.0d
+		}
+		{
+			id: "7DFA3535BA3EEDFC"
+			linked_quest: "54C3B1B782FDF57F"
+			x: -10.25d
+			y: 2.75d
+		}
+		{
+			id: "618C6CA76FB63461"
+			linked_quest: "6A76B3DCA599B9B5"
+			shape: "hexagon"
+			size: 1.5d
+			x: 16.0d
+			y: 7.25d
+		}
+		{
+			id: "43E9A85C57CF1C7D"
+			linked_quest: "044553423097C3C7"
+			x: 12.25d
+			y: -2.75d
+		}
+		{
+			id: "1E75CED3B4A1296A"
+			linked_quest: "3DD8D9EEA7189186"
+			shape: "hexagon"
+			x: 7.25d
+			y: 0.0d
+		}
+		{
+			id: "4A7A31C3C07C98F9"
+			linked_quest: "27A80F018F59EF1E"
+			shape: "hexagon"
+			size: 1.1d
+			x: 14.75d
+			y: 4.675d
+		}
+		{
+			id: "171E1089E43EE76B"
+			linked_quest: "1405D08C6A87B3BB"
+			size: 1.25d
+			x: -8.25d
+			y: 6.75d
+		}
+		{
+			id: "431DA0890FF11DE1"
+			linked_quest: "63C3077124BC81FD"
+			x: -8.5d
+			y: -5.25d
+		}
+		{
+			id: "53D04354B8061A41"
+			linked_quest: "6B80737C5E1359F7"
+			shape: "hexagon"
+			x: 8.5d
+			y: 6.0d
+		}
+		{
+			id: "3260188D1D1543AC"
+			linked_quest: "424413BBCE3FD3BF"
+			shape: "hexagon"
+			x: 7.25d
+			y: 4.75d
+		}
+		{
+			id: "57D9AB6BFC44C8FE"
+			linked_quest: "28CA4E5308EC0BB9"
+			shape: "hexagon"
+			size: 1.25d
+			x: 4.25d
+			y: 2.75d
+		}
+		{
+			id: "1280D62386BC2C4E"
+			linked_quest: "15FAEE3F625265F4"
+			shape: "hexagon"
+			x: 0.75d
+			y: 6.75d
+		}
+		{
+			id: "6A0F4CBB58BE6D22"
+			linked_quest: "7A65459E4DFAAC2D"
+			shape: "hexagon"
+			size: 1.5d
+			x: 0.75d
+			y: 8.75d
+		}
+		{
+			id: "3FF813B417BA0F0C"
+			linked_quest: "15DBB22E3DC0AFB7"
+			shape: "hexagon"
+			size: 2.0d
+			x: 13.25d
+			y: 4.75d
+		}
+		{
+			id: "357D1A1342B62C34"
+			linked_quest: "023197AB7CDBDD6E"
+			shape: "hexagon"
+			size: 2.0d
+			x: 10.75d
+			y: 4.75d
+		}
+		{
+			id: "73970F01D2A201B5"
+			linked_quest: "49B872B193268554"
+			shape: "hexagon"
+			size: 1.5d
+			x: 4.25d
+			y: -1.5d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"77582C534A994D7C"
+				"7E09D4E00BFA4970"
+				"386DB3C9E646764D"
+			]
+			description: [
+				"&3高级微型宇宙投影仪&r是一种更强大的投影仪，用于将&6四阶&r到&6六阶微型采掘机&r发送到微型宇宙中。"
+				""
+				"此外，在配方所需等级之上，每使用一个更高级别的投影仪，你都会获得一次免费的无损超频，这与&3电力高炉&r通过温度授予无损超频的方式类似。"
+				""
+				"这一级别需要&6EV力场发生器&r，因此也需要&6铀&r。你可以通过加工&6晶质铀矿&r来获得一些。"
+				""
+				"初期采掘任务可使用&eIV功率&r，而后续任务则需要&eLuV功率&r。与之前的投影仪一样，此结构支持超频，且其总线和仓的位置可与任何&6微型宇宙投影仪外壳&r互换。"
+				""
+				"&6潜行-右击&r控制器以启用世界内预览。"
+			]
+			icon: "monilabs:advanced_microverse_projector"
+			id: "52F1953ED72A8AA6"
+			rewards: [{
+				id: "5AE89BD5E0053CAD"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "2AC4B505FA1D3CD7"
+					item: "monilabs:advanced_microverse_projector"
+					type: "item"
+				}
+				{
+					count: 49L
+					id: "078732970112DE64"
+					item: "monilabs:microverse_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "75F7637F2A28B88D"
+					item: "gtceu:tempered_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "47AE5E0A855FB7CF"
+					item: "gtceu:assembly_line_grating"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "32E17E2541B4A6AA"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2BFE29E8F92DF014"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6986DF3E1F245C79"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "188AD96703592BAB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "高级微型宇宙投影仪"
+			x: 12.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["53C00EA9D9BEE776"]
+			description: [
+				"&6铟&r是一种稀有材料，需要专门的批量矿石处理才能获得。它可用于制作&6磷化铟镓&r（InGaP）。"
+				""
+				"你需要用&3洗矿厂&r或&3化学浸洗器&r提纯&6方铅矿&r和&6闪锌矿&r，以获得&6纯净的粉碎&r矿石。这些需要与&9硫酸&r一起放入&3化学反应釜&r中，最终得到&9铟富集溶液&r。"
+				""
+				"这需要与&6铝&r在另一个化学反应釜中反应，生成&2小堆铟粉、亚硫酸铝&r和&9铅锌溶液&r。后两者可以通过离心机分离成各种有用的材料，而小堆铟可以组合成完整的粉末。"
+				""
+				"之后，你可以用&6辉银矿&r替换&6方铅矿&r或&6闪锌矿&r。&2铟也可以在LuV的硅岩处理中获得。"
+			]
+			id: "6E5343E45E99CBAD"
+			rewards: [{
+				id: "6655983AB054E8EA"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "76BD7DC9E8DFF0C6"
+				item: "gtceu:indium_dust"
+				type: "item"
+			}]
+			title: "铟"
+			x: -4.5d
+			y: -4.75d
+		}
+		{
+			dependencies: [
+				"6E5343E45E99CBAD"
+				"11154356854B64DA"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6量子位CPU&r是&6量子电路&r的关键高级电路晶圆。"
+				""
+				"两种方式制造："
+				""
+				"更简单的配方是使用两个 &6量子之眼&r 和两个熔融的 &9砷化镓&r 来增强 &6纳米CPU晶圆&r。这个配方很慢，每次合成需要更多的 &9氡&r。"
+				""
+				"另一条路线则使用 &6磷化铟镓粉&r 和少量的氡。这跳过了制作缓慢的量子之眼，而且在此过程中使用的氡要少得多，但需要特殊的产线来获得 &6I铟&r。"
+				""
+				"第二条路线总体上更好，而且您需要用铟加工来完成整合包，所以不妨这样做。"
+			]
+			id: "1903B26C95DD325A"
+			rewards: [{
+				id: "6AC4AD3CD3FE51B3"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "1A7AA84791A76177"
+				item: "gtceu:qbit_cpu_chip"
+				type: "item"
+			}]
+			title: "QBit处理器"
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"672D43BD113251EA"
+				"605062720747B482"
+			]
+			description: [
+				"&3装配线&r是一个大型多方块结构，用于制造复杂的材料，类似于&3组装机&r。这些将在未来制造各种组件和机械时至关重要。"
+				""
+				"确保你的发电和电路生产能够应对挑战。&2装配线的配方不需要编程电路。&r"
+				""
+				"与其他机器不同，&3组装线&r要求物品输入按顺序排列，且所有未使用的输入槽必须为空。在专家模式下，流体输入也需要按顺序排列。配方中的第一个物品应放在最靠近控制器的输入总线中。这使自动化变得复杂得多。"
+				""
+				"这个任务需要一个10单位长的装配线，允许9个输入和1个输出。这是一个足够大的装配线来制造&6LuV组件&r，但你需要在后续项目中扩展到更多的输入。"
+				"{@pagebreak}"
+				"装配线的结构比其他多方块结构更严格一些："
+				""
+				"- &a输入总线&r 只能沿着底部放置，必须全部为&8ULV&r级，并且必须朝下。&a输出总线&r必须放置在输入总线行的最末端，可以是任何级别。"
+				""
+				"- &a流体输入仓&r只能替换底部的&6钢机械方块&r。"
+				""
+				"- &a能源仓&r只能放置在顶部的&6钢机械方块&r行内。"
+				""
+				"- &2数据访问仓&r必须替换与装配线控制器方块同一侧的&6格栅机械方块&r。之后，你可以用&2光学数据靶仓&r替换它。请参考相邻任务了解装配线数据系统的工作原理。"
+				""
+				"如果你的配方没有运行，请确保你在 &2数据访问仓&r 或连接的 &3数据库&r 中有相应的 &e数据&r。"
+			]
+			icon: "gtceu:assembly_line"
+			id: "6DAB13A7BDECE94E"
+			rewards: [{
+				id: "42076303CC86ECC9"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "17A506152F4D9582"
+					item: "gtceu:assembly_line"
+					type: "item"
+				}
+				{
+					count: 29L
+					id: "7497F00CED97F4DA"
+					item: "gtceu:solid_machine_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "65DBFA3899B0BF69"
+					item: "gtceu:assembly_line_unit"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "034A6892C4736EE2"
+					item: "gtceu:assembly_line_grating"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "13EA465FE104347C"
+					item: "gtceu:laminated_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "6D2A69F8627ECAB4"
+					item: "gtceu:assembly_line_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1CAF65797B20AC6F"
+					item: "gtceu:data_access_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 9L
+					disable_toast: true
+					id: "65BD8613A3E3515C"
+					item: "gtceu:ulv_input_bus"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "794423EB8C96C999"
+					item: "gtceu:ulv_output_bus"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "387214B8A372DF36"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:iv_energy_input_hatch"
+								}
+								{
+									Count: 1b
+									id: "gtceu:iv_energy_input_hatch_4a"
+								}
+								{
+									Count: 1b
+									id: "gtceu:iv_energy_input_hatch_16a"
+								}
+							]
+						}
+					}
+					optional_task: true
+					title: "任意IV能源仓"
+					type: "item"
+				}
+			]
+			title: "&2装配线"
+			x: 0.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39FD6F1076559156"]
+			description: [
+				"&3装配线&r 需要&e数据&r提供有关如何制作物品的信息，然后才能制作它们。有关如何制作每件物品的数据存储在 &6闪存&r 中，并由 &a数据访问仓&r 读取。这些数据是制作 &6LuV 组件&r 和 &3裂变反应堆&r 等所必需的。"
+				"{@pagebreak}"
+				"首先，制作一个&3扫描仪&r 和几个&6闪存&r。最初的扫描仪配方以&6HV&r运行，但&9IV&r很快会用到，因此不妨制作IV的。"
+				""
+				"在&bEMI&r里对着你想要制作的物品上按&8R&r，然后导航到&b扫描仪选项卡&r。这将告诉您需要扫描哪个物品才能制作新物品需要的数据。例如，&9LuV&6电动马达&r将需要扫描&1IV&r&6电动马达&r。"
+				"{@pagebreak}"
+				"将 &6闪存&r 与要扫描的项目放在 &3扫描仪&r 中。该项目将被 &c消耗&r，其数据将被写入 &6闪存&r。每个 &6数据物品&r 只能包含&c单个配方&r。"
+				""
+				"最后，将 &6闪存&r 放入 &3 装配线&r 的 &a数据访问仓&r 中。它现在将能够制作该物品。"
+				""
+				"之后，您将需要更高级的 &6数据球&r 和 &6数据模块&r 来存储数据，以及一个 &3数据库&r 来读取它们。"
+				""
+				"如果需要创建重复的数据物品，可以使用扫描仪将数据复制到相同类型的空白数据物品。"
+			]
+			icon: "gtceu:data_stick"
+			id: "672D43BD113251EA"
+			rewards: [{
+				id: "3212CC0C2E024DDC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7BFFD184B42E366A"
+				type: "checkmark"
+			}]
+			title: "&9装配线数据"
+			x: 0.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["424413BBCE3FD3BF"]
+			description: [
+				"每个&6硅岩掺杂的单晶硅&r 可生产更多的晶圆。它也相对便宜，因为从 &e五阶微型采掘机&r中获得了大量的硅岩。"
+				""
+				"这种单晶硅还可以生产 &6先进的系统级芯片&r 晶圆。"
+			]
+			id: "0889C9E0DD0FDF06"
+			rewards: [{
+				id: "37D14FC615EBCCD2"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "513763D6DD3E629A"
+				item: "gtceu:naquadah_boule"
+				type: "item"
+			}]
+			title: "硅岩掺杂的单晶硅"
+			x: 7.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["28CA4E5308EC0BB9"]
+			description: [
+				"由&3电力高炉&r、或&2合金冶炼炉&r熔炼的一种来自&b热力膨胀&r合金。"
+				""
+				"&6末影&r需要大量热容，并且不超频的话速度会很慢。&2你可以使用来自液态末地空气蒸馏产生的少量氪来显著减少冶炼时间。&r"
+				""
+				"&9末影还需要钽，可以通过研磨和处理&6末影龙鳞片&r来可再生生产。&r"
+				""
+				"与所有后期的高炉材料一样，或许值得专门设立一个高炉来维持这些材料库存，并使其持续运行以确保稳定的供应（当您拥有足够多的库存时将其关闭）。"
+				""
+				"除了其他用途之外，末影还可以让您制作机器的&a谐振整合组件&r。这些任务可以在&e进程&r选项卡上找到。"
+			]
+			id: "7DB174443D7FAFA0"
+			rewards: [{
+				id: "66C7F991AB382AC8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4466DE68C3A06C65"
+				item: "gtceu:enderium_ingot"
+				type: "item"
+			}]
+			title: "末影"
+			x: 4.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["424413BBCE3FD3BF"]
+			dependency_requirement: "one_completed"
+			description: [
+				"加工&6硅岩&r需要 3 种材料：&6富集硅岩&r（Nq+）、&6超能硅岩&r（Nq*） 和&6凯金&r（Ke）。 "
+				""
+				"有两种不同的方法来加工硅岩，每种方法都会产生不同的材料。&r"
+				""
+				"第一种选择是处理来自&6五阶微型采掘机&r的矿石。 &6硅岩矿石&r 生产富集硅岩（通过&3电磁选矿机&r）和&6凯特明矿石&r 生产凯金。"
+				""
+				"第二种选择是利用&6氟锑酸&r，来对 &6硅岩粉&r 进行完整的处理 。这是一个相当复杂的过程，但它不仅产生了所有其他 2 种 Nq 材料，而且还获得了 &6钛、硫、铟、磷、钡和镓&r 的副产品。 "
+			]
+			icon: "gtceu:enriched_naquadah_dust"
+			id: "0508D3CCB6C876A3"
+			rewards: [{
+				id: "67B0A4C33D2EDC21"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "15E690653306B02C"
+					item: "gtceu:trinium_sulfide_dust"
+					type: "item"
+				}
+				{
+					id: "35C5447F3A7F3A87"
+					item: "gtceu:enriched_naquadah_sulfate_dust"
+					type: "item"
+				}
+				{
+					id: "1A54942E18E330D7"
+					item: "gtceu:naquadria_sulfate_dust"
+					type: "item"
+				}
+			]
+			title: "硅岩处理"
+			x: 4.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["15FAEE3F625265F4"]
+			description: ["&6硅岩合金需要硅岩、铱锇合金和凯金。它用于制作&6ZPM机器外壳&r。"]
+			id: "1B07DB4D58D43B7C"
+			rewards: [{
+				id: "0A307605C7249051"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "643EAAB3956473B9"
+				item: "gtceu:naquadah_alloy_ingot"
+				type: "item"
+			}]
+			title: "&2硅岩合金"
+			x: -0.25d
+			y: 7.75d
+		}
+		{
+			dependencies: [
+				"15FAEE3F625265F4"
+				"521977C7165229F1"
+			]
+			description: [
+				"&3核聚变反应堆&r 是一种使用大量能量将流体聚变成新元素的多方块机器。与之前的格雷多方块相比，它不太灵活，因为您只能将各种‘仓’（能源仓、输入仓、输出仓）放在预览显示的位置。&6潜行右键&r 核核聚变反应堆控制电脑以启用世界内预览。"
+				""
+				"&bEMI&r 预览显示了 &e所有有效‘仓’位置&r，但实际上您并不需要那么多‘仓’。只要您至少有 &a两个输入仓&r 和 &a一个输出仓&r，您就可以用 &2聚变机械方块&r 替换结构中的任何‘仓’位置。如果您愿意，可以在每个有效位置使用输入/输出仓。"
+				"{@pagebreak}"
+				"因此，该任务仅要求&248个聚变机械方块&r。如果您想使用最少数量的仓室，则需要制作额外的&229聚变机械方块&r。除了&a48聚变机械方块&r，您还需要&631聚变玻璃&r 或&631聚变机械方块&r。&b聚变玻璃更便宜，而且看起来更酷&r，但这由您选择。"
+				""
+				"每个 &a能源仓&r 都会增加反应堆的能量缓存。&c您不能在核聚变反应堆中使用4x或16x能源仓。&a需要16个能源仓才能处理所有MK-I配方并提供 &e160M EU&r 的能量缓存。&2但是，并非所有能源仓都需要连接到输出导线。例如，需要 LuV 功率消耗的配方只需要一个或多个能源仓连接到输出导线，但需要 ZPM 功率消耗的配方需要至少两个能源仓连接到输出导线。&r &c它们仍然需要存在于多方块结构上！&r"
+				"{@pagebreak}"
+				"除了配方能量消耗外，核聚变反应堆还具有与配方&e“启动耗能”&r相关的&e加热&r机制。在启动配方之前，会从反应堆的能量缓冲中消耗此能量，以将反应堆加热到所需的温度，并且与配方的 EU/t 成本无关。因此，这决定了配方所需的反应堆的最低等级。"
+				""
+				"如果反应堆停止反应，即使你用软锤暂停它，它也会&e迅速失去热量&r。另一方面，如果反应堆已经达到配方所需的温度，则无需额外能量消耗来加热反应堆！即使你在不同的配方之间切换，情况也是如此。这种机制促使你不停止反应堆的运行。"
+				""
+				"除此之外，&9反应堆在持续运行同一配方时会越来越快。&r所有配方一开始的耗时都是&3两倍&r，但随着时间推移，最终会变得比&bEMI&r中列出的速度&3快一倍&r。"
+				"{@pagebreak}"
+				"如果您切换到需要更多热量的配方，则仅热量值的差异（以EU的形式）会被消耗以达到目标热量（最高热量等于反应堆的当前能量缓冲）。"
+				""
+				"核聚变反应堆 &2可以超频，但每个聚变等级只能超频一次（无损超频），而不是基于能量输入来自由超频。它们会获得下一电压级的材料，因此您最终需要制造多个。\n\n不少很重要的材料都需要通过聚变生产，所以不要害怕制作多个反应堆！"
+			]
+			icon: "gtceu:luv_fusion_reactor"
+			id: "2D10F2E538486624"
+			rewards: [{
+				count: 10
+				id: "171F25E6D91ECD8C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 2.0d
+			subtitle: "聚变时间到！"
+			tasks: [
+				{
+					id: "58C69AD21BA53BEB"
+					item: "gtceu:luv_fusion_reactor"
+					type: "item"
+				}
+				{
+					count: 48L
+					id: "71DEB9E939BE5342"
+					item: "gtceu:fusion_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "3679617A11A13CF0"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:fusion_casing"
+								}
+								{
+									Count: 1b
+									id: "gtceu:fusion_glass"
+								}
+							]
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3B725EE9F9263150"
+					item: "gtceu:superconducting_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "696B8CE2A4872407"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3901C623BB44467A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2CC02870B2315C8C"
+					item: "gtceu:luv_energy_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2核聚变反应堆 MK I"
+			x: -6.25d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"4DB622A78605A2EB"
+				"458FF3F9BC8E025B"
+			]
+			description: [
+				"&3有源变压器&r是一种可以将任意数量和类型的&9GT能量输入&r转换为任意数量和类型的&9GT能量输出&r的设备。其中包括&664安变电能源仓&r，以及&a激光仓&r ——请参阅附近的任务了解更多细节。"
+				""
+				"由于&9RF卡&r和&3能量转换器&r被加到了包中，它可能用途有限，但如果你想，你可以做几个。&2值得注意的是，如果你没有足够的放仓的空间，可以使用一个有源变压器来与你的蓄能变电站连接&r。"
+				""
+				"这是大容量电力传输与分配的最佳选择。强烈建议你在其解锁后尽快开始搭建。"
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:active_transformer"
+			id: "2BBAF93506DD79C1"
+			rewards: [{
+				id: "3248AEB7F7568507"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					id: "4690FCEE96F1452A"
+					item: "gtceu:active_transformer"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "64797C42E28DEEA5"
+					item: "gtceu:high_power_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "24698CBDDEC3C8FB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "721634118A52925F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7995224A01F711F0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:laser_source_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "36A9BAA9763B14AA"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:laser_target_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2有源变压器"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0889C9E0DD0FDF06"]
+			description: [
+				"&6高级SoC&r（或&6ASoC，游戏内名称&r）解锁了&6纳米&r和&6量子处理器&r的最好配方。"
+				""
+				"它的下一级必须在&cZPM&3电路组装机&r中制造。"
+			]
+			id: "7ECA688A91A1392A"
+			rewards: [{
+				id: "57F1601344CCFD75"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2D3D6B5AEB319758"
+				item: "gtceu:advanced_soc_wafer"
+				type: "item"
+			}]
+			title: "高级SoC"
+			x: 7.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["15DBB22E3DC0AFB7"]
+			description: [
+				"所有采掘任务都需要&6空气粉&r。这台微型采掘机可以采集到比&92.5阶微型采掘机&r更高级的&6怪物掉落物&r"
+				""
+				"这台采掘机是获取&6凋灵领域数据、深暗之域数据和龙巢数据&r以及任何BOSS掉落物品（如&6龙鳞&r）的唯一来源。"
+				""
+				"它也是&6下界之星&r和&6龙息&r的极佳来源。"
+			]
+			id: "19C2D208A2FC9968"
+			rewards: [{
+				id: "7003E20DD8EE9891"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "0A014ADA1BC753F1"
+				item: "kubejs:microminer_t4half"
+				type: "item"
+			}]
+			title: "四点五阶微型采掘机"
+			x: 14.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"044553423097C3C7"
+				"2C4500569586EBC7"
+			]
+			description: [
+				"在&3大型化学浸洗机&r上安装两个&9IV&6能源仓&r后，你现在能够分解从原有生产线中获得的&6稀有金属混合物&r。"
+				""
+				"从稀有金属混合物中，你可以提取出&6铱&r和&6锇&r，这两种材料对于即将到来的电压等级至关重要。"
+				""
+				"你将需要大量的&6稀有金属混合物&r，所以现在也是用多块机器升级您的&6铂族矿泥&r处理链的好时机。"
+			]
+			id: "05F7C3F397B329F5"
+			rewards: [{
+				count: 4
+				id: "01E80F1B37C6A00E"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "01229A2F5C98A469"
+					item: "gtceu:iridium_dust"
+					type: "item"
+				}
+				{
+					id: "7E22CB63A59CD5CF"
+					item: "gtceu:osmium_dust"
+					type: "item"
+				}
+			]
+			title: "稀有金属混合物处理"
+			x: 10.75d
+			y: -2.75d
+		}
+		{
+			dependencies: ["78DCEF2FF2E1AC8C"]
+			description: ["&2 包裹 LuV+ 电缆需要薄的聚苯硫醚片。"]
+			icon: "gtceu:polyphenylene_sulfide_foil"
+			id: "6BE1CD77618EC6C7"
+			rewards: [{
+				id: "2327DD1CE3C56AB2"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "674ADD4BEFC6B52D"
+				item: "gtceu:polyphenylene_sulfide_foil"
+				type: "item"
+			}]
+			title: "&2聚苯硫醚"
+			x: -3.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["54C3B1B782FDF57F"]
+			description: ["&2镀铑流明-钯&r是铑、流明和钯的混合物。它构成了LuV 机械外壳的基础。"]
+			id: "2B336FD89B15F98E"
+			rewards: [{
+				id: "0954DEB837B61435"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0A1E55B5F54F0B7B"
+				item: "gtceu:rhodium_plated_palladium_ingot"
+				type: "item"
+			}]
+			title: "&2镀铑流明-钯"
+			x: -5.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["2D10F2E538486624"]
+			description: [
+				"使用 &3核聚变反应堆&r，您可以制造铕！"
+				""
+				"该元素是制造 &9幽匿相关物品&r，以及&6核聚变反应堆控制电脑 MK II&r、&2发展晶体系列芯片&r 和 &6湿件处理器超级计算机&r 所必需的。"
+				""
+				"通过聚变熔融的&6钕&r和&6氢&r来制造它。"
+			]
+			id: "2A6E9E7C80754936"
+			rewards: [{
+				id: "6240C217129EEDE9"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7448593DF760F9B0"
+				item: "gtceu:europium_ingot"
+				type: "item"
+			}]
+			title: "&2铕锭"
+			x: -6.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"2A6E9E7C80754936"
+				"46A56A5E3CC2403F"
+			]
+			description: ["LuV等级的 &b格雷科技&r 电池。"]
+			id: "5199E6FAA4B699CD"
+			rewards: [{
+				id: "627320094BB964B3"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "14C7B5FF0EC19030"
+				item: "gtceu:lapotronic_energy_orb_cluster"
+				type: "item"
+			}]
+			title: "LuV 储能"
+			x: -8.25d
+			y: 8.75d
+		}
+		{
+			dependencies: ["5199E6FAA4B699CD"]
+			description: ["在背上绑上&62 个重力引擎单元&r和更多电池，你就能飞得非常非常快，达到新的高度，并更接近神明。"]
+			id: "6FA5A5D424F8ADA1"
+			rewards: [{
+				count: 2
+				id: "6AEE91C03E9C1048"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			subtitle: "天空之王！"
+			tasks: [{
+				id: "4D42D65928F19EAD"
+				item: {
+					Count: 1
+					id: "gtceu:advanced_quarktech_chestplate"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "势不可挡"
+			x: -10.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["2BBAF93506DD79C1"]
+			description: [
+				"&a激光&r 是 &9格雷科技&r 的原生大容量电力传输解决方案。每个从&1IV&r开始的电压都有&a激光靶仓&r，能够传输对应电压的&9256A&r，&91,024A&r和&94,096A&r！"
+				""
+				"激光网络中的能量从&a激光源仓&r流经&6管道&r到&a激光靶仓&r。所有的方块都必须在一条直线上——毕竟激光不会弯曲。与其他电源相关的方块类似，&a激光靶仓&r的等级不得低于&a激光源仓&r的等级。"
+				""
+				"可以用来在 &3有源变压器&r 和 &3蓄能变电站&r 之间传输电力。"
+			]
+			hide_dependency_lines: false
+			id: "20745EB9A695E365"
+			rewards: [{
+				id: "15899CA6F8B8B442"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "70194E2E6210DDEF"
+				item: "gtceu:normal_laser_pipe"
+				type: "item"
+			}]
+			title: "&2激光网络"
+			x: 2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"6DC635766CD40FFF"
+				"05F7C3F397B329F5"
+			]
+			description: [
+				"进入&dLuV&r后，需要许多新的高级材料来制作物品和组件。大多数这些材料都需要&6钌钨钼合金线圈&r。"
+				""
+				"&6钌铱合金&r 是钌和铱的合金（废话）。它与 &6高速钢-S&r 一起用于 LuV 组件。"
+				""
+				"&6铌钛合金&r 是 LuV 电缆的主要材料。 以后，&6湿件处理器&r 也需要大量使用这种材料。（译者注：以EMI为准）。"
+				""
+				"&6铱锇合金&r（不来自矿石）用于制造&6剧差压线圈&r，用于LuV级能量输入/输出。之后，它被用来制造ZPM组件。"
+				""
+				"最后，&6钐&r用于LuV+diand电动马达。它从&6稀土&r中提取。"
+				""
+				"这些材料在高温下冶炼需要很长时间，所以要想办法缓存一些。"
+			]
+			id: "458FF3F9BC8E025B"
+			rewards: [{
+				count: 3
+				id: "30C3AED9A388CD32"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "60852255D5701524"
+					item: "gtceu:ruridit_ingot"
+					type: "item"
+				}
+				{
+					id: "4A735EA6993A72D7"
+					item: "gtceu:niobium_titanium_ingot"
+					type: "item"
+				}
+				{
+					id: "3A171C4B127DD56D"
+					item: "gtceu:osmiridium_ingot"
+					type: "item"
+				}
+				{
+					id: "71D6ED6A4EAA1968"
+					item: "gtceu:samarium_ingot"
+					type: "item"
+				}
+			]
+			title: "&2高级 LuV 原料"
+			x: -1.5d
+			y: -2.75d
+		}
+		{
+			dependencies: [
+				"0508D3CCB6C876A3"
+				"28CA4E5308EC0BB9"
+			]
+			description: [
+				"&2 具有更强核能力的重硅岩同位素。"
+				""
+				"&6富集硅岩&r少量用于&3凯金线圈方块&r，以及一些后期合金的生产中，并与&6超能硅岩&r一起用于固体&6硅岩燃料棒&r的生产。"
+				""
+				"至少它是最容易获得的，您可以通过完整的硅岩处理链或通过&3电磁选矿机&r筛选&6洁净硅岩粉&r来获得它。"
+			]
+			id: "41FA85A3920EB334"
+			rewards: [{
+				id: "0EE4E2D847DF531E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7C09CC813DF2E695"
+				item: "gtceu:enriched_naquadah_ingot"
+				type: "item"
+			}]
+			title: "&2富集硅岩"
+			x: 4.25d
+			y: 4.75d
+		}
+		{
+			dependencies: [
+				"5732018AA35D69B6"
+				"6E5343E45E99CBAD"
+				"1CEFFF8EE1E4B6EE"
+			]
+			description: [
+				"这个能源仓所需的&6IV线圈&r需要使用&9IV&r&3组装器&r和&6镎&r。"
+				""
+				"你还需要&6HPIC芯片&r，这需要&6铟&r和&9IV&r&3切割机&r。"
+				""
+				"用两个能源仓，可以让大多数多方块机器在&dLuV&r电压下运行。"
+			]
+			id: "2C4500569586EBC7"
+			rewards: [{
+				id: "16699F5E79A243A4"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "71509E2C21AAF211"
+				item: "gtceu:iv_energy_input_hatch"
+				type: "item"
+			}]
+			title: "IV能源仓"
+			x: 10.75d
+			y: -4.75d
+		}
+		{
+			dependencies: [
+				"2A6E9E7C80754936"
+				"776886E9296912DD"
+			]
+			description: [
+				"&3无线能源桥&r（简称 WEB）有两种类型：&3枢纽&r和&3接收器&r。枢纽会以无线方式向接收器发送电力。"
+				""
+				"每个 &6WAT&r 都可以设定为特定编号的&9频率&r。完成调频后，所有工作在&9相同频率&r上的 WAT 将如同一个单体的有源变压器，实现&9零损耗&r的能量传输。"
+				""
+				"&c与有源变压器一样，WEB 枢纽在运行时若结构不完整就会爆炸。"
+				""
+				"每个&6PTERB&r每秒需要消耗&6量子冷却剂&r才能运作。该冷却剂具有&2基础消耗速率&r，且会随着PTERB的最大传输功率而提升。"
+				""
+				"&c困难模式+：若量子冷却剂耗尽，无线有源变压器将会爆炸&r。"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: "gtmutils:web_hub"
+			id: "069D243B809E0D5D"
+			optional: true
+			rewards: [{
+				id: "05346384A9F2EAF1"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 2.0d
+			subtitle: "试着快速念五遍。"
+			tasks: [
+				{
+					id: "68377567726F542C"
+					item: "gtmutils:web_hub"
+					type: "item"
+				}
+				{
+					id: "385F41E1232A30C1"
+					item: "gtmutils:web_receiver"
+					type: "item"
+				}
+				{
+					count: 35L
+					id: "24F2A65FC87AC06E"
+					item: "gtceu:palladium_substation"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 82L
+					id: "0FE1D5A3165173C5"
+					item: "gtceu:high_power_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 41L
+					id: "1420E116039DDBB5"
+					item: "gtceu:superconducting_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "6959DC32078B79AF"
+					item: "gtceu:europium_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "0F86B8E141C2B3A9"
+					item: "gtceu:naquadah_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0AEC9886FA970981"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "307AC340B102FE7C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "24D051F83867B268"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4C7552A6B8056F1E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:laser_source_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0262061AAB1B8E6E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:laser_target_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2无线能源桥"
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"2A6E9E7C80754936"
+				"0412D46926C075FF"
+			]
+			description: [
+				"&3无线能源桥&r（简称 WEB）有两种类型：&3枢纽&r和&3接收器&r。枢纽会以无线方式向接收器发送电力。"
+				""
+				"WEB 的两端都可以设置为特定的编号频率。处于同一频率时，枢纽中的电力将分配给各个接收器。"
+				""
+				"&c与有源变压器一样，WEB 枢纽在运行时若结构不完整就会爆炸。"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: "gtmutils:web_hub"
+			id: "10E63A0428E6BA25"
+			optional: true
+			size: 2.0d
+			subtitle: "来自远方的诡异电力。"
+			tasks: [
+				{
+					id: "12926B03245B5C5B"
+					item: "gtmutils:web_hub"
+					type: "item"
+				}
+				{
+					id: "44186257F4A41DBC"
+					item: "gtmutils:web_receiver"
+					type: "item"
+				}
+				{
+					count: 35L
+					id: "49F7B3A4BAD92078"
+					item: "gtceu:palladium_substation"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 82L
+					id: "3F1F71F05E8870DB"
+					item: "gtceu:high_power_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 41L
+					id: "5CF63C90F1C12F36"
+					item: "gtceu:superconducting_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "534561F5D62386A4"
+					item: "gtceu:europium_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4C02D84C3465B44C"
+					item: "gtceu:naquadah_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1822D62B1382D71E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "478170EE889BA5FA"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "39AD81CB89858880"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:substation_output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "746E4D2B1D1F87F0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:laser_source_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "289C2709FEA98B72"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:laser_target_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2无线能源桥"
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"6BE1CD77618EC6C7"
+				"2B336FD89B15F98E"
+			]
+			description: ["使用 &6&2镀铑流明-钯&r，&6铌钛合金&r，&2和聚苯硫醚&r，您现在可以为LuV&b格雷科技&r机器制造外壳。"]
+			id: "76BAC72CC89F390E"
+			rewards: [{
+				id: "566D0537EF1F4803"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "4B5AA5E05B42308C"
+				item: "gtceu:luv_machine_hull"
+				type: "item"
+			}]
+			title: "&2LuV机器外壳"
+			x: -3.25d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"76BAC72CC89F390E"
+				"6DAB13A7BDECE94E"
+				"458FF3F9BC8E025B"
+			]
+			description: ["&3精英组装器II&r可解锁&dLuV&r级配方，如&6硅岩线圈&r和&6LuV线圈&r。"]
+			icon: "gtceu:luv_circuit_assembler"
+			id: "254D6D1470BC197E"
+			rewards: [{
+				id: "263E5B2C35C3D9F4"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5B95FCADCA0B7A5D"
+				item: "gtceu:luv_assembler"
+				type: "item"
+			}]
+			title: "LuV组装机"
+			x: -1.5d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"217F85D6FE2A467D"
+				"2A6E9E7C80754936"
+			]
+			description: [
+				"你需要&6细铕导线&r来制造&6ZPM电动马达&r，所以请确保你有稳定的供应。"
+				""
+				"使用&3精英组装机III&r，你现在可以制作&6凯金线圈&r。"
+			]
+			id: "5A31EEF439212D6E"
+			rewards: [{
+				id: "2298AABA390AF4ED"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0F54B2C910090F5B"
+				item: "gtceu:zpm_assembler"
+				type: "item"
+			}]
+			title: "ZPM组装机"
+			x: -2.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["1B07DB4D58D43B7C"]
+			description: [
+				"&6ZPM机器外壳&r由&2硅岩合金板制成，&r但你会注意到它们也需要&2聚苯并咪唑&r。"
+				""
+				"ZPM 代表着零点模块。"
+			]
+			id: "217F85D6FE2A467D"
+			rewards: [{
+				id: "603150815EBC60F3"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "64DD484503E452DD"
+				item: "gtceu:zpm_machine_hull"
+				type: "item"
+			}]
+			title: "&2ZPM 机器外壳"
+			x: -1.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["52F1953ED72A8AA6"]
+			description: [
+				"需要&3高级微型宇宙投影仪&r的Tier 4+微型采掘机采掘任务对投影的微型宇宙造成了相当大的负担。随着配方的运行，微观宇宙的完整度逐渐耗尽。配方导致的总消耗情况可以在&bEMI&r中查看。"
+				""
+				"为了对抗这种衰变，可以使用&6量子通量&r来修复微型宇宙。将通量置于任何输入总线中，无论是否有配方正在运行，它都会自动被消耗以修复微型宇宙。每个通量可修复1%%，且仅在缺失超过1%%时才会被消耗。"
+				""
+				"请注意，上述行为仅适用于普通微型宇宙。每种微型宇宙类型的修复方式都不同，因此请务必准备好相应的任务！"
+				""
+				"如果一个微型宇宙的完整度降至0，它将会崩溃，执行任务的微型采掘机将被送回，但除此之外什么都不会有。你将不得不构建一个新的微型宇宙来运行更多的配方。"
+				""
+				"使用&6微型宇宙稳定度传感仓&r，可以通过红石信号的形式读取微型宇宙的稳定度。"
+			]
+			icon: "monilabs:quantum_flux"
+			id: "1EA5F30C5ACADBA9"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3105E94F99354675"
+				type: "checkmark"
+			}]
+			title: "微型宇宙衰变"
+			x: 10.5d
+			y: 7.25d
+		}
+		{
+			dependencies: [
+				"0B9D5F865C3F8B31"
+				"1349044BF8C04A12"
+			]
+			description: ["搭乘&3三级火箭&r，你可以前往&e水星&r和&e金星&r。出发前，请制作一套&e下界合金宇航服&r，否则大气会&c把你烧死&r。\n\n水星上有可产出&e铟&r的&6辉银矿&r、&6钚&r和&6硫钌矿&r，还有&9烈焰神能&r、&9过硫酸钠&r以及……&9水星&r的流体矿脉。\n金星上有&6磷钇矿&r、&6硫镓铜矿&r、&9硫酸&r流体矿脉，以及大量&6铂族矿石&r。"]
+			id: "299CCE5C8C2219C8"
+			rewards: [{
+				id: "4AEACF669F40EC9B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "415F24B92C756DBE"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_3_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 8.75d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"05F7C3F397B329F5"
+				"3DD8D9EEA7189186"
+			]
+			description: ["由&6高速钢粉&r加一些&6铱粉&r和&6锇粉&r制成。"]
+			id: "0B9D5F865C3F8B31"
+			rewards: [{
+				id: "4C8CAEEEAB645B5E"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0BAD9D80B9357E77"
+				item: "gtceu:hsss_ingot"
+				type: "item"
+			}]
+			title: "高速钢S"
+			x: 8.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["15DBB22E3DC0AFB7"]
+			dependency_requirement: "one_completed"
+			description: ["镎可以通过&6四阶微型采掘机&r采掘任务获得。在很久以后，你可以用硅岩化学线作为更优质的来源。"]
+			id: "1CEFFF8EE1E4B6EE"
+			shape: "hexagon"
+			tasks: [{
+				id: "0FCD30F8DAA5A913"
+				item: "gtceu:neptunium_ingot"
+				type: "item"
+			}]
+			title: "镎"
+			x: 13.25d
+			y: -4.75d
+		}
+		{
+			dependencies: ["3DD8D9EEA7189186"]
+			description: ["通过在HSS-G中添加一些钴、锰和硅制成。"]
+			id: "798889BE3819EB4D"
+			rewards: [{
+				id: "564DD63763022D42"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4E4BC0F99B0B1EFC"
+				item: "gtceu:hsse_ingot"
+				type: "item"
+			}]
+			title: "高速钢E"
+			x: 5.75d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"51A463024F35DC2E"
+				"798889BE3819EB4D"
+				"0B9D5F865C3F8B31"
+				"5732018AA35D69B6"
+			]
+			description: [
+				"&6高级SMD（贴片）组件&r是&6晶体、湿件和光学电路&r所必需的。它们还可以作为纳米和量子电路中4个普通SMD元件的等效元件。"
+				""
+				"所有这些组件都需要&9IV&r电压和&6液态聚苯并咪唑&r。"
+				""
+				"你最后解锁的贴片元件是电容，需要&6铱&r和&6锇&r来合成&6高速钢-S&r。"
+				""
+				"与普通的贴片元件一样，要为这些元件搭建一套极其强大的自动化系统，因为你将一直需要它们。"
+			]
+			id: "38791476E970C57D"
+			rewards: [{
+				id: "70C66EF123AE5DD5"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "324B41AEBA8927FF"
+					item: "gtceu:advanced_smd_transistor"
+					type: "item"
+				}
+				{
+					id: "6A346D6C9F058C51"
+					item: "gtceu:advanced_smd_resistor"
+					type: "item"
+				}
+				{
+					id: "7104BC98E07A23E5"
+					item: "gtceu:advanced_smd_capacitor"
+					type: "item"
+				}
+				{
+					id: "73E28039FDD9B214"
+					item: "gtceu:advanced_smd_diode"
+					type: "item"
+				}
+				{
+					id: "6E9FACCF49E451FB"
+					item: "gtceu:advanced_smd_inductor"
+					type: "item"
+				}
+			]
+			title: "&2高级贴片组件"
+			x: 7.25d
+			y: -1.75d
+		}
+		{
+			dependencies: [
+				"023197AB7CDBDD6E"
+				"299CCE5C8C2219C8"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"获取&6硅岩&r所需的稳定钚&6可以由&6钚&r或&6钚-241&r制成。"
+				""
+				"钚可以通过&6五阶微型采掘机&r采掘任务以粉尘形态获得，或者在水星上作为矿石开采。若选择后者，你需要一个&6三级火箭&r。"
+				""
+				"钚-241可以通过离心钚粉来获得。之后，您还可以通过&6MKII核聚变反应堆&r来获得它"
+			]
+			id: "1BADB230EB1BEA4D"
+			shape: "hexagon"
+			tasks: [{
+				id: "279C7B688A20DE05"
+				item: "kubejs:stabilized_plutonium"
+				type: "item"
+			}]
+			title: "钚"
+			x: 8.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["672D43BD113251EA"]
+			description: [
+				"&2光缆&r 用于在 &3数据库&r 和 &3装配线&r 之间传输 &e研究数据&r&r，或在 &3高性能计算阵列（HPCA）&r、&3网络交换机&r 和 &3研究站&r 之间传输 &e计算数据&r。"
+				""
+				"请注意，光纤连接仅限于一个&a算力数据源仓&r和一个&a算力数据靶仓&r。"
+			]
+			id: "3A69EE21B3089929"
+			rewards: [{
+				id: "3F51DC3B35CA6470"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C1D0A754607F817"
+				item: "gtceu:normal_optical_pipe"
+				type: "item"
+			}]
+			title: "&2光缆"
+			x: 2.75d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3A69EE21B3089929"
+				"28CA4E5308EC0BB9"
+			]
+			description: [
+				"&3数据库&r用作&6闪存&r和&6数据球s&r的大容量存储器。它也是读取&6数据模块&r所必需的。"
+				""
+				"使用&a光缆&r将数据库上的&3光学数据传输舱口&r连接到&3装配线上的&3光学数据靶仓&r（取代&3数据访问仓&r），它将能够读取数据库中所有数据项的数据。"
+				""
+				"您可以将多条&3装配线&r连接到一个数据库，但每条装配线都需要在数据库上有自己的&3光学数据源仓&r。"
+				"{@pagebreak}"
+				"&3数据访问舱口&r和&3光学舱口&r可以替换结构中的任何&a计算机外壳&r，但结构中&e3&r &a计算机外壳&r必须达到最小数量。结构中的每个&3数据访问舱&r和&3光学舱口&r将消耗1920EU/t。"
+				""
+				"您还需要一个&a维护&r和&a能源舱&r，可以替换前面的&a高能机械方块&r。"
+				""
+				"{@pagebreak}"
+				""
+				"虽然在您需要制作和读取&6数据模块&r之前，这不是严格要求的，但您的&3装配线上的单个&3数据访问舱口&r将没有空间容纳您需要制作的所有物品。"
+				""
+				"如果您的装配线建造得足够多，您可能需要 &e链式&r 数据库。将带有数据的数据库上的 &3光学数据源仓&r 连接到第二个数据库的 &3光学数据靶仓&r。&e接收&r 数据库将能够读取传输数据库内的所有数据，并可以将这些数据发送到更多的装配线或更多的数据库。然而，这大大增加了传输数据库的能源成本。"
+			]
+			icon: "gtceu:data_bank"
+			id: "57C75A5756F62D17"
+			rewards: [{
+				count: 3
+				id: "31E3AF2900571CAE"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "39BC10CE928DDE14"
+					item: "gtceu:data_bank"
+					type: "item"
+				}
+				{
+					id: "2B4D7DC825D1307C"
+					item: "gtceu:data_transmitter_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "5841BA5408F05A8A"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "3F2108F11943B202"
+					item: "gtceu:high_power_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "7262E610DF6D4DD7"
+					item: "gtceu:computer_heat_vent"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4FC7A92C7326FB27"
+					item: "gtceu:data_access_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6CE26DC41EC163F8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "51E6DAAB5ABEDDEC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2数据库"
+			x: 2.75d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"46A56A5E3CC2403F"
+				"05F7C3F397B329F5"
+			]
+			description: [
+				"对于和平模式爱好者而言，&6夸克高科™ 盔甲套装&r能够抵御燃烧、冰冻、溺水及其他有害效果，并可作为&6下界合金航天服&r使用。"
+				""
+				"对于非和平模式玩家，这套装备在充满电时，其护甲值将超过&6下界合金盔甲&r。当你饥饿时，这套装备还会从你的背包中为你提供食物"
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:quarktech_helmet"
+				tag: {
+					Charge: 99993579L
+					nightVision: 1b
+					nightVisionTimer: 254
+					toggleTimer: 0b
+				}
+			}
+			id: "044EBE36128FBB01"
+			rewards: [{
+				id: "5C26603B3D2DC88B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "能力越大，责任越大，代价也越大。"
+			tasks: [
+				{
+					id: "5B9361A16A3E50C9"
+					item: {
+						Count: 1
+						id: "gtceu:quarktech_helmet"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "423B5AC18AFDDD7B"
+					item: "gtceu:quarktech_chestplate"
+					type: "item"
+				}
+				{
+					id: "22B65244B9B07F25"
+					item: "gtceu:quarktech_leggings"
+					type: "item"
+				}
+				{
+					id: "7AC5135E14F22733"
+					item: "gtceu:quarktech_boots"
+					type: "item"
+				}
+			]
+			title: "夸克高科™套装"
+			x: 9.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["63C3077124BC81FD"]
+			description: [
+				"与之前的&6焊锡&r一样，&6高级焊接合金&r可用于&3组装器&r和&3电路组装器&r中，以生产电路和其他电力设备。"
+				""
+				"然而，与焊锡不同，高级钎焊合金的效率是焊锡的两倍，因此，使用高级钎焊合金的配方消耗量仅为焊锡的一半，且仅为&6液态锡&r的四分之一。"
+			]
+			icon: "gtceu:advanced_soldering_alloy_bucket"
+			id: "70FD95AEA44548B0"
+			rewards: [{
+				id: "39A3488F3C1EEF77"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4554FBB55F422385"
+					item: "gtceu:advanced_soldering_alloy_dust"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "67937E0AF20C61E6"
+					item: "gtceu:advanced_soldering_alloy_bucket"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "高级钎焊合金"
+			x: -7.5d
+			y: -5.25d
+		}
+	]
+	title: "装配进行时（IV， LuV）"
+}

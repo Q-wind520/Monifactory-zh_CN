@@ -1,0 +1,2366 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "feeding_the_machine"
+	group: "18F0ED1F9A002C08"
+	icon: "gtceu:wetware_processor_mainframe"
+	id: "15E8BBD0CD310663"
+	order_index: 6
+	quest_links: [
+		{
+			id: "688ACEE0FD0E5FED"
+			linked_quest: "115B96B2092D671E"
+			shape: "gear"
+			size: 1.5d
+			x: -3.0d
+			y: -1.75d
+		}
+		{
+			id: "357D42CDD60D4A44"
+			linked_quest: "4FABACAB7C4A74AC"
+			shape: "hexagon"
+			x: -3.0d
+			y: 0.25d
+		}
+		{
+			id: "24661D5DD2B4EE0E"
+			linked_quest: "5ECF0A787D861C89"
+			shape: "hexagon"
+			x: -5.0d
+			y: 0.25d
+		}
+		{
+			id: "3F02009E39E9934C"
+			linked_quest: "1289F9FE461BFE01"
+			shape: "hexagon"
+			x: -5.0d
+			y: 2.25d
+		}
+		{
+			id: "7602F121648F676B"
+			linked_quest: "67663B49B80849C1"
+			shape: "hexagon"
+			x: -5.0d
+			y: 4.25d
+		}
+		{
+			id: "7D8282F098F3A0F6"
+			linked_quest: "01E542E1C9DAF5B4"
+			shape: "gear"
+			size: 2.0d
+			x: -5.0d
+			y: 11.75d
+		}
+		{
+			id: "51714F7845582B70"
+			linked_quest: "38791476E970C57D"
+			shape: "hexagon"
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			id: "08ED407C598A9039"
+			linked_quest: "2A6E9E7C80754936"
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			id: "2F00B9AF68AA27B9"
+			linked_quest: "49E9A178F6A52A62"
+			shape: "hexagon"
+			size: 2.0d
+			x: -5.0d
+			y: -1.75d
+		}
+		{
+			id: "68CD20CF674D7CC0"
+			linked_quest: "7E51D15F38C3B356"
+			x: -1.5d
+			y: -7.75d
+		}
+		{
+			id: "3E8AD2962C885A40"
+			linked_quest: "64C33333ECCAABC7"
+			shape: "hexagon"
+			x: -3.0d
+			y: -5.75d
+		}
+		{
+			id: "207E26A342B05F89"
+			linked_quest: "26CA20E74A62FA6E"
+			shape: "hexagon"
+			x: -3.0d
+			y: -3.75d
+		}
+		{
+			id: "37E71BAD3A4303A6"
+			linked_quest: "3C3B5875FCD6B5B7"
+			shape: "hexagon"
+			x: -3.0d
+			y: -7.75d
+		}
+		{
+			id: "746F746973A97FE6"
+			linked_quest: "7A65459E4DFAAC2D"
+			shape: "hexagon"
+			size: 1.5d
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			id: "03BAC1C5A779EFAE"
+			linked_quest: "425D1C34A82B054D"
+			shape: "hexagon"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			id: "4CF75DD71CC7BF7C"
+			linked_quest: "7DB174443D7FAFA0"
+			shape: "hexagon"
+			x: -4.5d
+			y: -3.75d
+		}
+		{
+			id: "72AB40B2D5F508E6"
+			linked_quest: "61301FBD825F8280"
+			shape: "hexagon"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			id: "2C75892426FCF3CF"
+			linked_quest: "5FE96C30454A0374"
+			shape: "hexagon"
+			size: 1.5d
+			x: 0.75d
+			y: 3.5d
+		}
+		{
+			id: "0235B280EA62E904"
+			linked_quest: "2D47BFA44BDB5E6A"
+			shape: "hexagon"
+			size: 1.5d
+			x: 2.0d
+			y: 9.25d
+		}
+		{
+			id: "6769FF4B998F524C"
+			linked_quest: "6BF4A76C5B84EEE9"
+			shape: "hexagon"
+			x: 4.0d
+			y: 7.25d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["79EFCD8E01384C0C"]
+			description: [
+				"有机处理需要一种不同的灭菌方式。"
+				""
+				"就像制作超净间一样，你需要制作一些过滤器机械方块，但这次你要过滤的是微生物，而不是颗粒物。你需要使用&3核聚变反应堆 MK II&r来获取制作这些机器方块所需的&6三钛&r。"
+				""
+				"遗憾的是，这些过滤器不能用于你可以进入的超净间——否则你会立刻将其污染。它们被用于幽匿培养缸中。"
+				""
+				"要在常规多方块机器内运行无菌超净间配方，你需要一个&6无菌超净维护仓&r。"
+				""
+				"&c注意：无菌超净维护仓不适用于常规超净间配方，即使将配备此类仓的多方块机器置于常规超净间内，也无法改变这一情况。&r"
+			]
+			id: "04EABD3D2C72D2C5"
+			rewards: [{
+				id: "75F9C602EE54F24E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2E25B07192462553"
+					item: "gtceu:sterilizing_filter_casing"
+					type: "item"
+				}
+				{
+					id: "5A9B41BE40B77111"
+					item: "gtmutils:sterile_cleaning_maintenance_hatch"
+					type: "item"
+				}
+			]
+			title: "&2另一种形式的超净间"
+			x: 3.75d
+			y: -0.25d
+		}
+		{
+			dependencies: ["12E06D4D898F3E58"]
+			description: [
+				"&6细菌浆液&r将用于湿件电路加工。在重新生产&6晶体芯片&r时，它也可以替代&6铕&r。"
+				""
+				"将&6生物质&r与&6细菌&r结合，可以获得细菌浆液。"
+				""
+				"你以后也会从&6干细胞&r中得到一点回报。"
+			]
+			icon: "gtceu:bacterial_sludge_bucket"
+			id: "1AC91A3E05215569"
+			rewards: [{
+				id: "56DD546737A03A44"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1DDC0F9C01889F1E"
+					item: "gtceu:bacterial_sludge_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2B3866629D62E0F1"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2细菌浆液"
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["1AC91A3E05215569"]
+			description: [
+				"使用&6铀&r（或更有效的&6铀-235&r）富集&6细菌浆液&r，并将其蒸馏成&6致突变剂&r。您还可以使用&6超能硅岩&r使&6浓缩细菌浆液&r产量翻倍。"
+				""
+				"诱变剂用于&6无菌培养基&r的生产。"
+			]
+			icon: "gtceu:mutagen_bucket"
+			id: "35D128D56DAFDFAA"
+			rewards: [{
+				id: "319936E497A27220"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "43383D2F3008596B"
+					item: "gtceu:mutagen_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7926B6762D5A1A26"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2诱变剂"
+			x: 0.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["35D128D56DAFDFAA"]
+			description: [
+				"需要&9无菌培养基&r用于&6湿件电路&r。"
+				""
+				"你需要在搅拌器中混合&6肉末&r、&2钙、盐、琼脂和诱变剂&r，制成&9原始培养基&r，然后使用&3液体加热器&r对其进行消毒。&2这是一个比以前更加复杂的过程。&r"
+				""
+				"肉末是将各种动物的肉磨成粉末制成的。&a钓鱼机&r可能对这项工作有所帮助，尤其是&b热力&r的&6水产捕捞器&r，它可以被动运作，只产出&6鱼类&r，并且&e接受增强&r。"
+				""
+				"或者，你也可以净化&6腐肉&r，从中提取出有用的产物。"
+				""
+				"&2琼脂是通过多个步骤从肉末中产生的。"
+			]
+			icon: "gtceu:sterilized_growth_medium_bucket"
+			id: "2F6EC962007FA9FB"
+			rewards: [{
+				id: "570C87C6AB20D17E"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "25516F711598DF6D"
+					item: "gtceu:sterilized_growth_medium_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5B9EC715FC008008"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2无菌培养基"
+			x: -0.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["0F6B344C265D1FBB"]
+			description: [
+				"最先进的基质，为尖端的生物工程技术做好准备。"
+				""
+				"&6湿件电路基板&r是&6神经处理单元&r的基础。"
+			]
+			icon: "gtceu:wetware_printed_circuit_board"
+			id: "4AC51394FB5152E5"
+			rewards: [{
+				id: "3155328DEAA5495A"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "579DADB2CAAA15FF"
+					item: "gtceu:wetware_circuit_board"
+					type: "item"
+				}
+				{
+					id: "15980E7D9EAF8DA8"
+					item: "gtceu:wetware_printed_circuit_board"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2F6EC962007FA9FB"
+				"039F70814051413E"
+				"7D4B29BA4D8CB153"
+			]
+			description: ["在&dLuV&3 化学反应釜中的每次生产都需要五分钟，所以最好有机器被动运行这个配方。每次合成至少要保证获得&264个产物。"]
+			id: "0F6B344C265D1FBB"
+			rewards: [{
+				id: "2197DF9CB672D42E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "别理基地外的抗议者。"
+			tasks: [{
+				id: "360EB81FFBAF3EFD"
+				item: "gtceu:stem_cells"
+				type: "item"
+			}]
+			x: -1.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["49B872B193268554"]
+			description: [
+				"\"&6龙蛋&r?\" 你可能会问。是的。"
+				""
+				"下一个电路阶段，湿件阶段，将需要很多这个材料。"
+				""
+				"六阶微型采掘机是获得龙蛋的首选（足够这个任务了）。稍后，你还将从八阶微型采掘机那里获得更多龙蛋，同时积累 &6末影龙鳞片&r。"
+			]
+			id: "039F70814051413E"
+			rewards: [{
+				id: "520DF324FC7B83F9"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 32L
+				id: "6E850ABED9B35D45"
+				item: "minecraft:dragon_egg"
+				type: "item"
+			}]
+			title: "获取一些龙蛋"
+			x: -1.75d
+			y: 0.25d
+		}
+		{
+			dependencies: [
+				"1CC092A2F2CD4589"
+				"7D4B29BA4D8CB153"
+				"37DC6C37EA24BF4D"
+			]
+			description: [
+				"&6渐渊能量核心&r是第一个正式的&6能量核心&r。"
+				""
+				"就像所有之后的能量核心一样，它们需要先填充幽匿，然后再进行充电。"
+				""
+				"充能可以在&bGregTech Modern Utilities&r的&3自动闪聚充电箱&r中进行。它们的功能与&b格雷科技&r&3闪聚充电箱&r功能相似，但是可以输出物品。"
+			]
+			id: "7C89BC235C988689"
+			rewards: [{
+				count: 2
+				id: "7E797523F3F19768"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "712064FEEFCC29AA"
+				item: "kubejs:bathyal_energy_core"
+				type: "item"
+			}]
+			title: "&9渐渊能量核心"
+			x: 5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5FE96C30454A0374"]
+			description: ["制作&6寒珠金&r需要&6监守者之心&r。"]
+			id: "7FAB6FD0A054443E"
+			rewards: [{
+				id: "2AA894050D239DEE"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "即使从主人的身体中拿出，它仍在继续跳动。"
+			tasks: [{
+				id: "7615C990816E6132"
+				item: "kubejs:warden_heart"
+				type: "item"
+			}]
+			title: "&9监守者之心"
+			x: 2.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7C89BC235C988689"]
+			description: ["该多方块机器使用&6能量核心&r一次性释放巨量能量来进行物品制作。"]
+			icon: "gtceu:discharger"
+			id: "713FAECEE5046121"
+			rewards: [{
+				id: "1334EFA413965845"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "如果不用它，电池还有什么用呢？"
+			tasks: [
+				{
+					id: "3C9333ECA3F6B5F9"
+					item: "gtceu:discharger"
+					type: "item"
+				}
+				{
+					count: 85L
+					id: "3591B233996BC2B6"
+					item: "monilabs:cryolobus_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 48L
+					id: "73CD482971E80137"
+					item: "gtceu:laminated_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "10132D5DCDBACC11"
+					item: "gtceu:nonconducting_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1BE6E450ED926496"
+					item: "gtceu:electrolytic_cell"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1E168A2DB47A2CE2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "177DD054417034DE"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5D02D72348BE8C3B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2109D42D23BE8BD9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9释能器"
+			x: 3.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["28CA4E5308EC0BB9"]
+			description: [
+				"&3精英微型宇宙投影仪&r是一款更强大的投影仪，用于将&6七阶&r到&6十阶微型采掘机&r发送到微型宇宙中。"
+				""
+				"有了你的三级投影仪，你现在可以在微型宇宙配方上实现多达两次无损超频。"
+			]
+			icon: "monilabs:elite_microverse_projector"
+			id: "7E3A179376673590"
+			rewards: [{
+				id: "685F19529C786FAC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "547C12265211338D"
+					item: "monilabs:elite_microverse_projector"
+					type: "item"
+				}
+				{
+					count: 132L
+					id: "55A32096AC5F3262"
+					item: "monilabs:microverse_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 69L
+					id: "6F3A77D019086AE2"
+					item: "gtceu:tempered_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2FC22F81CD746C9E"
+					item: "gtceu:titanium_pipe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7F9B106DDEC373C4"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "59FEFFE2E73EA881"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0415B296D1C40752"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "35D08602C9B3A9E0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -0.75d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"7FAB6FD0A054443E"
+				"713FAECEE5046121"
+			]
+			description: [
+				"&6寒珠合金&r是一种强大的材料，用于制作&9幽匿&r的高级组件、物品和机器。它还能够在&4UHV&r电压下传导相当大的电流。"
+				""
+				"在释能器中可以将5 个&6寒触合金块&r处理为5个&6寒触金块&r。"
+			]
+			id: "0562D9F4C441EAF9"
+			rewards: [{
+				id: "770D7F5115A71602"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "50929C3F5F044E40"
+				item: "gtceu:cryococcus_block"
+				type: "item"
+			}]
+			title: "&9寒珠金"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"0562D9F4C441EAF9"
+				"641B049C71B3EB34"
+			]
+			description: [
+				"有了&6寒珠金&r和一些&6镅&r，你现在可以制造下一级的能量核心，即&6深渊能量核心&r。"
+				""
+				"这个核心可以直接用于&6通用曲速核心&r和&6冥渊曲率引擎&r，但更重要的是，它可以升级为&6冥渊能量核心&r。"
+			]
+			id: "6ABD83B58FADD4DF"
+			rewards: [{
+				id: "3835B0C85300B9AF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "69DC07184B74DB07"
+				item: "kubejs:abyssal_energy_core"
+				type: "item"
+			}]
+			title: "&9深渊能量核心"
+			x: 2.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"2D47BFA44BDB5E6A"
+				"7D29C79DE1CCA2A2"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6中子&r是一种超致密物质，通常存在于中子星的中心：恒星坍缩的核心，大小在太阳的十到三十倍之间。"
+				""
+				"有趣的事实：单个中子块大约有 28.84 亿公吨，温度约为 600000K，但你以某种方式能够徒手握住一个。不要想太多。"
+				""
+				"第一个中子素可以从&6T8微型采掘机&r或&3Mk3核核聚变反应堆&r中获得。"
+				""
+				"之后，你可能会考虑使用&6T9微型采掘机&r或&3硅岩化学处理&r来提高你的中子素产量。"
+			]
+			id: "22E50A6923EBF5CB"
+			rewards: [{
+				count: 5
+				id: "5A61462892D564CB"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "67E4E186D212226D"
+				item: "gtceu:neutronium_ingot"
+				type: "item"
+			}]
+			title: "&2中子素锭"
+			x: -2.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["22E50A6923EBF5CB"]
+			description: [
+				"使用&6中子素掺杂的&r单晶硅，每个单晶硅可产出更多晶圆，且激光蚀刻的产量也更高。"
+				""
+				"这种单晶硅将用于&6HASoC&r和&6UXPIC晶圆&r。 "
+				""
+				"HASoC芯片允许更便宜地获得&6湿件处理器&r，但需要&4UHV&r级别的&3电路组装机&r。"
+			]
+			id: "485CEA4199AAD352"
+			rewards: [{
+				id: "223E9ECE8A5FA09D"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5DDE773859BDF9DC"
+					item: "gtceu:neutronium_boule"
+					type: "item"
+				}
+				{
+					id: "57390DF5C20196C5"
+					item: "gtceu:neutronium_wafer"
+					type: "item"
+				}
+			]
+			title: "中子素掺杂的单晶硅和晶圆"
+			x: -2.75d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"1349044BF8C04A12"
+				"41F1837D7C131898"
+			]
+			description: [
+				"&9由灵魂绑定器进阶而来。&r"
+				""
+				"接受任何的&6并行控制仓&r，可以升到4096并行！"
+			]
+			icon: "gtceu:quintessence_infuser"
+			id: "0608EE0A3BDE58D5"
+			rewards: [{
+				id: "61D7174842FE7D36"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0235FA500D9F953C"
+					item: "gtceu:quintessence_infuser"
+					type: "item"
+				}
+				{
+					count: 67L
+					id: "2E43A58DB1519CB2"
+					item: "kubejs:dark_soularium_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "5BF59752E9522F50"
+					item: "gtceu:fusion_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "7375E5C90B542A1E"
+					item: "gtceu:tungsten_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "181FE76CD595DF04"
+					item: "enderio:ensouled_chassis"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "47FEFD33C0AFB1A0"
+					item: "gtceu:tungstensteel_pipe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5DAAF0E79FE953C1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3608CDF10AC6BB3D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B0F9FECA343A6C4"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6398A2D304D7BBF8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "02AEBDE898532AD5"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9灵魂注入器"
+			x: 4.25d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"01E542E1C9DAF5B4"
+				"22E50A6923EBF5CB"
+				"0B51A633811472A2"
+			]
+			description: [
+				"&3合金冶炼炉&r·进阶型。"
+				""
+				"可接入任意&6并行控制仓&r，最高可并行&e4096倍&r！"
+				""
+				"如果你还没有&6中子素&r，你需要先弄一些来制作这个。"
+			]
+			id: "1CF77095C203454F"
+			rewards: [{
+				id: "665BEDA5781B8237"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "4EB383E90CD0EFE4"
+				item: "gtceu:mega_alloy_blast_smelter"
+				type: "item"
+			}]
+			title: "&2巨型合金冶炼炉&r"
+			x: -4.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["0F6B344C265D1FBB"]
+			description: ["最高级的焊接合金。需要&6干细胞&r，所以你需要花一些时间处理生化才能得到一些。"]
+			icon: "gtceu:living_soldering_alloy_bucket"
+			id: "0B51A633811472A2"
+			shape: "hexagon"
+			subtitle: "机器之血"
+			tasks: [
+				{
+					id: "0CC9E1168FF66AB9"
+					item: "gtceu:living_soldering_alloy_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "516955CA10698E22"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "活体钎焊合金"
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"227F448DFCC3E8C3"
+				"56FB624B384FFAF5"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"寒触合金是一种需要大量使用的复杂材料。"
+				""
+				"你可以通过将&6幽匿粉&r与&6蓝钢&r或&6红钢粉&r混合，或者直接熔炼&6监守者触须&r来制作它。"
+			]
+			id: "7F669657313F2E62"
+			rewards: [{
+				id: "070FE43925BDB02B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "75321CAE019C190A"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:cryolobus_dust"
+							}
+							{
+								Count: 1b
+								id: "kubejs:warden_horn"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&9寒触合金粉"
+			x: 4.75d
+			y: 0.25d
+		}
+		{
+			dependencies: [
+				"28CA4E5308EC0BB9"
+				"7F669657313F2E62"
+			]
+			description: [
+				"你的高炉至少需要&6硅岩线圈&r才能冶炼&6寒触合金&r，以及稳定的特定液体燃料供应，以达到液化所需的巨大热量。"
+				""
+				"热寒触合金非常热，以至于它需要强效冷却剂 &9极寒之凛冰&r 来辅助 &3真空冷冻机&r 将其转化为可用的锭。"
+				""
+				"有几种方法可以制作寒触合金锭：寒触合金粉可以熔炼成热锭，或者你也可以将&6坚守者触须&r直接变成热锭。虽然它使用大量的燃烧燃料，但是是多余的&6坚守者触须&r最好的用途。"
+				""
+				"没攒燃料的有难了（？"
+			]
+			id: "1CC092A2F2CD4589"
+			rewards: [{
+				id: "710A5B6480BD5581"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7D3DF1D033AF6DC9"
+				item: "gtceu:cryolobus_ingot"
+				type: "item"
+			}]
+			title: "&9寒触合金锭"
+			x: 5.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["1CA3A00393EDD648"]
+			description: ["虽然可以通过掠夺附近的深暗之域或使用微型采掘机来获取所有幽匿，但对这些物品的需求只会不断增加，因此建议尽快切换到使用&3幽匿培养缸&r来满足所有幽匿的需求。"]
+			icon: "gtceu:sculk_bucket"
+			id: "7D4B29BA4D8CB153"
+			rewards: [{
+				id: "58B2869B54067EE8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "就地取材"
+			tasks: [
+				{
+					id: "7795E782E2941DB5"
+					item: "gtceu:sculk_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6B249466F14B15B4"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "培养幽匿"
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7A65459E4DFAAC2D"]
+			description: ["&6铀铑硅岩合金&r是第二种&cZPM&r超导体，用于制造&3高性能计算阵列&r和&3研究站&r。"]
+			id: "28834638F1487312"
+			rewards: [{
+				id: "077E916B2D91C6AC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "606F9557E47CAB48"
+				item: "gtceu:uranium_rhodium_dinaquadide_ingot"
+				type: "item"
+			}]
+			title: "铀铑硅岩合金"
+			x: 1.25d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5BADF536443E712D"
+				"0CEF53164D8B6496"
+			]
+			description: ["使用&3UV组装机&r，你可以组装&6三钛线圈&r。"]
+			id: "00011E5DD7EEE8DB"
+			rewards: [{
+				id: "6BC43FE9081A6EED"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1D2ECD597DC2BDCC"
+				item: "gtceu:uv_assembler"
+				type: "item"
+			}]
+			title: "UV组装机"
+			x: 4.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["2A6E9E7C80754936"]
+			dependency_requirement: "one_completed"
+			description: [
+				"你的前几块&6晶体芯片原料&r必须在&3高压釜&r中用&6铕&r、&6精致绿宝石&r或&6精致橄榄石&r种植。"
+				""
+				"在前几次之后，你可以用锻锤把它们粉碎成碎片，并用铕或&6细菌浆液&r或&6诱变剂&r复制它们。"
+				""
+				"细菌浆液可以在获得干细胞的副产物中获得。"
+			]
+			icon: "gtceu:raw_crystal_chip"
+			id: "40E8C7CEE285D702"
+			rewards: [{
+				id: "7BC43EF40ABF0212"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0AF1261E247D1EAB"
+				item: "gtceu:raw_crystal_chip"
+				type: "item"
+			}]
+			title: "水晶生长"
+			x: -7.5d
+			y: -7.75d
+		}
+		{
+			dependencies: ["40E8C7CEE285D702"]
+			description: [
+				"通过在&3电力高炉&r中将&6晶体芯片原料&r和&6绿宝石&r或&6橄榄石板&r与&9氦气&r一起冶炼，您可以制作出&6刻蚀晶体芯片&r。"
+				""
+				"这是&6晶体CPU&r所需的材料。"
+			]
+			hide_dependency_lines: false
+			id: "2E6BA621B265C3A8"
+			rewards: [{
+				id: "0ACBF06A550F17A6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2BB38FC1864BA805"
+				item: "gtceu:engraved_crystal_chip"
+				type: "item"
+			}]
+			title: "&2刻蚀晶体芯片"
+			x: -6.0d
+			y: -7.75d
+		}
+		{
+			dependencies: ["2E6BA621B265C3A8"]
+			description: [
+				"&6晶体CPUs&r是&6晶体处理器&r的核心。"
+				""
+				"你需要一个&dLuV激光蚀刻机&3来制作这个。"
+			]
+			id: "67833AE5421E10D4"
+			rewards: [{
+				id: "00AC3C5B73180F11"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6FA29D68ACD6B0E5"
+				item: "gtceu:crystal_cpu"
+				type: "item"
+			}]
+			title: "&2晶体处理单元"
+			x: -4.5d
+			y: -7.75d
+		}
+		{
+			dependencies: ["7A65459E4DFAAC2D"]
+			description: [
+				"&2A较轻且不稳定的硅岩同位素。"
+				""
+				"&6超能硅岩&o&r用于制造&6UV组件&r、&3核聚变反应堆MK II&r，以及裂解&6硅岩燃料&r产品。"
+			]
+			id: "5792330C6E5B87A3"
+			rewards: [{
+				id: "6B89F5CC9DB5CF2E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "07036EFE867BC11D"
+				item: "gtceu:naquadria_ingot"
+				type: "item"
+			}]
+			title: "&2超能硅岩"
+			x: 2.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1109CFC5D47FC011"]
+			description: [
+				"&2工业高炉和真空冷冻机的升级形式。&r"
+				""
+				"接受任何 &6并行控制仓&r，用最好的并行仓能让并行化高达 &e4096x&r！"
+				""
+				"&a转底炉&r 老大了！"
+			]
+			id: "2836DDEE49C3CCFB"
+			rewards: [{
+				id: "4CB36CCB71658862"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2548B1DB7D823360"
+					item: "gtceu:mega_blast_furnace"
+					type: "item"
+				}
+				{
+					id: "6F4BE5E11D2FA90D"
+					item: "gtceu:mega_vacuum_freezer"
+					type: "item"
+				}
+			]
+			title: "&2升级了的工业高炉和真空冷冻机"
+			x: 0.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7A65459E4DFAAC2D"]
+			description: ["这是我们生命的飞行。"]
+			id: "747A3DEA569CB6C9"
+			rewards: [{
+				count: 2
+				id: "018B129C225E0193"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "373620DA46014CE2"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:dark_soularium"
+					}
+				}
+				type: "item"
+			}]
+			title: "终局"
+			x: 0.25d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"04EABD3D2C72D2C5"
+				"1CC092A2F2CD4589"
+			]
+			description: [
+				"&3幽匿培养缸&r 是一个能够培养幽匿产物以及其他微生物的多方块结构。"
+				""
+				"在培养缸中运行的配方，输出仓离半满状态越远，产出会变得越少，其产出量会在输出仓恰好为50%满时达到&bEMI&r中列出的数值，而在输出仓接近全空或全满时，产出量会减少到至多8分之一。请注意，配方的产出量在配方开始时就已经确定。\n&2虽然保持50%的精确填充水平是最佳设置，但完全没有必要过分追求完美，大致的设置仍然可以一直用到最后。&r"
+				""
+				"培养缸还可以储存经验值，用于培养幽匿。具体操作是将&6经验汁&r输入到&6幽匿经验输入仓&r中。每秒，输入仓会将所有收集到的经验汁存入培养缸的内部缓存区，同时培养缸内的经验值会以当前储存量的1/64的速度衰减。"
+				""
+				"当前储存在培养缸中的经验值（XP）数量可以在培养缸的GUI中查看，或者使用&6幽匿经验值传感仓&r以红石信号的形式读取。"
+				""
+				"某些配方要求培养缸中的经验值处于特定范围内，否则配方将无法成功，具体范围如&bEMI&r所示。"
+			]
+			icon: "monilabs:sculk_vat"
+			id: "1CA3A00393EDD648"
+			rewards: [{
+				id: "129C89BAC8F66B0E"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "771C1E9BF4BECE4A"
+					item: "monilabs:sculk_vat"
+					type: "item"
+				}
+				{
+					count: 70L
+					id: "2965DB261D887AC8"
+					item: "monilabs:cryolobus_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "64885EE1EF48314D"
+					item: "gtceu:laminated_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "7191C1CEC8E35C7D"
+					item: "gtceu:sterilizing_filter_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "58697D2961848218"
+					item: "gtceu:black_steel_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "57D42FEF73893C78"
+					item: "gtceu:titanium_pipe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A4F444247917642"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "387F068FF5E5F58D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4ABC5A6E399E143E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2A9579879056884B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["04EABD3D2C72D2C5"]
+			description: [
+				"最初，你需要从&6生物糠&r或&6污泥&r中获得&6细菌&r。这两个配方都必须在带有&6无菌仓&r的机器中运行。"
+				""
+				"在你获得初始数量后，强烈建议切换到使用&3幽匿培养缸&r，因为它速度很快。它能培养幽匿，也并不意味着它不能培养微小的细菌。"
+				""
+				"细菌被用于&6细菌浆液&r和&6干细胞&r。"
+			]
+			icon: "gtceu:bacteria_bucket"
+			id: "12E06D4D898F3E58"
+			rewards: [{
+				id: "002122E2C7652B0D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3717795A52860482"
+					item: "gtceu:bacteria_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "25A2B1EE926E3F90"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "细菌"
+			x: 2.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["0562D9F4C441EAF9"]
+			description: ["使用你新获得的&6寒珠金&r，你终于可以制造出最后一个&cZPM&r组件了。"]
+			id: "41F1837D7C131898"
+			rewards: [{
+				id: "0DE4943E4564493D"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1F128872A9E751D3"
+				item: "gtceu:zpm_field_generator"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["254D6D1470BC197E"]
+			description: ["&6水晶矩阵&r是一种由碳纳米管制成的非常坚固的材料。你需要它来制造&6曲率引擎&r。"]
+			id: "44B0AB41C076E779"
+			rewards: [{
+				id: "1536CF45AE4AB897"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B05842F3722C2C9"
+				item: "monilabs:crystal_matrix_ingot"
+				type: "item"
+			}]
+			title: "水晶矩阵"
+			x: 0.75d
+			y: 4.75d
+		}
+		{
+			dependencies: ["2D47BFA44BDB5E6A"]
+			description: [
+				"&6冥渊碎片&r是制作&9冥渊能量核心&r和&9冥渊曲率引擎&r的一个组件。"
+				""
+				"它们完全来自八阶微型采掘机。你需要七阶微型采掘机来获取 &6监守者巢穴数据&r。"
+			]
+			id: "235C1E5B2C58B5AF"
+			rewards: [{
+				id: "7ADB865F026B73CB"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5E20DE67BAF768B6"
+				item: "kubejs:hadal_shard"
+				type: "item"
+			}]
+			title: "&9冥渊碎片"
+			x: 1.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"61301FBD825F8280"
+				"6ABD83B58FADD4DF"
+				"7FA6B36DCE648C66"
+				"22E50A6923EBF5CB"
+				"0B51A633811472A2"
+			]
+			description: [
+				"&6冥渊能量核心&r是终极的&b能量核心&r，用于最强大和最先进的物品。"
+				""
+				"这种核心需要&6万象&r和&6中子素&r，并且必须用&6冥渊幽匿&r填充。"
+				""
+				"希望你已将那些&6冥渊碎片&r自动化了。"
+			]
+			id: "738A141D31AD7CE3"
+			rewards: [{
+				count: 5
+				id: "284D36F54887F2BB"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "这么多努力的结果。"
+			tasks: [{
+				id: "140C83AB5FE8450E"
+				item: "kubejs:hadal_energy_core"
+				type: "item"
+			}]
+			title: "&9冥渊能量核心"
+			x: -1.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"235C1E5B2C58B5AF"
+				"7D29C79DE1CCA2A2"
+			]
+			description: ["将&6冥渊碎片&r与各种化学物质和幽匿样本结合，创造出一种被强化的幽匿变体，该变体将用于填充&6冥渊能量核心&r，并制造出&6幽匿生物合金&r。"]
+			icon: "gtceu:hadal_sculk_bucket"
+			id: "7FA6B36DCE648C66"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "275D59A2870C1EBB"
+					item: "gtceu:hadal_sculk_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0B752559E1E62440"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "冥渊幽匿"
+			x: -1.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["41F1837D7C131898"]
+			description: [
+				"&3万象合成仪&r…用于合成&6万象&r。当合成仪的进度值达到100时，它将生成一个&6万象粒&r。在合成仪中运行的配方会根据该配方自运行以来已运行的其他独特配方的数量，以指数级增加进度。\n&9作为参考，使用几十种不同的材料比只使用两种的产量要高出数百倍。&r"
+				""
+				"因此，生产&6万象&r的最佳方式是投入多种元素，而不仅仅是往机器里扔大量的&6铁&r、&6铜&r和&6固化氢气&r，然后期待最好的结果。"
+			]
+			icon: "gtceu:omnic_synthesizer"
+			id: "4261BDA34D716EC8"
+			rewards: [{
+				id: "39E939B2D99B5AD3"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "567872742E26A724"
+					item: "gtceu:omnic_synthesizer"
+					type: "item"
+				}
+				{
+					count: 232L
+					id: "178181F0C9ECFBB1"
+					item: "gtceu:atomic_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 45L
+					id: "581880973EE7DAEF"
+					item: "gtceu:cleanroom_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 35L
+					id: "2BED3771D79FA124"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "5FD3003A7F0505B2"
+					item: "gtceu:high_power_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "6B39493048AAEFB3"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "0CAC3610027E87D5"
+					item: "monilabs:crystal_matrix_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "1BB95D107B994F45"
+					item: "gtceu:naquadah_alloy_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5841529A126F7E5C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "706F4AB12D744FEF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "71DA6236934D5D39"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1D70ED1A2CE315BC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9万象合成仪"
+			x: 2.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1CC092A2F2CD4589"]
+			description: [
+				"如果你还没有它们，你需要&6三钛线圈&r来制造这枚火箭的引擎。"
+				""
+				"拥有一枚&3四级火箭&r，你就可以抵达&eGlacio&r。Glacio上有&6硅岩&r、&6凯马石&r、&6钨铅矿&r、&6铱锇矿&r和&6锇铱矿&r，以及&6极寒冰晶&r流体矿脉。"
+			]
+			id: "77DB862BCC7BF6A5"
+			shape: "hexagon"
+			tasks: [{
+				id: "7F9D02412182850B"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_4_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.75d
+			y: 0.25d
+		}
+		{
+			dependencies: [
+				"15607184B546F5EE"
+				"75810A27FBBBFB77"
+			]
+			description: [
+				"&6远古残骸粉&r可以加工成&6阿迪特粉&r和&6活化下界合金碎片&r，分别用于制造&6玛玉灵&r和&6活化下界合金&r。"
+				""
+				"处理远古残骸粉时，有两种方法：将其放入&3EBF&r或&3化学浸洗器&r中。EBF会产出更多的活化下界合金碎片，但消耗的阿迪特较少；而化学浸洗器则相反。"
+				""
+				"锻造台配方可以使用&6分子装配室&r实现自动化。"
+			]
+			id: "113E9543ADB1666B"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "25D96E6575B38623"
+					item: "gtceu:activated_netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "6FD8F8677B27349F"
+					item: "gtceu:manyullyn_ingot"
+					type: "item"
+				}
+			]
+			title: "&9活化下界合金锭和玛玉灵"
+			x: -0.25d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0562D9F4C441EAF9"]
+			description: ["一种用于组装九阶微型采掘机的复杂护甲板。"]
+			id: "57D9FA04817CB92F"
+			rewards: [{
+				id: "6ABD44B2AE43E4E3"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "09EF929F3BDB6617"
+				item: "kubejs:quantum_fluxed_eternium_heavy_plating"
+				type: "item"
+			}]
+			title: "量子通量永恒重型护甲板"
+			x: 4.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["069773756716E192"]
+			description: ["&6镅&r可以通过在&3Mk2核聚变反应堆&r中进行聚变来获得。不久后，你就可以使用硅岩化学处理作为替代来源。"]
+			hide_dependency_lines: true
+			id: "641B049C71B3EB34"
+			shape: "hexagon"
+			tasks: [{
+				id: "60D8B98447C02D18"
+				item: "gtceu:americium_ingot"
+				type: "item"
+			}]
+			title: "镅"
+			x: 2.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["15607184B546F5EE"]
+			description: [
+				"使用&6三钛线圈&r，您现在能够制造&6硅岩原液&r，进而制造硅岩化学处理的起始产品&6活化硅岩同位素馏分&r。"
+				""
+				"该过程包括反复蒸馏和裂解流体。裂解在&3核聚变反应堆&r中进行，有4种裂解材料可供选择。选择你的基地最擅长处理的那一种。"
+				""
+				"硅岩化学处理能产出大量各种有价值的资源。它可作为你获取放射性元素的主要来源，如&6镎&r、&6锔&r和&6锫&r，同时还能提供相当多的其他先进材料，如&6三钛&r、&6𫟼&r和&6中子素&r。"
+				""
+				"硅岩化学处理的中间产物也可用于制造由&3硅岩炼油厂&r生产的液体&6硅岩燃料&r。它们可以作为整合包后面的流程中的主要能量来源，而&6反物质燃料&r则是另一种选择。"
+			]
+			icon: "kubejs:naquadah_waste"
+			id: "75810A27FBBBFB77"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6D4413ED75F73290"
+					item: "kubejs:stabilized_curium"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6C9F5279150C5A28"
+					item: "kubejs:stabilized_californium"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6D858605C97FE646"
+					type: "checkmark"
+				}
+			]
+			title: "硅岩化学处理"
+			x: 2.25d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"115B96B2092D671E"
+				"28834638F1487312"
+				"5792330C6E5B87A3"
+			]
+			description: [
+				"升级时间到！ "
+				"......或者建造一个新的，这可能更好。"
+				""
+				"这个任务还是再次要求最少的机械方块。如果您不想要超过 &a2 个流体输入&r&r 和 &a1 个流体输出&r，请额外再制作 &229个&r。别忘了额外的&e31 聚变玻璃&r或&6聚变机器方块&r！"
+				""
+				"&b是的，聚变玻璃和上次一样，但聚变机械方块更贵了。&r"
+				""
+				"确保您使用的是 &6ZPM 能源仓&r！"
+				""
+				"如果您坚持升级而不是制作新的，请在确定拥有升级所需的一切之前不要拆除当前的聚变堆，否则您最终可能不得不再次重建 &3MK I 核聚变反应堆&r。"
+				""
+				"&3MK II 核聚变反应堆&r 的能量缓冲为 &e320M EU&r。"
+			]
+			icon: "gtceu:zpm_fusion_reactor"
+			id: "069773756716E192"
+			rewards: [{
+				count: 10
+				id: "27AA4E8C62913D0C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "1318C0E509554BEF"
+					item: "gtceu:zpm_fusion_reactor"
+					type: "item"
+				}
+				{
+					count: 48L
+					id: "01C009785BE10D67"
+					item: "gtceu:fusion_casing_mk2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "3679617A11A13CF3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:fusion_casing_mk2"
+								}
+								{
+									Count: 1b
+									id: "gtceu:fusion_glass"
+								}
+							]
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3F8428A9521D1FD9"
+					item: "gtceu:fusion_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "4774B17376DD0795"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "108B2CA9CB189D61"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4F996D6D51BF9050"
+					item: "gtceu:zpm_energy_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2核聚变反应堆 MK II"
+			x: 2.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["069773756716E192"]
+			description: ["&6𫟼&r是由砷和钌聚变或者处理&6𫟼矿石&r生产的，是UV机器的主要材料。"]
+			id: "3FFC053E3E11D586"
+			rewards: [{
+				id: "51F748D4099BAC22"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "33B59563EFF662EE"
+				item: "gtceu:darmstadtium_ingot"
+				type: "item"
+			}]
+			title: "&2𫟼"
+			x: 6.5d
+			y: -1.75d
+		}
+		{
+			dependencies: ["3FFC053E3E11D586"]
+			description: [
+				"&3UV&r代表&3极限压&r。"
+				""
+				"这个机器外壳由&6𫟼、钇钡铜氧化物电缆和聚苯并咪唑制成&r。"
+			]
+			id: "5BADF536443E712D"
+			rewards: [{
+				id: "31762D923359C463"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1D4F6E06507385B8"
+				item: "gtceu:uv_machine_hull"
+				type: "item"
+			}]
+			title: "&2UV 机器机壳"
+			x: 6.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["069773756716E192"]
+			description: [
+				"要制作&6三钛&r，您首先需要制作&6铿铀&r。铿铀通过在&3核聚变反应堆 MK I&r或更强的反应堆中聚变&9液态镓&r和&9氡&r来获得的。"
+				""
+				"一旦你有了铿铀，你就可以使用铿铀和&6液态钛&r在&3核聚变反应堆MK II&r中反应成三钛。"
+				""
+				"如果你在为这些处理确定正确的配料和流体比例时遇到困难，可以考虑将相关配方输入到&bEMI&r中。"
+			]
+			id: "79EFCD8E01384C0C"
+			rewards: [{
+				id: "6238A522FF95AD44"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [{
+				id: "26D3C433DB615E42"
+				item: "gtceu:tritanium_ingot"
+				type: "item"
+			}]
+			title: "&2三钛锭"
+			x: 2.0d
+			y: -0.25d
+		}
+		{
+			dependencies: ["00011E5DD7EEE8DB"]
+			description: ["&2三钛线圈是第八阶段的线圈。在 10800K 温度时，它几乎能够冶炼所有材料。"]
+			id: "15607184B546F5EE"
+			rewards: [{
+				id: "4D377BF47452A80F"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "29D1DB4708B2D316"
+				item: "gtceu:tritanium_coil_block"
+				type: "item"
+			}]
+			title: "&2三钛线圈"
+			x: 1.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"3A69EE21B3089929"
+				"28834638F1487312"
+			]
+			description: [
+				"&3高性能计算阵列（HPCA）&r是一台提供&d计算功&r的计算机，用于&3研究站&r。它提供的&d计算工作量&r取决于其中HPCA部件的类型。它还需要在其结构中使用冷却器以提供的足够&d冷却&r。"
+				""
+				"将&3算力数据源仓&r连接到您的&3研究站&r上的&3算力数据靶仓&r，以将产生的&dCWU/t&r传输到它。"
+				"{@pagebreak}"
+				"HPCA 可以接受 &a计算机散热口&r 后面 3x3 区域内 &3计算组件&r、&3主动冷却组件&r、&3桥接组件&r 和 &3空组件&r 的任意组合。建议的组件将组成一个 &d16 CWU/t&r 的HPCA，足以扫描 &3核核聚变反应堆控制电脑MK-II&r、&6UV芯片&r 和所有 &6ZPM组件&r。一开始您可以用更少的组件，但最终需要升级到这种计算能力。请参阅 &eEMI&r 了解其他一些可能的设置。"
+				""
+				"HPCA 的 &dCWU/t&r 由其中的 &3HPCA 计算组件&r 的输出总和决定。普通（非高级） &3 计算组件&r 每个产生 &d4 CWU/t&r，并且每个需要 &d2 冷却&r。您目前无法访问的 &3 高级计算组件&r 每个产生 &d16 CWU/t&r，并且每个需要 &d4 冷却&r。"
+				""
+				"{@pagebreak}"
+				""
+				"&d冷却&r 由结构内的 &3散热组件和主动冷却组件&r提供。&3散热组件&r 每个无消耗地提供 &d1 冷却&r，而 &3主动冷却组件&r 每个提供 &d2 冷却&r，并通过 &3输入仓&r 提供稳定的 &9多氯联苯冷却液&r。如果 HPCA 内的冷却不足，组件可能会因过热而 &c损坏&r。HPCA 内组件的物理位置无关紧要。"
+				""
+				"可以安装&3桥接组件&r，使HPCA能够连接到&3网络交换机&r。"
+				""
+				"HPCA的能耗由其各部分的总和决定。”“最大能量”是指HPCA计算时的功率消耗，而“维持能量”是指HPCA空闲时的功率损耗。"
+			]
+			icon: "gtceu:high_performance_computation_array"
+			id: "37BE175EEC2ABD59"
+			rewards: [{
+				id: "49662F3AC1BF54B0"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "66058E2583089E93"
+					item: "gtceu:high_performance_computation_array"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "4DC31C441D81AFA8"
+					item: "gtceu:computer_heat_vent"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "2593E8CA09114408"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "671960FED0771DD9"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2D706239B6466475"
+					item: "gtceu:computation_transmitter_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3E264A85174F9B37"
+					item: "gtceu:hpca_computation_component"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3D46E7A04715342E"
+					item: "gtceu:hpca_active_cooler_component"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1B8F146BECFFFC5D"
+					item: "gtceu:hpca_empty_component"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "420D01EB2A05CAA9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2高性能计算阵列"
+			x: -1.25d
+			y: -5.5d
+		}
+		{
+			dependencies: ["37BE175EEC2ABD59"]
+			description: [
+				"这个&3研究站&r是一个高级扫描仪，消耗连接的&3高性能计算阵列&r所提供的&d算力&r来研究&cZPM&r及更高级别的物品。"
+				""
+				"这个多方块结构的功能类似于扫描仪。将&e&a数据球&f&r或&e数据模块&r放入&3物品支架&r中，与要扫描的物品一起放置。在消耗足够的&dCWU&r后，物品将被消耗&r，相应的数据将被写入数据物品中。确保你的&3高性能计算阵列&r提供足够的&dCWU/t&r - 检查&eEMI&r中的扫描配方以了解所需的具体数量。"
+				"{@pagebreak}"
+				"&3能源仓&r、&3维护仓&r和&3算力数据靶仓&r只能替换结构背面的&a计算机散热口&f&r之间的9个&a计算机外壳&r。&3物品支架&r&c必须面向&r&3研究站&r控制器方块。"
+				""
+				"&a在空间站研究&f可以使用多余的&dCWU/t&r加速，但它&c不会因额外的&dEU/t&r而超频&r。初始配方运行在&dLuV&r电压上，但很快就需要&cZPM&r，更高级的扫描将需要更高级别的能量。由于大多数研究扫描需要很长时间，你应该尽早开始这个过程。"
+			]
+			icon: "gtceu:research_station"
+			id: "1109CFC5D47FC011"
+			rewards: [{
+				id: "0D93EA62B529457F"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3AD27DA0F09B8C56"
+					item: "gtceu:research_station"
+					type: "item"
+				}
+				{
+					count: 49L
+					id: "18B4DC694262045C"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 23L
+					id: "0C95764D74768CB4"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "7AA21CF7DB131044"
+					item: "gtceu:computer_heat_vent"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "23103B6326C92E62"
+					item: "gtceu:object_holder"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "41A8916DAC27BCD0"
+					item: "gtceu:computation_receiver_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "22982DA7F6B22654"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2研究站"
+			x: -1.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["01E542E1C9DAF5B4"]
+			description: [
+				"这个小宝贝几乎可以执行任何聚变配方，特别是为你提供了一种获取&6中子素&r的替代方法。"
+				""
+				"多方块布局与 MK I 和 MK II 相同，允许相同的仓和机械方块替换。"
+				""
+				"显然，这个使用&6聚变机械方块MK &2III&r，并且仅适用于&aUV能源仓&r。"
+				""
+				"&3MK III 核聚变反应堆&r 具有 &e640M EU&r 的能量缓存。"
+			]
+			icon: "gtceu:uv_fusion_reactor"
+			id: "7D29C79DE1CCA2A2"
+			rewards: [{
+				count: 10
+				id: "342B04DA3362D0B9"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "核聚变！"
+			tasks: [
+				{
+					id: "3816F5546D4E770F"
+					item: "gtceu:uv_fusion_reactor"
+					type: "item"
+				}
+				{
+					count: 48L
+					id: "5DA79E1DA2A1487B"
+					item: "gtceu:fusion_casing_mk3"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "3679617A11A13CF1"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:fusion_casing_mk3"
+								}
+								{
+									Count: 1b
+									id: "gtceu:fusion_glass"
+								}
+							]
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0034F7B9BF08655C"
+					item: "gtceu:fusion_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "1BD3ACA634093523"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7B73EE8124204B6C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "59615AB26BAA31DA"
+					item: "gtceu:uv_energy_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2核聚变反应堆 MK III"
+			x: -3.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["15607184B546F5EE"]
+			description: [
+				"&3网络交换机&r将任意数量的&3算力数据靶仓&r整合成任意数量的&3计算数据源仓&r。当您的&3研究站&r的&dCWU/t&r要求超过单个&3HPCA&r所能提供的要求时，这将是必需的。"
+				""
+				"将&3算力数据靶仓&r&r连接到您的&3HPCA&r，其中包含&3桥接组件&r，并将单个&3算力数据源仓&r连接至您的&3研究站&r，它将从您的所有HPCA接收&dCWU/t&r的总和！"
+				""
+				"现在，只要您拥有足够的&dCWU/t&r来进行研究，所有*&3装配线&r配方都将对您开放。而其中计算需求最高的配方，即&6跨维度处理器主机&r，则需要&d192 CWU/t&r。"
+				""
+				"每个&3网络交换机&r中的算力数据源/靶仓消耗&d7680EU/t&r。"
+			]
+			icon: "gtceu:network_switch"
+			id: "75DD12FBC8AA39FC"
+			rewards: [{
+				id: "391ACCFEB29056AC"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7AA10ECE89BABEEA"
+					item: "gtceu:network_switch"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "698C9026857CD0F9"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2CAF4E12B432094F"
+					item: "gtceu:computation_receiver_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3D1EA3341AC4C3B6"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "09E3C1019A70EAB5"
+					item: "gtceu:computation_transmitter_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5BE697B954607BBC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "07059D7A3008D8E7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2网络交换机"
+			x: -2.25d
+			y: 11.75d
+		}
+		{
+			dependencies: ["41F1837D7C131898"]
+			description: [
+				"一旦您扫描并制作了您的第一个&6UV电路&r和&6ZPM力场发生器&r，您就可以将您的&3HPCA计算组件&r升级到&3高级组件&r。高级组件每个产生 &d16 CWU/t&r，每个需要 &d4 冷却&r。"
+				""
+				"有了它们，你可以升级单个HPCA以产生总计&d48 CWU/t&r - 足够基本&6UV组件&r和&3网络交换机&r，这将使你能够研究更多科技。"
+			]
+			id: "0CEF53164D8B6496"
+			rewards: [{
+				id: "4D2596DD65D69A4E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "59294AD73C598693"
+				item: "gtceu:hpca_advanced_computation_component"
+				type: "item"
+			}]
+			title: "&2高级 HPCA"
+			x: 4.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["254D6D1470BC197E"]
+			description: [
+				"作为你需要制造的最先进聚合物，&6聚氰基丙烯酸乙酯&r是一些终局制作所必需的。"
+				""
+				"它与之前的聚合物有些不同，但你会顺利掌握的。"
+			]
+			hide_dependency_lines: true
+			id: "5911900438648430"
+			shape: "hexagon"
+			subtitle: "强力胶"
+			tasks: [{
+				id: "6A6C0D5FFB29C9E1"
+				item: "gtceu:polyethyl_cyanoacrylate_plate"
+				type: "item"
+			}]
+			title: "聚氰基丙烯酸乙酯"
+			x: -3.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["04EABD3D2C72D2C5"]
+			description: [
+				"&6幽匿琼脂&r是一种专用的生长培养基。它是幽匿高级应用所必需的材料，包括&6幽匿能量核心&r和&6自愈生物材料&r。"
+				""
+				"生产它需要几种你目前可能尚未实现自动化的奇特材料，因此尽早开始会对你大有裨益。"
+			]
+			id: "37DC6C37EA24BF4D"
+			tasks: [{
+				id: "1F9C0C590E3E5076"
+				item: "gtceu:sculk_agar_dust"
+				type: "item"
+			}]
+			x: 4.75d
+			y: 2.25d
+		}
+	]
+	title: "生械融合（ZPM， UV）"
+}

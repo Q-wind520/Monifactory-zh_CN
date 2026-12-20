@@ -1,0 +1,1935 @@
+{
+	autofocus_id: "537C74D3CED36FC2"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "matterenergy"
+	group: "0D5BFFD0A5E49312"
+	icon: "ae2:controller"
+	id: "118959024F296F70"
+	order_index: 0
+	quest_links: [
+		{
+			id: "14426BB19924AD5E"
+			linked_quest: "5C4E189A3E401566"
+			shape: "hexagon"
+			x: -1.25d
+			y: -5.5d
+		}
+		{
+			id: "18610CBC0D967EA8"
+			linked_quest: "6D03BB4A6A4BBA27"
+			shape: "hexagon"
+			size: 1.25d
+			x: 2.0d
+			y: -7.75d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["4174A6C6403DD245"]
+			description: [
+				"通常，此方块充当 &e频道&r 的发生器，但默认情况下，&5Monifactory&r没有频道限制。"
+				""
+				"当频道被禁用时，您不必这样做来作网络，但如果您这样做，您的网络将比没有控制器时消耗更少的电量。另外，它们看起来有点酷。"
+				""
+				"发人深思的东西。"
+			]
+			id: "7E59E0E33962D787"
+			rewards: [{
+				id: "6B2630325229A86A"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			size: 2.0d
+			subtitle: "&aME 控制器&r 充当 &eME 网络&r 的“大脑”和一点电力存储。"
+			tasks: [{
+				id: "34FE8D1065808917"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "ME 控制器"
+			x: 2.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["7E59E0E33962D787"]
+			description: ["请注意，&6ME终端&r的所有六种变体都是&e线缆子部件&r，这意味着它们需要连接到&6ME线缆&r才能正常工作。"]
+			id: "41B4EA53D6D7AE37"
+			rewards: [{
+				id: "6BCE103B9FF87A10"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "在一个屏幕上访问您的所有物品。很快，无论如何。"
+			tasks: [{
+				id: "25CB53FBDBE5C347"
+				item: "ae2:terminal"
+				type: "item"
+			}]
+			title: "终端"
+			x: 2.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"295E3D32083676E6"
+				"285052914EF655B9"
+			]
+			description: ["&3扩展的压印器&r有着4并行的压印能力，这使自动化更加容易。"]
+			id: "057D8689F19564AA"
+			rewards: [{
+				id: "56704F2D2C2EC831"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "不是高级的，而是扩展的"
+			tasks: [{
+				id: "58217F13FB40032C"
+				item: "expatternprovider:ex_inscriber"
+				type: "item"
+			}]
+			title: "&9扩展压印器"
+			x: -1.25d
+			y: -3.25d
+		}
+		{
+			dependencies: [
+				"7FC4297F2BC90F55"
+				"5C4E189A3E401566"
+			]
+			description: [
+				"&3压印器&r 是用于制作 &b应用能源&r 的 &6压印电路&r 的机器。"
+				""
+				"&9压印器可以设置为自动输出物品，内部暂存一组物品，以及各种其他功能来帮助自动化。"
+			]
+			id: "295E3D32083676E6"
+			rewards: [{
+				id: "0EE1CC6897B11687"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "愤怒的光芒迫使岩石思考（译者也不知道啥玩意）"
+			tasks: [{
+				id: "3C32EC54A06596C3"
+				item: "ae2:inscriber"
+				type: "item"
+			}]
+			title: "&9压印"
+			x: 0.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["4174A6C6403DD245"]
+			description: [
+				"这些是&3应用能源&r用来传输网络连接的基本线缆。由于频道在除专家模式以外的所有模式被禁用，这些线缆将是传输网络连接的主要方法，而不是致密线缆。\n&eAE2频道的机制不在任务指南的范围内，这也将会是唯一一次提到它。"
+				""
+				"这些线缆不与其他 Mod 的线缆共享一格方块，因此使用起来可能有些笨拙，但它们确实接受 &3应用能源的 &6伪装板&r，因此它们可以很容易地隐藏起来。请记住，大量的伪装板会导致 FPS 的卡顿。"
+			]
+			id: "1D3A5DCCE1B40D29"
+			rewards: [{
+				id: "6756AC34ADC4D223"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "应用能源网络"
+			tasks: [{
+				id: "13B1ADE4FC0B56A6"
+				item: "ae2:fluix_glass_cable"
+				type: "item"
+			}]
+			title: "ME线缆"
+			x: 3.25d
+			y: -4.75d
+		}
+		{
+			dependencies: ["41B4EA53D6D7AE37"]
+			description: [
+				"这是一个基本的数字物品存储设备。通过在其中放置一个 &6存储元件&r，您可以像通过箱子一样访问内容。如果你愿意，你可以把磁盘带到另一个地方，把它放在不同的 ME 箱子里，物品会随之而来。"
+				""
+				"&c不要将存储原件放在其他便携式 Mod 的库存中，例如背包，（反之亦然），因为你可能会损坏背包和存储原件的内容。发生这种情况是有技术原因的（NBT 溢出），这并不是这些物品独有的，但这并不值得深入研究。"
+			]
+			id: "073533F489D121FF"
+			rewards: [{
+				id: "03C04EFD715AC3DF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&aME 箱子&r 单独使用有点不切实际，但它是更有用的 &6ME 驱动器&r 配方的一部分。"
+			tasks: [{
+				id: "1DD4F411495C54D8"
+				item: "ae2:chest"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["670C69611ECFF5C8"]
+			description: [
+				"如果你喜欢探索，你可以用&a陨石罗盘&r在陨石中找到它们。"
+				""
+				"如果你不想这样做，或者很难找到陨石，请随时用&3激光蚀刻机&r自己蚀刻。"
+			]
+			id: "7FC4297F2BC90F55"
+			rewards: [{
+				id: "1FD63D376D9783AA"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&a压印模板&r是&3压印器&r所需的。"
+			tasks: [
+				{
+					id: "15825F0D2F98105E"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					id: "524DD7D7EB5460D9"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					id: "1BA7A53037FC207D"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+				{
+					id: "446A3BF0043FF322"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+			]
+			title: "压印模板"
+			x: 0.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["6D03BB4A6A4BBA27"]
+			description: [
+				"这个指南针会带你找到最近的陨石撞击点。使用您最喜欢的采矿工具挖掉&6陨石&r的外层，到达多汁的中心，那里有一个&6赛特斯石英球&r和压印模板。"
+				""
+				"请注意，虽然流星通常位于一个大坑中，但它们可能被埋在地下；当指南针疯狂旋转时，你正好在一个上面。"
+				""
+				"&2如果你对探索不感兴趣，你可以使用&3MV激光蚀刻机&2，用&6钒钢&2制作压印模板。"
+			]
+			icon: "ae2:meteorite_compass"
+			id: "670C69611ECFF5C8"
+			rewards: [{
+				id: "7A90E3799F7D52FF"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&b应用能源&r使用在陨石中心的神秘立方体中发现的&a压印模板&r作为&3压印器&r制作&6电路板&r的模板。"
+			tasks: [
+				{
+					id: "0B6706026E84DC3C"
+					item: "ae2:meteorite_compass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "40398224818E775D"
+					optional_task: true
+					title: "我更喜欢激光蚀刻机"
+					type: "checkmark"
+				}
+			]
+			title: "陨石猎人"
+			x: 0.0d
+			y: -7.75d
+		}
+		{
+			dependencies: [
+				"073533F489D121FF"
+				"3781AD70E71CA0D7"
+			]
+			description: [
+				"拥有10个存储元件的插槽，你可以在这个单一的方块中存储大量的物品，并通过一个&6ME终端&r来搜索它们。你只需要制作一些存储元件塞进去。"
+				""
+				"如果你不知怎的用完了空间，你可以再制作一个ME驱动器来获得更多的插槽！如此多的存储单元，如此多的物品！"
+			]
+			id: "52837FD72580F141"
+			rewards: [{
+				id: "77DBDCDC57147C89"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "*拍拍 &6ME驱动器&r*这小家伙能装下这么多 &6存储元件&r！"
+			tasks: [{
+				id: "4A88B561BC4FC5F7"
+				item: "ae2:drive"
+				type: "item"
+			}]
+			title: "数字存储，持久耐用！"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"2823D7B4C8F900CA"
+				"7E59E0E33962D787"
+			]
+			description: [
+				"&6P2P通道&r（&aP2P通道&r）是&b应用能源2&r的一款功能强大的工具，可用于使用您的ME系统将物品、红石、RF/EU或流体从一个位置发送到另一个位置，而无需使用任何存储单元存储空间。&c运输EU时将根据运输的安培数大小和数量对输入能源征收5%的税（注意，收税的方式是增加ae系统的能量消耗）。&r"
+				""
+				"每个P2P隧道系统可能只有&c一个输入&r，但有&e任意数量的输出&r。一个网络上可以有多少个P2P隧道或P2P隧道系统没有限制。"
+				""
+				"默认情况下，P2P通道是一个&6ME通道&r，用于传输应用能源频道和电力。由于频道被禁用，你很可能不怎么会用来传输ME频道。你可以通过右键单击&bEMI&r中相应物品的通道来更改P2P通道的模式。"
+				"{@pagebreak}"
+				"要配置P2P隧道，请拿一张&6存储卡&r。手持内存卡，shift右键单击未配置的隧道&r，设置输入频率，并将频率保存到内存卡中。一旦以这种方式设置了第一个隧道，并为存储卡配置了频率，您右键单击存储卡上的任何后续隧道都将被设置为该频率的输出端。"
+				""
+				"您还可以使用内存卡复制ME方块和线缆子部件的配置，如&6ME接口&r和&6存储总线&r。&aShift右键单击&r一个ME块以复制其配置，&ashift右键单击&r以粘贴该配置。请注意，这不会复制应用于块的升级。"
+				""
+				"您还可以&ashift右键单击&r以清空卡中设置的频率或ME方块配置。"
+			]
+			id: "410EA68D6EF15CEC"
+			rewards: [{
+				id: "47DF33E6869012F7"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "网络递归"
+			tasks: [{
+				id: "10CF79220AE28192"
+				item: {
+					Count: 1
+					id: "ae2:memory_card"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "P2P通道和内存卡"
+			x: 4.0d
+			y: -0.25d
+		}
+		{
+			dependencies: ["1040D941027962B1"]
+			description: [
+				"这个方便的终端允许您在一个地方查看网络中所有&aME样板供应器&r的样板槽。"
+				""
+				"这意味着您不必每次为ME样板供应器制作新样板时都跑到他们那里。"
+			]
+			id: "2E079747A46D48CF"
+			rewards: [{
+				id: "6C75FCFA33334E30"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2F7F08A819F2F81A"
+				item: "ae2:pattern_access_terminal"
+				type: "item"
+			}]
+			title: "ME样板管理终端"
+			x: 5.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6F32A8739D8E792A"]
+			description: [
+				"嗯，我想你需要许多样板。"
+				""
+				"自动合成的细节将在后面的任务中解释。"
+			]
+			id: "4A96659253CCFACF"
+			rewards: [{
+				id: "065F8DA1DEBFC21B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "终于可以自动合成了。"
+			tasks: [{
+				id: "4C488203562AD601"
+				item: "ae2:crafting_unit"
+				type: "item"
+			}]
+			title: "合成单元"
+			x: -0.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["1040D941027962B1"]
+			description: ["这个版本的样板供应器将样板容量从9提升到36。它可以直接制作，也可以使用&e&a样板供应器升级&f&r进行升级。"]
+			icon: "expatternprovider:ex_pattern_provider"
+			id: "0FA4CAD4F68BC0F8"
+			rewards: [{
+				id: "7E1FD3C5FF6DCCAC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "非常有用的样板供应器升级。"
+			tasks: [{
+				id: "1FE9B2CBA70D22B9"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "expatternprovider:ex_pattern_provider_part"
+							}
+							{
+								Count: 1b
+								id: "expatternprovider:ex_pattern_provider"
+							}
+							{
+								Count: 1b
+								id: "expatternprovider:pattern_provider_upgrade"
+							}
+						]
+					}
+				}
+				title: "任何拓展样板供应器"
+				type: "item"
+			}]
+			title: "&9扩展样板供应器&f"
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6F32A8739D8E792A"]
+			description: [
+				"&aME样板供应器&r和&aME接口&r在自动化中极其重要。如果你正确地玩这个整合包，你就需要制作很多。"
+				""
+				"这些填充编码的&a样板&r可以按需执行自动化合成。任何输入&aME样板供应器&r的物品都会被数字化并放入你的ME网络存储中。"
+				""
+				"当与一个或多个&a分子装配室&r相邻时，可以合成&a工作台&r和&a切石机&r的样板。它将使用尽可能多的相邻&a分子装配室&r，合成速度受限于材料供应速度和合成CPU多方块中&a并行单元&r的数量。"
+				"{@pagebreak}"
+				"当与任何其他机器相邻时，你可以使用&a处理样板&r输出物品到机器中。&a处理样板&f要求成品通过&a接口&r或&a样板供应器&r输入回ME网络。"
+				""
+				"&aME样板供应器&r可以用扳手确保它们只与特定的相邻方块交互，或者可以制作成面板形式在一个方块空间内使用(每个面板只与相邻的方块面交互)。"
+			]
+			icon: "ae2:pattern_provider"
+			id: "1040D941027962B1"
+			rewards: [{
+				id: "09745ACBA6FCC9E9"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&l不是&r接口"
+			tasks: [{
+				id: "24069DF90AE106FD"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "ae2:pattern_provider"
+					}
+				}
+				title: "任意样板供应器"
+				type: "item"
+			}]
+			title: "&9样板供应器&f"
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"417D97D9E3562F45"
+				"6169C04DF463502F"
+			]
+			description: [
+				"在&a样板编码终端&r中编码它们。"
+				""
+				"请注意，启用替代的配方将使用现有的同类物品（很多种里自动选一种），但&e只会自动合成在样板中指定的那个（选定的那种）物品。&r"
+				""
+				"&2最好选择不使用工具的配方&r。"
+				""
+				"使用那些使用机器的配方！"
+			]
+			id: "6F32A8739D8E792A"
+			rewards: [{
+				id: "23AA5139279F5F80"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&a样板&r用于为&b&a应用能源&f&r编码单个合成配方或处理配方，以便按需自动化。"
+			tasks: [{
+				id: "384964EBBD93B59C"
+				item: "ae2:blank_pattern"
+				type: "item"
+			}]
+			title: "自动合成样样板"
+			x: 2.0d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"6F32A8739D8E792A"
+				"0874A0191325CFDB"
+			]
+			description: [
+				"&b封包合成&r是&bAE2&r的拓展。它在&5Monifactory&r中的主要目的是让您提供了另一种自动化&b扩展制作&r配方的方法，但你也可能会想到它的其他有趣用途。"
+				""
+				"在较老的Minecraft版本中，&eAE2&r&3处理样板&r最多只能容纳9组物品，每组上限为64个。这一限制早已取消，使得封包合成几乎没什么用处，但在某些特定情况下它仍然有用。\n\n每个&6样板包存储器&r最多可以存储&e20种不同的配方&r。存储器必须在&3打包合成编码器&r中进行编码。"
+				""
+				"在绝大多数情况下，你需要两个编码完全相同的存储器，因为以下机器需要协同工作。"
+				"{@pagebreak}"
+				"&3封包机&r 是一种将特定配方的原料压缩成一组 &6样板包&r 的机器。每组中的每个包最多可以容纳 9 组原料物品。一个简单的配方可能只包含一个包，但一个复杂的配方最多可以包含 9 个包（总计 81 组物品）。"
+				""
+				"&3解包机&r 是一种从封包机制作的完整样板包组中提取原料物品的机器，并将这些物品弹出到相邻的容器中。只有在 &e一组中的所有包都存在&r 时，它才会提取物品。"
+				"{@pagebreak}"
+				"当封包机和解包机都连接到ME网络并具有相同的配方时，生成的物品将在您的&a终端&r中显示为可加工的。"
+				""
+				"&3封包扩展机&r 将充当相邻封包机的克隆 - 包括访问样板包储存器中的样板 - 允许您更快地制作样板包。只需将封包扩展机放在封包机周围即可。在封包机周围的3x3x3区域中最多支持26个扩展机。\n\n&9请注意，封包合成的性能消耗相当高。如果你的游戏或服务器运行困难，那么寻找封包合成的替代方案可能会对你有所帮助。&r"
+			]
+			icon: "packagedauto:package"
+			id: "74469710D910C19D"
+			optional: true
+			rewards: [{
+				id: "64AEDBCBECE58A67"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2FB7DE1FC8FC9930"
+					item: "packagedauto:packager"
+					type: "item"
+				}
+				{
+					id: "44A92E6F6F2A5B63"
+					item: "packagedauto:unpackager"
+					type: "item"
+				}
+				{
+					id: "32BDAB7E3A798043"
+					item: "packagedauto:recipe_holder"
+					type: "item"
+				}
+				{
+					id: "2F3530FE06870CCA"
+					item: "packagedauto:encoder"
+					type: "item"
+				}
+			]
+			title: "封包机"
+			x: 0.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4174A6C6403DD245"]
+			description: [
+				"如果你试图快速放入或拿出很多项目，你可能会注意到你的ME网络短暂&e闪烁离线&r。这是因为将物品数字化和重新物化需要能量！"
+				""
+				"您的网络本身不会储存太多能量，&6能源接收器&r只是间歇性地为网络重新充电。为了保持稳定，您需要使用&6能量单元&r在网络中添加一些能量存储。"
+				""
+				"只需在网络中的任何位置放置一个，它就会充满从能源接收器接收到的AE能量。现在，您的网络中应该有足够的能量来防止这些电力损失。如果您继续遇到问题，请随时添加更多能量电池，或升级到&6致密能量电池&r。"
+				""
+				"如果你选择在AE2配置中启用频道或者正在游玩专家模式，你将从&3ME控制器&r获得一些能量存储空间，但我们假设你知道自己在做什么。&eAE2频道的机制不在任务书的范围内，这将是唯一一次提到它。"
+			]
+			icon: {
+				Count: 1
+				id: "ae2:energy_cell"
+				tag: { }
+			}
+			id: "5A83E1115F965393"
+			shape: "hexagon"
+			subtitle: "哎呀...停电啦！"
+			tasks: [{
+				id: "714C125E0ED99334"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "ae2:energy_cell"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "ae2:dense_energy_cell"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "ae2:creative_energy_cell"
+							}
+						]
+					}
+				}
+				title: "任意能源元件"
+				type: "item"
+			}]
+			title: "能源元件"
+			x: 3.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["073533F489D121FF"]
+			description: [
+				"所有未格式化的存储元件最多只能有 63 种不同的物品类型，每种新类型的第一项占据元件存储总字节数的一大块，然后是相同物品后续占用少量字节。"
+				""
+				"&61k ME存储元件&r 是第一个也是最小的存储物品的元件。如果您要在网络中存储许多不同种类的物品，则需要制作一个 &6ME驱动器&r 并用多个存储元件填充它。"
+				""
+				"&64kME存储元件&r是下一个尺寸。它拥有四倍的字节数，每种类型可以容纳更多的物品，但它需要更先进的技术：在&3压印器&r 中制造的AE&6处理器&r。"
+			]
+			icon: {
+				Count: 1
+				id: "ae2:item_storage_cell_1k"
+				tag: { }
+			}
+			id: "680C4363C268B223"
+			rewards: [{
+				id: "01567E99538B18BD"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "&b应用能源&r 使用 &6存储元件&r 作为其主要的数字物品和液体存储手段。"
+			tasks: [{
+				id: "631B9DD6D42ECBE4"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "ae2:item_storage_cell_1k"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "ae2:item_storage_cell_4k"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "ae2:item_storage_cell_16k"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "ae2:item_storage_cell_64k"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "ae2:item_storage_cell_256k"
+								tag: { }
+							}
+						]
+					}
+				}
+				title: "任意存储元件"
+				type: "item"
+			}]
+			title: "最终的数字存储"
+			x: -1.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["285052914EF655B9"]
+			description: ["未格式化的磁盘总是有63种不同类型物品的硬限制，但每次升级的总存储空间大约是前一个磁盘的四倍。"]
+			id: "72AFBEFCEAE86EC1"
+			rewards: [{
+				id: "7906B965172DE5A6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "一种主要用于制造更大的&6存储元件&r的组件。"
+			tasks: [{
+				id: "6A0C5DAC7C23F6C1"
+				item: "ae2:cell_component_4k"
+				type: "item"
+			}]
+			title: "4k物品存储"
+			x: -1.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["72AFBEFCEAE86EC1"]
+			id: "15AE607E2EDD0369"
+			rewards: [{
+				id: "428DE4E3DC126510"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "AE &6存储元件&r 的第三个组件。"
+			tasks: [{
+				id: "25D1BDBF3A962C46"
+				item: "ae2:cell_component_16k"
+				type: "item"
+			}]
+			title: "16k 物品存储"
+			x: -3.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["15AE607E2EDD0369"]
+			description: ["用于存储大量的东西，比如在&664k的ME存储单元中&r。"]
+			id: "60BC08DE447E5007"
+			rewards: [{
+				id: "7417C31CB32C97BC"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "&b应用能源&r中倒数第二个存储组件。"
+			tasks: [{
+				id: "6A51C195328840CF"
+				item: "ae2:cell_component_64k"
+				type: "item"
+			}]
+			title: "64k物品存储"
+			x: -4.25d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"60BC08DE447E5007"
+				"1175ED9EF0AB82F6"
+				"00203B07F8A930DA"
+			]
+			description: [
+				"首先，您需要一个&3物质聚合器&r。插入一个&664k ME存储组件&r，将模式更改为“奇点”，并装入大量物品（或液体），&9使用无限单元&r即可轻松完成。"
+				""
+				"如果你没有，你可以用普通的方式生成水或者圆石来供应它。"
+				"{@pagebreak}"
+				"在您从&3物质聚合器&e中制作出所需的&e奇点&r后，您需要设置一个&a量子环多方块&r。使用&6量子环&r构建一个3乘3的垂直环，在在中间留下一个洞。最后，将您的&6量子链接仓&r插入孔中，并将其连接到您的ME系统。如果你正确构建了它，量子环的纹理应该结合在一起，给你生成一个&a多方块结构&r。"
+				""
+				"接下来，通过将末影粉和奇点抛入爆炸附近，创建一对&e量子纠缠奇点&r。"
+				""
+				"&9既然你有了量子纠缠奇点，把一个放在&r&6量子环&r&9的&r&a量子链接仓&r&9中，另一个放进&6无线终端&r专用槽中&9！&r"
+				""
+				"你应该可以到处随便走了！您现在可以在任何地方访问AE2，包括不同维度！"
+			]
+			icon: "ae2wtlib:quantum_bridge_card"
+			id: "553F85782265C350"
+			rewards: [{
+				count: 3
+				id: "7AB59D7B8BAD3529"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "从任何地方访问AE2都有点昂贵和复杂，但这是值得的。"
+			tasks: [
+				{
+					count: 3L
+					id: "65D3CCCAFE21F394"
+					item: "ae2:singularity"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "681C32866E09B6BC"
+					item: "ae2:quantum_entangled_singularity"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "788789B1F39AF853"
+					item: "ae2wtlib:quantum_bridge_card"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "39A413759D0B9F08"
+					item: "ae2:quantum_ring"
+					type: "item"
+				}
+				{
+					id: "599291E42129E9D7"
+					item: "ae2:quantum_link"
+					type: "item"
+				}
+			]
+			title: "&9AE2无处不在！"
+			x: -4.25d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"41B4EA53D6D7AE37"
+				"11154356854B64DA"
+			]
+			description: [
+				"无线访问 &b应用能源2&r 可以节省大量时间，强烈建议进行设置。"
+				""
+				"首先，你需要把一个&e&a无线访问点&f&r。连接到你的网络。像&e终端&r一样，&a无线访问点&f是一个&e小部件&r，所以你必须将其放置在&eME线缆&r上。"
+				""
+				"接下来，你需要一个&e&a无线终端&f&r，或者它的任何变体。你可以将任意数量的&a无线终端&f连接到AE系统中。"
+				""
+				"最后，把你的&e&a无线终端&f&r放入&e&a无线访问点&f&r中。让它连接到系统。 "
+				"{@pagebreak}"
+				"你可以把这些终端装备在饰品栏中，之后&3使用快捷键打开它们&r。在&e 类别&r中搜索'&3应用能源&r'来查看和编辑这些快捷键。"
+				""
+				"默认范围仅为16个方块。然而，你可以把&e&a无线信号增幅器&f&r放入&e&a无线访问点&f&r中来增加范围。更好(但更昂贵)的解决方案，允许从任何地方访问，将在接下来的任务'AE2 无处不在！'中解释。"
+				""
+				"此外，如果你将&b建筑小帮手&f&r的工具连接到样板供应器，工具将直接从连接的AE2网络中拉取材料，&a而不是&r从样板供应器中拉取。"
+			]
+			id: "1175ED9EF0AB82F6"
+			shape: "hexagon"
+			subtitle: "随处访问AE2……基本上可以。"
+			tasks: [{
+				id: "564AFB42CC6805FF"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "ae2:wireless_terminal"
+							}
+							{
+								Count: 1b
+								id: "ae2:wireless_crafting_terminal"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "ae2wtlib:wireless_pattern_encoding_terminal"
+							}
+							{
+								Count: 1b
+								id: "ae2wtlib:wireless_pattern_access_terminal"
+							}
+							{
+								Count: 1b
+								id: "expatternprovider:wireless_ex_pat"
+							}
+							{
+								Count: 1b
+								id: "ae2wtlib:wireless_universal_terminal"
+							}
+						]
+					}
+				}
+				title: "任意无线终端"
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "无线终端"
+			x: -4.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["60BC08DE447E5007"]
+			description: [
+				"原版 &b应用能源&r 中的终极物品存储组件。"
+				""
+				"这些东西有 &61k ME存储组件&r 的数百倍的巨大容量。"
+			]
+			id: "241FADD2C751BE74"
+			rewards: [{
+				id: "20873793A4876A70"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "&9欢迎来到Monifactory！&r"
+			tasks: [{
+				id: "11828E352A22BA71"
+				item: "ae2:cell_component_256k"
+				type: "item"
+			}]
+			title: "&9256k 物品存储元件"
+			x: -5.5d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"6F32A8739D8E792A"
+				"4A96659253CCFACF"
+			]
+			description: [
+				"此任务教您有关 &bApplied Energistics 2&r 自动制作的基础知识。如果您是ae2的新手，强烈建议您观看视频或&3&l阅读内置指南&r&r。请记住，此包中的频道默认处于禁用状态(即&a无限频道&r)。"
+				""
+				"现在，您应该拥有 &6ME 样板供应器、&6分子装配室、合成单元、样板&r 和一个&6样板编码终端&r。 "
+				"{@pagebreak}"
+				"首先，对于所有合成，你需要一个&e合成 CPU&r。这个结构必须是由以下内容组成的一个实心长方体："
+				""
+				"&6*合成存储器&r，它决定了一次合成的大小。目前，&64k 合成存储器&r 应该足够了。每个 CPU 至少要有一个。"
+				""
+				"&6* 并行处理单元&r，用于让系统同时启动多个合成步骤。虽然这不是必需的，但一旦你的机器速度足够快，能够跟上节奏，它们就能极大地加快制作速度。"
+				""
+				"&e* 合成监控器&r，用于查看正在合成的物品。不需要，你可以右键点击CPU来查看正在合成的物品，所以这基本上只是装饰。"
+				""
+				"&e* 合成单元&r，完全不需要，只是在材料不足以形成长方体时用来填补空缺。"
+				"{@pagebreak}"
+				"其次，你需要一个自动合成的地方。制作工作台配方需要 &6 个分子组装器 &r，之后把&6 个样板供应器 &r 放在它们旁边。使用 &b 格雷科技 &r 进行自动制作将在本任务之后的任务中解释。"
+				""
+				"最后，你需要一个 &6 样板&r。制作时，在“&6 样板编码终端&r ”中放入空的“&6 样板&r”，然后在“&bEMI&r ”中找到配方，同时仍在“&6 样板编码终端&r ”中。然后，在 &bEMI&r 中点击 “+”，并按箭头对配方进行编码。这将进入你在上一步中设置的 &6 界面&r。你可以使用 &6 样板管理终端&r 访问 &6 样板供应器的&r 样板槽。\n&2你也可以在编码终端中向各个槽位添加物品来手动编写样板，不过这种情况并不常见。&r"
+				""
+				"最终，你会需要大量的 &6 样板&r、大量的 CPU、更多存储空间的 CPU 以及大量的 &6&6&6 样板供应器 &rr&r&r。如果一个 &6 样板供应器 &r 中的样板插槽用完了，可以添加更多的 &6 样板供应器 &r，或者使用每个有 36 个插槽的 &6 扩展样板供应器 &r。"
+			]
+			icon: "ae2:crafting_monitor"
+			id: "0EF85170074E70B3"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "584BEA5276908468"
+				title: "设置自动合成"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"41B4EA53D6D7AE37"
+				"6F32A8739D8E792A"
+			]
+			description: [
+				"这是一个线缆子部件，所以你需要把它放在&6ME线缆&r上。"
+				""
+				"在编码处理样板时，请注意左侧的滚动条——您最多可以编码81种类型的物品和流体！"
+			]
+			id: "480EE330E12084E8"
+			rewards: [{
+				id: "26AC32A839C6603B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "顾名思义，这个终端允许您将食谱编码到&a空白样板&r上。"
+			tasks: [{
+				id: "39CFFF1B37F39741"
+				item: "ae2:pattern_encoding_terminal"
+				type: "item"
+			}]
+			title: "样板编码终端"
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"74469710D910C19D"
+				"53EC3831D66769CA"
+			]
+			description: [
+				"现在你拥有了&6高速钢-G&r，可以开始以前所未有的更简便方式自动化&b拓展合成&r的配方了。 "
+				""
+				"首先，您需要制作上面列出的每一种扩展 &3封装合成器&r。在每个合成器顶部放置一个 &3解包机&r，然后在您需要的任何地方放置一个 &3封包机&r。这些都是AE2设备，因此您需要将它们连接到ME网络中。"
+				"{@pagebreak}"
+				"接下来，右键点击 &3打包合成编码器&r，您应该会看到一个标有“处理”的按钮：此按钮可以循环切换配方类型，包括各种扩展合成台。您需要为要编码的配方选择合适的合成台。"
+				""
+				"&6样板包储存器&r 必须成对编码：一个用于封包机，另一个用于解包机。为配方选择合适的合成台，查找您要编码的配方，并在 &bEMI&r 中按下 &6[+]&r 来填充它。将两个样板包储存器放入左上角的槽中，然后按下保存以将配方编码到两者中。最后，将每个储存器放入相应的机器中。"
+				"{@pagebreak}"
+				"如果您一切都做对了，您应该会在终端中看到该物品显示为可制作。"
+				""
+				"虽然制作过程可能&3比&6自动工作台&r慢上许多&r，但&e封包合成可以简单地进行并行处理&r。你可以用多个合成器包围一个解包机，它会同时使用所有合成器。只要所有样板包储存器相同，你还可以添加更多带有合成器的解包机以跟上封包机的速度。"
+				""
+				"如果这太令人困惑，可以尝试一下"
+				"[\"\",{\"underlined\":true,\"text\":\"自动合成台\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0DB8063A7972E1C0\"}}]"
+			]
+			icon: "packagedexcrafting:ultimate_crafter"
+			id: "70D9B3C6539720DE"
+			optional: true
+			rewards: [{
+				id: "083A8F49762A37FE"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6CEACB6992E7F9D9"
+					item: "packagedexcrafting:advanced_crafter"
+					type: "item"
+				}
+				{
+					id: "0F4C64194342AA5E"
+					item: "packagedexcrafting:elite_crafter"
+					type: "item"
+				}
+				{
+					id: "55E2CB3E78077651"
+					item: "packagedexcrafting:ultimate_crafter"
+					type: "item"
+				}
+				{
+					id: "702A5745B9568FA0"
+					item: "packagedauto:unpackager"
+					type: "item"
+				}
+				{
+					id: "2648C42313B6B935"
+					item: "packagedauto:packager"
+					type: "item"
+				}
+				{
+					id: "028285C508794CDC"
+					item: "packagedauto:recipe_holder"
+					type: "item"
+				}
+			]
+			title: "&9自动化拓展合成"
+			x: -1.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0EF85170074E70B3"]
+			description: [
+				"你可以通过使用机器的自动输出功能，早期就轻松地用 &aME样板供应器&r 和处理 &a样板&r 来自动化大多数 &b格雷科技&r 机器。"
+				""
+				"使用 &9机器的GUI&r将机器的输出侧重新定位到你想要的位置，然后按下“&3自动输出&r”和“&3允许从输出面输入&r”按钮，并在机器的这一侧放置一个ME样板供应器。"
+				""
+				"你也可以通过在机器网格的输出侧使用螺丝刀按住Shift并右键点击来允许从输出侧输入。"
+				""
+				"右键点击机器并启用物品自动输出（GUI左下角的&6橙色框&r）。"
+				"{@pagebreak}"
+				"现在，将样板放入&6ME样板供应器&r中。下次你下单物品时，ME样板供应器会将原料送入机器，机器在做好后会将输出送回样板供应器，完成制作。无需使用节点或输入总线！"
+				""
+				"此外，你可以使用&3阻挡模式&r，它会在输入物品之前确认该容器中没有物品，这是一种防止冲突的便捷方式。&2更棒的是，阻挡模式现在会忽略编程电路和模具！&r\n&2请注意，不消耗物品应留在机器中，不应包含在制作的样板中。是的，这意味着你应该为每个不消耗物品单独准备一台机器，至少在你获得&3大型机器&2之前。&r"
+			]
+			icon: "minecraft:book"
+			id: "6E27B9938B280291"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "363E7C6EC336B44C"
+				title: "简单的格雷科技自动化"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6F32A8739D8E792A"]
+			description: [
+				"&l&4&n由于近期与AE2相关的更新，此物品的样板倍增和物品替换功能目前无法使用。团队正在调查此问题。&r&r&r\n\n处理&6样板&r很快就会变得乏味且令人厌烦，从没有足够的插槽、一次移动数十个，到在您升级到&3多方块机器&r时必须将它们倍乘，因为配备&3样板总成&r时，可能需要您一次提供多个物品才能充分利用它们。"
+				""
+				"当您的&3大型线材厂&r可以一次加工&e64铸锭&r到&e128线材&r时，您不想供应一个铸锭并获得两根线材，对吧？"
+				""
+				"这就是 &6样板修改器&r 发挥作用的地方，它使得 &e批量移动、复制、分割和清除样板&r 成为可能。 "
+				""
+				"&c请记住：样板倍增功能仅对&o处理样板生效。&r"
+			]
+			id: "73908E06B75B9C9E"
+			rewards: [{
+				id: "2C0AE427B898F09B"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "4C87128CBD93E0A8"
+				item: "expatternprovider:pattern_modifier"
+				type: "item"
+			}]
+			title: "&9掌控样板"
+			x: 3.75d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"15AE607E2EDD0369"
+				"6169C04DF463502F"
+			]
+			description: ["将这些放入您的 &6ME驱动器&r 中将为您的ME网络提供 &a无限&r 的水或原石。使用 &6ME接口&r 或 &6ME输出总线&r 将上述物质提供给您需要的任何地方。"]
+			id: "26C9F1514FD08C81"
+			rewards: [{
+				id: "144A810C0576A3E0"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "没有比这更快的了。"
+			tasks: [
+				{
+					id: "4EFDB9B627864D5D"
+					item: {
+						Count: 1
+						id: "expatternprovider:infinity_cell"
+						tag: {
+							record: {
+								"#c": "ae2:f"
+								id: "minecraft:water"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+				{
+					id: "215932AC4E4A4995"
+					item: {
+						Count: 1
+						id: "expatternprovider:infinity_cell"
+						tag: {
+							record: {
+								"#c": "ae2:i"
+								id: "minecraft:cobblestone"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "&9无限水与原石"
+			x: -3.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["3C3E015DFA8FDECE"]
+			description: ["&6拓展分子装配室&r能够&a一次完成8个配方&r，并且每一个配方都能快速完成，这意味着这个装配室可以做一些重量级的工作。然而，它失去了保持样板以进行被动合成的能力。"]
+			id: "631F5DFF43F7A289"
+			rewards: [{
+				count: 2
+				id: "5192D40270BCED13"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "更多并行合成"
+			tasks: [{
+				id: "0671F628E93E9BA6"
+				item: "expatternprovider:ex_molecular_assembler"
+				type: "item"
+			}]
+			title: "&9扩展装配"
+			x: 3.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["491180694DA10086"]
+			description: [
+				"&6赛特斯石英&r可以从&6赛特斯石英母岩＆r块中生长出来！"
+				""
+				"查看该物品的&9&l游戏内指南&r&r或鼠标悬停在物品上&e长按G键&r，了解如何使用此物品的详细信息。"
+				""
+				"有了足够的能源，你甚至可以创建自己的&6无暇赛特斯石英母岩&r，它永远不会劣化！"
+			]
+			icon: "ae2:flawless_budding_quartz"
+			id: "62356B88D5366D33"
+			rewards: [{
+				id: "09657E2A5EDEAD21"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "就像紫水晶一样"
+			tasks: [
+				{
+					id: "3EBBAF2494BBA8A8"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ae2:flawless_budding_quartz"
+								}
+								{
+									Count: 1b
+									id: "ae2:flawed_budding_quartz"
+								}
+								{
+									Count: 1b
+									id: "ae2:chipped_budding_quartz"
+								}
+								{
+									Count: 1b
+									id: "ae2:damaged_budding_quartz"
+								}
+							]
+						}
+					}
+					title: "任意赛特斯石英母岩"
+					type: "item"
+				}
+				{
+					id: "6EBAD6BD1B9AEAF8"
+					item: "ae2:growth_accelerator"
+					type: "item"
+				}
+			]
+			title: "&9晶体生长"
+			x: 3.25d
+			y: -6.25d
+		}
+		{
+			dependencies: ["7E59E0E33962D787"]
+			description: ["这些可以配置为储存最多 &99组物品（576 件物品）&r 或 &936 个桶（9 种类型，每种 4 个桶）&r 用于自动制作和推送到其他库存&r。推送到 &aME 接口&r 的任何物品都会被数字化并放置在您的 ME 网络存储中。"]
+			icon: "ae2:interface"
+			id: "3A26187DC3FAD6B1"
+			rewards: [{
+				id: "11FCD1E7CB0591FD"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&9我没有样板！"
+			tasks: [{
+				id: "713C7B1C67D4771E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "ae2:interface"
+					}
+				}
+				title: "任意接口"
+				type: "item"
+			}]
+			title: "（ME）接口"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3A26187DC3FAD6B1"]
+			description: ["这个版本的&aME接口&r一次可充当四个接口，允许堆叠36组物品，或144桶液体。\n&2请注意，扩展接口包含两个页面，您可以使用箭头按钮在两者之间切换。&r"]
+			icon: "expatternprovider:ex_interface"
+			id: "5B3AF79FBDF80C51"
+			rewards: [{
+				id: "2A1749A1B9A9A568"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "我也没有，看看我的升级版ME扩展样板供应器"
+			tasks: [{
+				id: "53C8B8B483EF6121"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "expatternprovider:ex_interface"
+							}
+							{
+								Count: 1b
+								id: "expatternprovider:ex_interface_part"
+							}
+							{
+								Count: 1b
+								id: "expatternprovider:interface_upgrade"
+							}
+						]
+					}
+				}
+				title: "任何拓展接口"
+				type: "item"
+			}]
+			title: "&9ME扩展接口"
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["41B4EA53D6D7AE37"]
+			description: [
+				"在使用工作台这个原始木头桌子这么久之后，在数字终端里的合成简直就是天堂。"
+				""
+				"这是一个线缆子部件，所以你需要把它放在&6ME线缆&r上。"
+			]
+			id: "4BEC129D530376BF"
+			rewards: [{
+				id: "4550C9AD2B35E845"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "再见工作台"
+			tasks: [{
+				id: "391327778690A86F"
+				item: "ae2:crafting_terminal"
+				type: "item"
+			}]
+			title: "合成终端"
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3A26187DC3FAD6B1"]
+			description: [
+				"将 &a输入输出仓&r 和 &aME接口&r 组合成一个模块，它们可以代替格雷科技多方块中的 &a输入仓&r 和 &a输出仓&r，将它们直接连接到您的 AE2 网络。\n&9另外，ME总线及其存储变体不支持ME部件优先级。虽然这通常不是问题，但&9如果你需要配置优先级&r，你可能需要使用常规的&6ME接口。&r"
+				""
+				"请注意，只有纹理独特的一面才会连接到ME网络。"
+			]
+			id: "7C0A37EEA3C63B16"
+			rewards: [{
+				id: "7DF64C08A341B4AF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "67018C3628F6AA24"
+					item: "gtceu:me_input_bus"
+					type: "item"
+				}
+				{
+					id: "6A6D12DC7ADBC535"
+					item: "gtceu:me_output_bus"
+					type: "item"
+				}
+				{
+					id: "19211C6E40FAAE15"
+					item: "gtceu:me_input_hatch"
+					type: "item"
+				}
+				{
+					id: "7EDACCC96A13BFB0"
+					item: "gtceu:me_output_hatch"
+					type: "item"
+				}
+			]
+			title: "&2ME多方块总线"
+			x: 5.25d
+			y: -2.75d
+		}
+		{
+			dependencies: ["52837FD72580F141"]
+			description: ["&aME扩展驱动器&r最多可以存储20个存储元件。"]
+			icon: "expatternprovider:ex_drive"
+			id: "58F73E3D1069F52C"
+			rewards: [{
+				count: 2
+				id: "4B04D0BB11CF2389"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "密集存储"
+			tasks: [{
+				id: "2DE418578F762ADE"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "expatternprovider:ex_drive"
+							}
+							{
+								Count: 1b
+								id: "expatternprovider:drive_upgrade"
+							}
+						]
+					}
+				}
+				title: "任何ME扩展驱动器"
+				type: "item"
+			}]
+			title: "&9ME扩展驱动器"
+			x: 1.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["6E27B9938B280291"]
+			description: [
+				"&bAE&r 不允许你在创建&6处理模式&r时使用标签。在处理格雷科技电路板的配方时，这可能会变得很烦人，因为通常当你解锁新级别的电路时，你必须重新制作一个样板。"
+				""
+				"&e如果你发现这是一个问题，请使用该等级的&9通用电路&e来写样板，否则会使用格雷科技的电路板。&r"
+				""
+				"所有普通电路都可以等效的转换为它们的 &9通用电路&r，因此当可以制作更高级的电路时，只需要更改 &9通用电路&r 的配方即可。"
+			]
+			icon: "kubejs:hv_universal_circuit"
+			id: "0D1A64EBBA742196"
+			shape: "hexagon"
+			tasks: [{
+				id: "2EEC0D825A18FE85"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "kubejs:ulv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:lv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:mv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:hv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:ev_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:iv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:luv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:zpm_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:uv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:uhv_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:uev_universal_circuit"
+							}
+							{
+								Count: 1b
+								id: "kubejs:uiv_universal_circuit"
+							}
+						]
+					}
+				}
+				title: "任何通用电路"
+				type: "item"
+			}]
+			title: "&9通用电路"
+			x: 2.75d
+			y: 8.75d
+		}
+		{
+			dependencies: ["410EA68D6EF15CEC"]
+			description: ["管理P2P通道是一件让人痛苦的事。庆幸的是，&6高级内存卡&r解决了这一问题，允许你在一张卡中管理所有连接，以及动态绑定和解除绑定。"]
+			id: "1AC8700C190E84BC"
+			rewards: [{
+				count: 3
+				id: "2143755D5F938861"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "现在什么玩意都有个图形用户界面了"
+			tasks: [{
+				id: "75CE8F67A574D433"
+				item: {
+					Count: 1
+					id: "betterp2p:advanced_memory_card"
+					tag: {
+						gui: 3b
+						selectedIndex: { }
+					}
+				}
+				type: "item"
+			}]
+			title: "&9更好的P2P管理"
+			x: 5.0d
+			y: -0.25d
+		}
+		{
+			dependencies: [
+				"1040D941027962B1"
+				"410EA68D6EF15CEC"
+			]
+			description: [
+				"与其他&aP2P&r类型一样，它能够将样板供应器的样板复制到其所有输出中。"
+				""
+				"例如，您可以在样板供应器上放置一个样板P2P输入，然后在组装机上放置5个具有相同ID的输出。然后，所有5个组装机都会像每个机器都有自己的样板供应器且恰好都有相同的样板，并且会遵守阻挡模式、并行化等。 "
+			]
+			id: "6646E6DBEF368924"
+			rewards: [{
+				count: 3
+				id: "033E426A87F3FC76"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 2L
+				id: "3D2DBB6C527CF870"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "mae2:pattern_p2p_tunnel"
+							}
+							{
+								Count: 1b
+								id: "mae2:pattern_multi_p2p_tunnel"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&9样板P2P通道"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"241FADD2C751BE74"
+				"4FAFF184242F5EB8"
+			]
+			description: [
+				"如果在一个 &9256k ME物品存储元件&r 中存储超过一百万件物品的能力还不足以满足您的需求，那么现在有了 &9MEGA 元件&r！"
+				""
+				"&eMEGA 元件&r 最大可达 256M，可存储大量物品。您需要高端材料来制作这些元件的外壳。"
+			]
+			id: "31A4355401B03644"
+			rewards: [{
+				id: "51D92E40EA9356F3"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "125C5CCA8906DC11"
+				item: "megacells:cell_component_1m"
+				type: "item"
+			}]
+			title: "&9MEGA 元件"
+			x: -6.75d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"295E3D32083676E6"
+				"6169C04DF463502F"
+			]
+			description: ["将原材料通过相应的&3压印器&r 和&a压印模板&r 制成压印板，然后将压印板和电路组合起来形成累加处理器。"]
+			id: "4FAFF184242F5EB8"
+			rewards: [{
+				id: "444FF1C6F8EEB5AF"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			subtitle: "&6累加处理器&r 由&6黑钢板（累加电路板）&r、&6硅板&r 和任意三级（HV）电路制成。"
+			tasks: [{
+				id: "4B2E214B3A13DCD5"
+				item: "megacells:accumulation_processor"
+				type: "item"
+			}]
+			title: "&9累加处理器"
+			x: -7.5d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"4FAFF184242F5EB8"
+				"4A96659253CCFACF"
+			]
+			description: [
+				"对于大型自动合成。 "
+				""
+				"这些合成单元可以用 &eMEGA Cell 的 存储组件&r 制作，以制作更大的合成单元。"
+			]
+			id: "0C08F09EBCDFDAD0"
+			rewards: [{
+				id: "23F41A3707BE058F"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1DE29491688CFFFB"
+				item: "megacells:mega_crafting_unit"
+				type: "item"
+			}]
+			title: "&9MEGA 合成"
+			x: -7.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["1040D941027962B1"]
+			description: ["&9ME封装胶带&r 允许您通过打包轻松移动 &6ME 驱动器&r 和 &6ME样板供应器&r，并且保留它们的内容，例如元件和样板。 "]
+			id: "5BE41497CBA97FE5"
+			rewards: [{
+				id: "738B2A17684F1318"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "收拾行装！"
+			tasks: [{
+				id: "110002C8135222FC"
+				item: {
+					Count: 1
+					id: "expatternprovider:me_packing_tape"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&9ME封装胶带"
+			x: 5.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["2E079747A46D48CF"]
+			description: ["这东西的功能类似样板管理终端，但能&9搜索样板&r和&9高亮样板供应器&r。"]
+			id: "2341171A4123D584"
+			rewards: [{
+				id: "28AC866654AE9C02"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6BD68985130DD924"
+				item: "expatternprovider:ex_pattern_access_part"
+				type: "item"
+			}]
+			title: "&9ME扩展样板管理终端"
+			x: 6.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6F32A8739D8E792A"]
+			description: [
+				"分子装配室是自动制作配方的最灵活的方式，这些配方原本需要在工作台、切石机或锻造台中完成。"
+				""
+				"将一个放置在具有可用 &6样板&r 的 &6ME 样板供应器&r 旁边，它将在请求时执行这些配方类型，无需进一步配置。"
+				""
+				"如果配备兼容的&6样板&r和&aAE&r电源，它也可以被动地制作食谱。"
+			]
+			id: "3C3E015DFA8FDECE"
+			shape: "hexagon"
+			tasks: [{
+				id: "1FE22A73493AA6D9"
+				item: "ae2:molecular_assembler"
+				type: "item"
+			}]
+			x: 3.75d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"4FF4697A8AF10731"
+				"605062720747B482"
+			]
+			description: [
+				"&6ME样板缓冲器&r在&9IV&r解锁。这些方块的工作方式与&6样板供应器&r非常相似，但有一些显著区别。它们作为总线/仓用于多方块结构中。样板缓冲器中样板提供的物品/流体会储存在一个无限大的内部存储中。每个样板都有自己独立的缓冲空间，因此任意两个样板都不会混合材料。此外，催化剂物品/流体可以在缓冲器内的所有样板之间共享。"
+				"&9请注意，样板缓冲器不支持阻塞模式。虽然这通常不成问题，但如果你需要某种形式的阻塞模式，可能还是应该使用普通的&6样板供应器&9。&r"
+				""
+				"之后，在建造并运行&3装配线&r和&3聚变反应堆&r后，你将能够制作&6ME样板缓冲器代理&r。手持&6数据棒&r对缓冲器按住Shift + 右键点击，然后再用它右键点击代理，即可将代理链接到父级ME样板缓冲器。这样，代理就能访问该缓冲器的内部物品栏，以供另一个多方块结构使用。"
+			]
+			id: "436707C1C1A6A9DC"
+			shape: "hexagon"
+			tasks: [{
+				id: "6533101146563E11"
+				item: "gtceu:me_pattern_buffer"
+				type: "item"
+			}]
+			title: "ME样板总成和样板总成镜像"
+			x: 7.75d
+			y: -2.75d
+		}
+		{
+			dependencies: [
+				"7C0A37EEA3C63B16"
+				"785C6332FC7A07A5"
+			]
+			description: [
+				"这些方块的功能类似于&6ME输入总线&r/&6输入仓&r。它们不会指定保留的数量，而是使网络中该类型的所有物品/流体对多方块机器都可用。这并不会从网络中移除物品，因此它们在网络中的其他地方仍然可以使用。"
+				""
+				"如果启用了“自动拉取”模式，网络里的前16种物品/流体都将对该多方块机器可用。"
+			]
+			id: "4FF4697A8AF10731"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6A607A8AF587BBE5"
+					item: "gtceu:me_stocking_input_bus"
+					type: "item"
+				}
+				{
+					id: "72872891101D9254"
+					item: "gtceu:me_stocking_input_hatch"
+					type: "item"
+				}
+			]
+			title: "ME存储总线"
+			x: 6.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["7E59E0E33962D787"]
+			description: [
+				"&6ME标准发信器&r会在其所连接的网络中选定物品的数量超过/低于一定数量时发出红石信号。若未选定任何物品，则发信器会读取网络中所有物品的总数量"
+				""
+				"这对于使用&6机器控制覆盖板&r来开启/关闭机器非常有用。"
+			]
+			id: "6D2CFBF365E052D5"
+			shape: "hexagon"
+			tasks: [{
+				id: "39E7EB00A6D4EB9E"
+				item: "ae2:level_emitter"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.75d
+		}
+		{
+			dependencies: [
+				"521977C7165229F1"
+				"6E27B9938B280291"
+				"6DAB13A7BDECE94E"
+			]
+			description: [
+				"&6ME请求器&r允许你选择在库存降至指定水平以下时自动请求合成的物品。还可以设置请求的并行数大小。"
+				""
+				"&6ME请求终端&r允许你查看和编辑网络上的所有请求器。"
+			]
+			id: "24312649E417990B"
+			shape: "hexagon"
+			tasks: [{
+				id: "73884B63227783BD"
+				item: "merequester:requester"
+				type: "item"
+			}]
+			title: "ME请求器"
+			x: 0.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6D03BB4A6A4BBA27"]
+			description: ["福鲁伊克斯水晶可以通过世界合成获得，方法是在同一方块&9水&r中放入&6红石&r、&6下界石英&r和&6充能赛特斯石英水晶&r。或者，还有一种配方是在&3搅拌机&r中使用能量混合。"]
+			id: "491180694DA10086"
+			shape: "hexagon"
+			tasks: [{
+				id: "68188F6A8A7F508F"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			title: "福鲁伊克斯水晶"
+			x: 2.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["491180694DA10086"]
+			description: [
+				"福鲁伊克斯水晶最初是在世界交互中进行合成的，通过将 &6红石&r、&6&a下界石英&f&r 和 &6&a充能赛特斯石英宝石&f&r 放在同一格 &9水&r 中。你会看到一些火花，然后物品会合并成 &6&a福鲁伊克斯水晶&f&r。确保关闭附近的物品磁铁/收集器，否则它们可能会中断这个合成过程。"
+				""
+				"&3能量接收器&r 可以把RF能量转换为AE能量，比例是2RF转换1AE。这个能量将通过相邻的ME网络设备方块传输，以及沿着所有连接的&6ME电缆&r和&6石英纤维&r传输。"
+				""
+				"&a石英纤维&f 是 &e微型部件&r，你可以将它们放在 ME 电缆和任何 ME 网络块或另一个 ME 电缆之间。这将允许传输 AE 能量但不传输数据，这对于拥有数据隔离的 ME 网络共享同一电源源非常有用。"
+				"{@pagebreak}"
+				"&d应用能源2&f 对新玩家来说可能很复杂，因此建议也可以&l&3使用游戏内指南&r &e(悬停在兼容物品上时按 G)&r 或视频作为本章的补充。 "
+				""
+				"[\"\",{\"text\":\"你也可以看看\"},{\"color\":\"blue\",\"underlined\":true,\"text\":\"Pansmith 的应用能源2指南\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"https://www.youtube.com/watch?v=u0ouTWgdcXk\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"text\":\"点击复制到剪贴板！\"}}},{\"text\":\"。虽然它是为 1.12 版本的AE2编写的，但大部分信息在各版本之间完全相同。\"}]"
+			]
+			icon: "ae2:energy_acceptor"
+			id: "4174A6C6403DD245"
+			rewards: [
+				{
+					id: "67642A41B1F7F4E8"
+					item: "kubejs:moni_nickel"
+					type: "item"
+				}
+				{
+					id: "2EAC8635F1C7A8DB"
+					item: "ae2:guide"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "652709622C84E4CC"
+				item: "ae2:energy_acceptor"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["295E3D32083676E6"]
+			description: ["将一个&6硅板&r、一个&6LV电路&r以及三种&6电路板&r中的任意一种组合在一个&3压印器&r中，可以获得一个处理器。这些处理器可用于各种AE方块和物品。"]
+			id: "285052914EF655B9"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B6744F5468437C5"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					id: "18AC4CA06CFF73A8"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					id: "1AAA2579648FF6CC"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+			]
+			title: "压印处理器"
+			x: 0.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["5B3AF79FBDF80C51"]
+			description: ["&6超大接口&r的插槽数量与&6扩展接口&r相同，但每个插槽最多可容纳1024个物品或者64桶流体。"]
+			icon: "expatternprovider:oversize_interface"
+			id: "06794F93613F1496"
+			shape: "hexagon"
+			tasks: [{
+				id: "230CBD50A43483BC"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "expatternprovider:oversize_interface"
+							}
+							{
+								Count: 1b
+								id: "expatternprovider:oversize_interface_part"
+							}
+						]
+					}
+				}
+				title: "任何超大接口"
+				type: "item"
+			}]
+			title: "超大接口"
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D3A5DCCE1B40D29"]
+			description: ["使用4个&6线缆锚&r和任何方块，即可获得该方块的4个&6伪装板&r。伪装板可以放置在任何类型的ME线缆上。线缆可以穿过伪装板。"]
+			icon: {
+				Count: 1
+				id: "ae2:facade"
+				tag: {
+					item: "minecraft:smooth_stone"
+				}
+			}
+			id: "7D622F83549C2387"
+			shape: "hexagon"
+			tasks: [{
+				id: "11152693DB3C2B47"
+				type: "checkmark"
+			}]
+			title: "线缆伪装板"
+			x: 4.5d
+			y: -4.75d
+		}
+		{
+			dependencies: ["6E27B9938B280291"]
+			description: [
+				"名称不同的同类物品无法相互堆叠。这一特性结合自动重命名物品的能力，可以极大地帮助实现复杂的自动化。"
+				""
+				"一种方法是使用&bGT&r的&6命名铸模&r在&3成型压机&r中进行处理。在铁砧中重命名该模具即可设置想要的名字。"
+				""
+				"另一种方法是使用&bAE2&r的&6压印器命名压印模板&r在&3压印器&r中进行处理。要设置名称，手持一个&6切割刀&r对着空气右键点击以打开其菜单。输入想要的名字，并放入任意带有&a#ae2:metal_ingots&r标签的锭（比如铁）。然后，从菜单中取出压印模板。"
+				""
+				"两种方法都是将要重命名的物品放入机器，它就会被重命名。模具和压印模板都不会被消耗。"
+			]
+			id: "6F1530D71AA11FFE"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7F1541F5CD18775D"
+					item: "gtceu:name_casting_mold"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5B364010E6B59B09"
+					item: {
+						Count: 1
+						id: "ae2:name_press"
+						tag: { }
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "自动物品重命名"
+			x: 1.25d
+			y: 8.75d
+		}
+		{
+			dependencies: ["0EF85170074E70B3"]
+			description: [
+				"合成&6协处理单元&r可作为&6合成CPU&r的一部分使用，以提高自动合成的速度。每个协处理单元都能让CPU并行处理更多的合成任务。"
+				""
+				"&n&4&l警告&r&r&r\n使用过多&6协处理单元&r制作&6合成CPU&r会导致你在安排合成时出现&c严重卡顿&r。卡顿程度因玩家而异，&7&o但单个CPU上最好还是不要使用超过256个并行。&r&r"
+			]
+			id: "51134C49D26C6D4A"
+			rewards: [{
+				id: "483CC2BCF13CD238"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "协处理单元"
+			tasks: [{
+				id: "1C29AFE0918CBC8E"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "ae2:crafting_accelerator"
+							}
+							{
+								Count: 1b
+								id: "mae2:4x_crafting_accelerator"
+							}
+							{
+								Count: 1b
+								id: "mae2:16x_crafting_accelerator"
+							}
+							{
+								Count: 1b
+								id: "mae2:64x_crafting_accelerator"
+							}
+							{
+								Count: 1b
+								id: "mae2:256x_crafting_accelerator"
+							}
+							{
+								Count: 1b
+								id: "megacells:mega_crafting_accelerator"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "并行合成"
+			x: 0.75d
+			y: 6.0d
+		}
+	]
+	title: "应用能源2"
+}
